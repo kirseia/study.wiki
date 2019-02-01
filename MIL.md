@@ -1,0 +1,24 @@
+##### 꾸준할 수 있을것인가...
+- Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
+
+##### 2019.1
+- 로컬에 없는 iCloud Asset 처리
+- Github에 블로그 올리기
+    - [Jekyll 써보기](https://kirseia.github.io/%EA%B8%B0%ED%83%80/Jekyll-Upload/#)
+- [Github 페이지에 광고 올리기 (구글 애드센스)](https://hskang9.github.io/survival/2017/11/17/the-post-3428/)
+- iOS VC
+``` 
+PresentedViewController - 자신이 호출한 VC
+PresentingViewController - 자신을 호출한 VC
+```
+- Swift - [Generic type vs Associated type](http://minsone.github.io/mac/ios/swift-generics-summary)
+
+<br>
+
+- 기타
+    - [무료 디자인 템플릿](https://github.com/kirseia/study/wiki/%EB%AC%B4%EB%A3%8C-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%85%9C%ED%94%8C%EB%A6%BF,-Free-UI-Kit)
+
+##### Inbox
+- swift formatter 사용
+- viewDidLoad 에서 VC present 처리하기 - 추가로 글 써야함
+- zenhub 알아보기
