@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 2
+- [clustering 알고리즘](https://github.com/kirseia/study/wiki/Clustering-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
+
 - [swiftformat 사용해보기](https://github.com/nicklockwood/SwiftFormat)
   - 쓸만함. 헤더 지워주는거 쓸데없는것 정리해주는거 맘에 듬.
   - swiftlint 랑 충돌(?)나는 것들은 옵션 맞춰줄필요 있음.
