@@ -13,9 +13,13 @@
 - 아닌 것들은 어느 시점에 그룹화를 멈출지 값이 필요함
 
 ### 코드
-- [mean-shift 파이썬 코드](https://github.com/mattnedrich/MeanShift_py)
-- [k-means 코드](https://github.com/samhatchett/swift-k-means-clustering)
-- [dbscan 코드]
+- mean-shift 파이썬 코드
+    - https://github.com/mattnedrich/MeanShift_py
+- k-means 코드
+    - https://github.com/samhatchett/swift-k-means-clustering
+    - https://github.com/raywenderlich/swift-algorithm-club/tree/master/K-Means
+- dbscan 코드
+    - https://github.com/tinyfool/DBSCAN-swift
 
 
 ### Ref.
