@@ -53,6 +53,11 @@ df.dateFormat = "yyyy-MM-dd'T'HH:mm:ssZ"
 - 참고 : https://stackoverrun.com/ko/q/11156733 (dateformat 변경)
 
 
+### CLLocation 팁
+- 가져온 위치로 거리 계산하기
+    - CLLocation.distance(from: compareLocation) 으로 계산가능 (meter 단위)
+- CLLocation 에는 위도, 경도 외에도 고도 / 정확도 (가로,세로), 속도 (m/s), timestamp, floor (층 수) 등의 정보도 있음 
+
 ### metadata 내용
 ```
  ▿ 15 elements
