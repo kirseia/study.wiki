@@ -7,7 +7,50 @@
 ### NSData 의 경우
 - (AVAsset/ UIImage, CIImage, CGImage, NSData 모두 공통)
 - data를 뒤져서 metadata를 가져오고, exif 에서 gps 정보를 확인해서 가져올 수 있음.
-- 비디오의 경우 exif 가 없어서 data에서 가져올 수 없다.
+- ~비디오의 경우 exif 가 없어서 data에서 가져올 수 없다.~
+
+### 비디오의 경우
+- AVAsset으로 변환해서 metadata를 가져오면 값을 가져올 수 있음.
+- AVMetadataKey.commonKeyLocation 으로 위치 정보를 가져올 수 있음 (utf-8 스타일 string)
+```
+extension String {
+    var toCLLocation: CLLocation? {
+        get {
+            if self.count < 17 {
+                return nil
+            }
+            
+            guard let latitude = Double(self.substring(from: 0, to: 8)) else {
+                return nil
+            }
+            
+            guard let longitude = Double(self.substring(from: 8, to: 17)) else {
+                return nil
+            }
+            
+            return CLLocation(latitude: latitude, longitude: longitude)
+        }
+        
+    }
+    
+    func substring(from: Int, to: Int) -> String {
+        let start = index(startIndex, offsetBy: from)
+        let end = index(start, offsetBy: to - from)
+        return String(self[start ..< end])
+    }
+
+}
+```
+으로 변환 가능
+    
+- AVMetadataKey.commonKeyCreationDate 으로 날짜 정보를 가져올 수 있음 (utf-8 스타일 string)
+```
+let df = DateFormatter()
+df.dateFormat = "yyyy-MM-dd'T'HH:mm:ssZ"
+```
+로 변환 가능
+
+- 참고 : https://stackoverrun.com/ko/q/11156733 (dateformat 변경)
 
 
 ### metadata 내용
