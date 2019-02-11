@@ -57,6 +57,7 @@ df.dateFormat = "yyyy-MM-dd'T'HH:mm:ssZ"
 - 가져온 위치로 거리 계산하기
     - [CLLocation.distance(from: compareLocation) 으로 계산가능 (meter 단위)](https://developer.apple.com/documentation/corelocation/cllocation/1423689-distance)
 - CLLocation 에는 위도, 경도 외에도 고도 / 정확도 (가로,세로), 속도 (m/s), timestamp, floor (층 수) 등의 정보도 있음 
+    - [참고](https://developer.apple.com/documentation/corelocation/cllocation)
 
 ### metadata 내용
 ```
