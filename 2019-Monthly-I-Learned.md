@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 2
+- [AVFoundation 스터디 로드맵](https://github.com/kirseia/study/wiki/AVFoundation-%EC%8A%A4%ED%84%B0%EB%94%94-%EB%A1%9C%EB%93%9C%EB%A7%B5)
 - [(offline) geocoder](https://github.com/kirseia/study/wiki/(Offline)-Geocoder)
 
 - MVVM 새로운 방식 - protocol oriented programming 과 결합 
