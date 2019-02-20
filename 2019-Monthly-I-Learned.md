@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 2
+- [Moving Poster 리서치](https://github.com/kirseia/study/wiki/Moving-Poster-%EB%A6%AC%EC%84%9C%EC%B9%98)
+
 - HEVC / HEIF 파일 처리
     - ios10 에서 hevc 의 경우 사진에서는 로드 되는데 내가 만든 앱에서 로드가 안됨 (icloud 다운로드 실패)
     - 다운로드 요청 할 때 PHVideoRequestOptions 에서 deliveryMode 를 highQualityFormat 으로 놓아서 그럼. automatic 으로 수정하면 됨. ios11 이상에서는 high / 그 아래는 automatic 으로 해도 되긴 함. 
