@@ -1,0 +1,132 @@
+### 특정 시간에 포함되는 아이템을 모두 찾기
+- 단, 아이템은 sorted CMTimeRange Array 라고 가정한다.
+
+### Source
+```swift
+import AVFoundation
+
+extension Double {
+    var time: CMTime {
+        return CMTime(seconds: self, preferredTimescale: 600)
+    }
+}
+
+extension CMTime {
+    public func isNearlyEqualTo(time: CMTime, _ tolerance: CMTime = CMTime(value: 1, timescale: 600)) -> Bool {
+        let delta = CMTimeAbsoluteValue(self - time)
+        return delta < tolerance
+    }
+    
+}
+
+
+extension Array {
+    func binarySsearch(time: CMTime) -> [Element] {
+        guard self.first is CMTimeRange else {
+            return []
+        }
+        
+        guard let lowIndex = binarySearchDirection(time: time,
+                                                   isStart: true,
+                                                   range: 0 ..< self.count) else {
+            return []
+        }
+        
+        guard let upperIndex = binarySearchDirection(time: time,
+                                                     isStart: false,
+                                                     range: 0 ..< self.count) else {
+            return []
+        }
+        
+        if lowIndex > upperIndex {
+            return []
+        }
+        
+        let range = lowIndex...upperIndex
+        print(range)
+        
+        return self.enumerated().filter({ (item) -> Bool in
+            range.contains(item.offset)
+        }).map({ (item) -> Element in
+            return item.element
+        })
+    }
+    
+    func binarySearchDirection(time: CMTime, isStart:Bool, range: Range<Int>) -> Int? {
+        guard self is [CMTimeRange] else {
+            return nil
+        }
+        
+        if range.lowerBound >= range.upperBound {
+            let index = range.lowerBound + (isStart ? 0 : -1)
+            if index < self.count, let timeRange = self[index] as? CMTimeRange {
+                return timeRange.containsTime(time) ? index : nil
+            } else {
+                return nil
+            }
+        }
+        
+        let midIndex:Int = range.lowerBound + (range.upperBound - range.lowerBound) / 2
+        
+        guard let timeRange = self[midIndex] as? CMTimeRange else {
+            preconditionFailure("impossible")
+        }
+
+        let compareValue = isStart ? timeRange.end : timeRange.start
+        
+        if compareValue.isNearlyEqualTo(time: time, 0.01.time) {
+            return midIndex
+        } else if compareValue >= time {
+            return binarySearchDirection(time: time, isStart: isStart, range: range.lowerBound ..< midIndex)
+        } else {
+            return binarySearchDirection(time: time, isStart: isStart, range: midIndex + 1 ..< range.upperBound)
+        }
+        
+    }
+}
+```
+
+### test code
+```swift
+    var data:[CMTimeRange] = []
+    override func setUp() {
+        // Put setup code here. This method is called before the invocation of each test method in the class.
+        let timeRange1 = CMTimeRange(start: .zero, end: 2.5.time)
+        let timeRange2 = CMTimeRange(start: 3.0.time, end: 5.0.time)
+        let timeRange3 = CMTimeRange(start: 4.0.time, end: 5.5.time)
+        let timeRange4 = CMTimeRange(start: 4.5.time, end: 7.0.time)
+        let timeRange5 = CMTimeRange(start: 7.0.time, end: 7.5.time)
+        let timeRange6 = CMTimeRange(start: 7.7.time, end: 8.0.time)
+        let timeRange7 = CMTimeRange(start: 9.0.time, end: 15.0.time)
+        
+        
+        data = [timeRange1, timeRange2, timeRange3,
+                                  timeRange4, timeRange5, timeRange6, timeRange7]
+        
+        data.sort { (lhs, rhs) -> Bool in
+            return lhs.start < rhs.start
+        }
+    }
+
+    override func tearDown() {
+        // Put teardown code here. This method is called after the invocation of each test method in the class.
+    }
+
+    func testBinarySearch1() {
+        let result1 = data.binarySsearch(time: 1.0.time)
+        XCTAssertEqual(result1[0], data[0])
+        
+        let result2 = data.binarySsearch(time: 5.7.time)
+        XCTAssertEqual(result2.count, 1)
+    }
+    
+    func testBinarySearch2() {
+        let result3 = data.binarySsearch(time: 100.0.time)
+        XCTAssertEqual(result3.count, 0)
+    }
+    
+    func testBinarySearch3() {
+        let result4 = data.binarySsearch(time: 4.5.time)
+        XCTAssertEqual(result4, [data[1], data[2], data[3]])
+    }
+```
