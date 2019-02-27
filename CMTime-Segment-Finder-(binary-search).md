@@ -1,7 +1,153 @@
 ### 특정 시간에 포함되는 아이템을 모두 찾기
 - 단, 아이템은 sorted CMTimeRange Array 라고 가정한다.
 
-### Source
+### Source Ver.2
+
+- 아래 ver.1 에 문제가 있어서 수정했음
+```swift
+        let timeRange1 = CMTimeRange(start: .zero, end: 2.5.time)
+        let timeRange8 = CMTimeRange(start: 2.5.time, end: 10.0.time)
+        let timeRange2 = CMTimeRange(start: 3.0.time, end: 5.0.time)
+        let timeRange3 = CMTimeRange(start: 4.0.time, end: 5.5.time)
+        let timeRange4 = CMTimeRange(start: 4.5.time, end: 7.0.time)
+        let timeRange5 = CMTimeRange(start: 7.0.time, end: 7.5.time)
+        let timeRange6 = CMTimeRange(start: 7.7.time, end: 8.0.time)
+        let timeRange7 = CMTimeRange(start: 9.0.time, end: 15.0.time)
+```
+
+이런식으로 있다면 sort 가 start 기준으로만 되어있다고 할 때... 
+end 를 찾을 때 문제가 발생한다.
+따라서 binary search 로 lower/upper bound 를 찾는건 문제가 됨.
+
+그래서 binary search 는 한쪽만 찾는 것으로 처리했다. 대신, 전체 시간 기준으로 앞쪽이면 앞부터, 뒤 쪽이면 뒤부터 찾는 방식을 도입했음.
+
+```swift
+import AVFoundation
+
+extension Double {
+    var time: CMTime {
+        return CMTime(seconds: self, preferredTimescale: 1000)
+    }
+}
+
+extension CMTime {
+    public func isNearlyEqualTo(time: CMTime, _ tolerance: CMTime = CMTime(value: 1, timescale: 600)) -> Bool {
+        let delta = CMTimeAbsoluteValue(self - time)
+        return delta < tolerance
+    }
+    
+}
+
+protocol TimeRange {
+    var range: CMTimeRange { get set }
+}
+
+class FastTimeRangeSearch<T> where T: TimeRange {
+    var array: [T] = [] {
+        didSet {
+            // array 만들기
+            startSortArray = array.sorted { (lhs, rhs) -> Bool in
+                return lhs.range.start < rhs.range.start
+            }
+            
+            startTime = startSortArray.first?.range.start ?? .zero
+            
+            endSortArray = array.sorted(by: { (lhs, rhs) -> Bool in
+                return lhs.range.end < rhs.range.end
+            })
+            
+            endTime = endSortArray.last?.range.end ?? .zero
+        }
+    }
+    
+    init() {
+        
+    }
+    
+    init(array: [T]) {
+        self.array = array
+    }
+    
+    private var startSortArray: [T] = []
+    private var endSortArray: [T] = []
+    
+    private var startTime: CMTime = .zero
+    private var endTime: CMTime = .zero
+    
+    func list(on time: CMTime) -> [T] {
+        if abs((startTime - time).seconds) > abs((endTime - time).seconds) {
+            return endSearch(on: time)
+        } else {
+            return startSearch(on: time)
+        }
+    }
+    
+    private func startSearch(on time: CMTime) -> [T] {
+        guard let upperIndex = binarySearchDirection(time: time, isStart: true, range: 0 ..< self.array.count) else {
+            return []
+        }
+        
+        var results: [T] = []
+        for index in (0...upperIndex) {
+            let item = startSortArray[index]
+            if item.range.containsTime(time) {
+                results.append(item)
+            }
+        }
+        
+        return results
+    }
+
+    private func endSearch(on time: CMTime) -> [T] {
+        guard let lowerIndex = binarySearchDirection(time: time, isStart: false, range: 0 ..< self.array.count) else {
+            return []
+        }
+        
+        var results: [T] = []
+        for index in (lowerIndex..<array.count) {
+            let item = endSortArray[index]
+            if item.range.containsTime(time) {
+                results.append(item)
+            }
+        }
+        
+        
+        return results
+    }
+    
+    private func binarySearchDirection(time: CMTime, isStart: Bool, range: Range<Int>) -> Int? {
+        if range.lowerBound >= range.upperBound {
+            let index = range.lowerBound - 1
+            if index < array.count {
+                if isStart {
+                    return startSortArray[index].range.containsTime(time) ? index : nil
+                } else {
+                    return endSortArray[index].range.containsTime(time) ? index : nil
+                }
+            } else {
+                return nil
+            }
+        }
+        
+        let midIndex:Int = range.lowerBound + (range.upperBound - range.lowerBound) / 2
+        let targetArray = isStart ? startSortArray : endSortArray
+        
+        let item = targetArray[midIndex]
+        let compareValue = isStart ? item.range.start : item.range.end
+        
+        if compareValue.isNearlyEqualTo(time: time, 0.01.time) {
+            return midIndex
+        } else if compareValue >= time {
+            return binarySearchDirection(time: time, isStart: isStart, range: range.lowerBound ..< midIndex)
+        } else {
+            return binarySearchDirection(time: time, isStart: isStart, range: midIndex + 1 ..< range.upperBound)
+        }
+    }
+}
+
+```
+
+### Source Ver.1
 ```swift
 import AVFoundation
 
