@@ -42,6 +42,7 @@ protocol TimeRange {
     var range: CMTimeRange { get set }
 }
 
+// 비교용
 class TimeRangeSearch<T> where T: TimeRange {
     var array: [T] = []
     
@@ -50,6 +51,8 @@ class TimeRangeSearch<T> where T: TimeRange {
     }
 }
 
+// FastTimeRangeSearch 가 약 30%정도 빠름
+// (단일 건으로는 엄청난 차이는 나지 않으나 매 frame 마다 호출될테니 효과는 있을 것으로 보임)
 class FastTimeRangeSearch<T> where T: TimeRange {
     var array: [T] = [] {
         didSet {
@@ -144,8 +147,6 @@ class FastTimeRangeSearch<T> where T: TimeRange {
         }
     }
 }
-
-
 ```
 
 Test Code
