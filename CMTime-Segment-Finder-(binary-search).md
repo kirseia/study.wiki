@@ -75,42 +75,32 @@ class FastTimeRangeSearch<T> where T: TimeRange {
     private var endTime: CMTime = .zero
     
     func list(on time: CMTime) -> [T] {
-        if abs((startTime - time).seconds) > abs((endTime - time).seconds) {
-            return endSearch(on: time)
+        let startSearch = abs((startTime - time).seconds) < abs((endTime - time).seconds)
+        
+        var lowerIndex = 0
+        var upperIndex = array.count
+        
+        if startSearch {
+            guard let _upperIndex = binarySearchDirection(time: time, isStart: true, range: 0 ..< self.array.count) else {
+                return []
+            }
+            
+            upperIndex = _upperIndex
         } else {
-            return startSearch(on: time)
-        }
-    }
-    
-    private func startSearch(on time: CMTime) -> [T] {
-        guard let upperIndex = binarySearchDirection(time: time, isStart: true, range: 0 ..< self.array.count) else {
-            return []
+            guard let _lowerIndex = binarySearchDirection(time: time, isStart: false, range: 0 ..< self.array.count) else {
+                return []
+            }
+            
+            lowerIndex = _lowerIndex
         }
         
         var results: [T] = []
-        for index in (0...upperIndex) {
+        for index in (lowerIndex..<upperIndex) {
             let item = startSortArray[index]
             if item.range.containsTime(time) {
                 results.append(item)
             }
         }
-        
-        return results
-    }
-
-    private func endSearch(on time: CMTime) -> [T] {
-        guard let lowerIndex = binarySearchDirection(time: time, isStart: false, range: 0 ..< self.array.count) else {
-            return []
-        }
-        
-        var results: [T] = []
-        for index in (lowerIndex..<array.count) {
-            let item = endSortArray[index]
-            if item.range.containsTime(time) {
-                results.append(item)
-            }
-        }
-        
         
         return results
     }
@@ -120,7 +110,7 @@ class FastTimeRangeSearch<T> where T: TimeRange {
             let index = range.lowerBound - 1
             if index < array.count {
                 if isStart {
-                    return startSortArray[index].range.containsTime(time) ? index : nil
+                    return startSortArray[index].range.containsTime(time) ? index + 1 : nil
                 } else {
                     return endSortArray[index].range.containsTime(time) ? index : nil
                 }
@@ -136,7 +126,7 @@ class FastTimeRangeSearch<T> where T: TimeRange {
         let compareValue = isStart ? item.range.start : item.range.end
         
         if compareValue.isNearlyEqualTo(time: time, 0.01.time) {
-            return midIndex
+            return isStart ? midIndex + 1 : midIndex
         } else if compareValue >= time {
             return binarySearchDirection(time: time, isStart: isStart, range: range.lowerBound ..< midIndex)
         } else {
@@ -144,8 +134,65 @@ class FastTimeRangeSearch<T> where T: TimeRange {
         }
     }
 }
+```
+
+Test Code
+```
+import XCTest
+import AVFoundation
+@testable import testFramework
+
+class testFrameworkTests: XCTestCase {
+    struct TimeData: TimeRange, Equatable {
+        var range: CMTimeRange
+        
+        public static func == (lhs: TimeData, rhs: TimeData) -> Bool {
+            return CMTimeRangeEqual(lhs.range, rhs.range)
+        }
+    }
+    
+    let timeRangeSearch = FastTimeRangeSearch<TimeData>()
+    
+    override func setUp() {
+        let timeRange0 = TimeData(range: CMTimeRange.init(start: 0.time, end: 2.5.time))
+        let timeRange1 = TimeData(range: CMTimeRange.init(start: 2.0.time, end: 10.0.time))
+        let timeRange2 = TimeData(range: CMTimeRange.init(start: 3.0.time, end: 5.0.time))
+        let timeRange3 = TimeData(range: CMTimeRange.init(start: 4.0.time, end: 5.5.time))
+        let timeRange4 = TimeData(range: CMTimeRange.init(start: 4.5.time, end: 7.0.time))
+        let timeRange5 = TimeData(range: CMTimeRange.init(start: 7.0.time, end: 7.5.time))
+        let timeRange6 = TimeData(range: CMTimeRange.init(start: 7.7.time, end: 8.0.time))
+        let timeRange7 = TimeData(range: CMTimeRange.init(start: 9.0.time, end: 15.0.time))
+        
+        timeRangeSearch.array = [timeRange0, timeRange1, timeRange2, timeRange3,
+                                 timeRange4, timeRange5, timeRange6, timeRange7]
+    }
+    
+    func testBinarySearch1() {
+        let result1 = timeRangeSearch.list(on: 1.0.time)
+        XCTAssertEqual(result1[0], timeRangeSearch.array[0])
+    }
+    
+    func testBinarySearch2() {
+        let result3 = timeRangeSearch.list(on: 100.0.time)
+        XCTAssertEqual(result3.count, 0)
+    }
+    
+    func testBinarySearch3() {
+        let result4 = timeRangeSearch.list(on: 4.5.time)
+        let data = timeRangeSearch.array
+        XCTAssertEqual(result4, [data[1], data[2], data[3], data[4]])
+    }
+    
+    func testBinarySearch4() {
+        let result2 = timeRangeSearch.list(on: 5.7.time)
+        let data = timeRangeSearch.array
+        XCTAssertEqual(result2, [data[1], data[4]])
+    }
+    
+}
 
 ```
+
 
 ### Source Ver.1
 ```swift
