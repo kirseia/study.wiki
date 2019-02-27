@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 2
+- [CoreAnimation 작업 툴 조사](https://github.com/kirseia/study/wiki/Core-Animation-%ED%88%B4-%EC%A1%B0%EC%82%AC)
+
 - [Array<CMTimeRange> 에서 특정 시간에 포함된 아이템 모두 찾기](https://github.com/kirseia/study/wiki/CMTime-Segment-Finder-(binary-search))
 - [텍스트 그라데이션 넣기](https://github.com/kirseia/study/wiki/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EB%8D%B0%EC%9D%B4%EC%85%98-%EB%84%A3%EA%B8%B0) 
 - [Youtube 영상 다운로드](https://github.com/kirseia/study/wiki/Youtube-%EC%98%81%EC%83%81-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%ED%95%98%EA%B8%B0)
