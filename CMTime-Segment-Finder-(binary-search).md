@@ -42,10 +42,17 @@ protocol TimeRange {
     var range: CMTimeRange { get set }
 }
 
+class TimeRangeSearch<T> where T: TimeRange {
+    var array: [T] = []
+    
+    func list(on time: CMTime) -> [T] {
+        return array.filter { $0.range.containsTime(time) }
+    }
+}
+
 class FastTimeRangeSearch<T> where T: TimeRange {
     var array: [T] = [] {
         didSet {
-            // array 만들기
             startSortArray = array.sorted { (lhs, rhs) -> Bool in
                 return lhs.range.start < rhs.range.start
             }
@@ -75,6 +82,7 @@ class FastTimeRangeSearch<T> where T: TimeRange {
     private var endTime: CMTime = .zero
     
     func list(on time: CMTime) -> [T] {
+        // 양방향으로 binarySearch 는 불가해서 그나마 범위를 줄이기 위해 앞/뒤 먼저 찾을 범위를 선택
         let startSearch = abs((startTime - time).seconds) < abs((endTime - time).seconds)
         
         var lowerIndex = 0
@@ -108,7 +116,9 @@ class FastTimeRangeSearch<T> where T: TimeRange {
     private func binarySearchDirection(time: CMTime, isStart: Bool, range: Range<Int>) -> Int? {
         if range.lowerBound >= range.upperBound {
             let index = range.lowerBound - 1
-            if index < array.count {
+            if index < 0 {
+                return nil
+            } else if index < array.count {
                 if isStart {
                     return startSortArray[index].range.containsTime(time) ? index + 1 : nil
                 } else {
@@ -134,6 +144,8 @@ class FastTimeRangeSearch<T> where T: TimeRange {
         }
     }
 }
+
+
 ```
 
 Test Code
