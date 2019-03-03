@@ -1,8 +1,8 @@
 ### 현상
 ```swift
-        CLGeocoder().reverseGeocodeLocation(location, preferredLocale: locale) { placemarks, error in
-            completionHandler(placemarks, error)
-        }
+CLGeocoder().reverseGeocodeLocation(location, preferredLocale: locale) { placemarks, error in
+    completionHandler(placemarks, error)
+}
 ```
 
 이런 코드가 있었는데 block 되는 현상이 있었음
