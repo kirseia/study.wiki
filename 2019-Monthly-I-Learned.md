@@ -2,7 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 3
-- [ReverseGeocode Block 수정](https://github.com/kirseia/study/wiki/Reverse-Geocode-Block-%ED%95%B4%EA%B2%B0)
+- [iOS 앱 호출 순서](https://medium.com/@lukasthinks/appdelegate-is-not-the-first-code-to-run-54c1535db443)
+- [ReverseGeocode Hang 수정](https://github.com/kirseia/study/wiki/Reverse-Geocode-Block-%ED%95%B4%EA%B2%B0)
 
 ##### 2019. 2
 - [CoreAnimation 작업 툴 조사](https://github.com/kirseia/study/wiki/Core-Animation-%ED%88%B4-%EC%A1%B0%EC%82%AC)
