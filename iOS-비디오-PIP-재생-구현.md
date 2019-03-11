@@ -6,7 +6,7 @@
 ### 한계
 - 홈 버튼을 눌러서도 재생처리하는 것은 iPad 에서만 가능
 
-### 구현 방식은 크게 2가지
+### 구현 방식은 크게 3가지
 
 ##### 1) iphone / ipad 모두 구현 가능한 방식
 - 재생 레이어(AVPlayerLayer)를 ViewController 위가 아닌 window 위에 얹어서 재생하기
@@ -53,3 +53,32 @@ NotificationCenter.default.addObserver(forName: UIApplication.willEnterForegroun
 ```
 
 > ref. https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html
+
+
+##### 3) AVPlayerViewController 이용하기
+- ViewController 를 AVPlayerViewController 를 상속받는다.
+- 기본적으로 pip 가 가능함.
+- 다른 컨트롤러 없이 iOS의 기본 UI를 이용해서 재생만 하고 싶을 때 사용하면 됨
+- 젤 간단
+
+```swift
+import AVKit
+
+class SampleAVPlayerViewController: AVPlayerViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+
+        let url = URL(fileURLWithPath: 비디오파일패스)
+        self.player = AVPlayer(url: url)
+    }
+    
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        
+        self.player?.play()
+    }
+}
+``` 
+
+- 끝. 참 쉽죠?
