@@ -52,4 +52,4 @@ NotificationCenter.default.addObserver(forName: UIApplication.willEnterForegroun
         
 ```
 
-- // ref. https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html
+> ref. https://developer.apple.com/library/archive/documentation/WindowsViews/Conceptual/AdoptingMultitaskingOniPad/QuickStartForPictureInPicture.html
