@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 3
+- [iOS 비디오 PIP 재생 구현](https://github.com/kirseia/study/wiki/iOS-%EB%B9%84%EB%94%94%EC%98%A4-PIP-%EC%9E%AC%EC%83%9D-%EA%B5%AC%ED%98%84)
 - [Swift: IndexPath 로 2d array 접근하기](https://github.com/kirseia/study/wiki/Swift:-IndexPath-%EB%A1%9C-2d-array-%EC%A0%91%EA%B7%BC%ED%95%98%EA%B8%B0)
 - [iOS 앱 호출 순서](https://medium.com/@lukasthinks/appdelegate-is-not-the-first-code-to-run-54c1535db443)
 - [ReverseGeocode Hang 수정](https://github.com/kirseia/study/wiki/Reverse-Geocode-Block-%ED%95%B4%EA%B2%B0)
