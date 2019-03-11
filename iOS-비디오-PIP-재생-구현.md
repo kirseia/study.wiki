@@ -15,10 +15,10 @@
 <br>
 
 ```swift
-        guard let window = UIApplication.shared.keyWindow else { return }
+guard let window = UIApplication.shared.keyWindow else { return }
         
-        windowSize = window.frame.size
-        window.addSubview(playerView)
+windowSize = window.frame.size
+window.addSubview(playerView)
 ```
 
 ##### 2) ipad만 가능한 방식
@@ -29,26 +29,26 @@
 
 ```swift
 // setup 
-        if let layer = playerView.playerLayer, AVPictureInPictureController.isPictureInPictureSupported() {
-            pipController = AVPictureInPictureController(playerLayer: layer)
-            pipController?.delegate = self
-        }
+if let layer = playerView.playerLayer, AVPictureInPictureController.isPictureInPictureSupported() {
+    pipController = AVPictureInPictureController(playerLayer: layer)
+    pipController?.delegate = self
+}
 
 // start / stop 
-            if enable {
-                pipController?.startPictureInPicture()
-            } else {
-                pipController?.stopPictureInPicture()
-            }
+if enable {
+    pipController?.startPictureInPicture()
+} else {
+    pipController?.stopPictureInPicture()
+}
 
 // background 갈 때 바로 pip 처리 및 복귀 했을 때 처리 
-        NotificationCenter.default.addObserver(forName: UIApplication.willResignActiveNotification , object: nil, queue: nil) { [weak self] (noti) in
-            // pip start 
-        }
+NotificationCenter.default.addObserver(forName: UIApplication.willResignActiveNotification , object: nil, queue: nil) { [weak self] (noti) in
+    // pip start 
+}
 
-        NotificationCenter.default.addObserver(forName: UIApplication.willEnterForegroundNotification, object: nil, queue: nil) { [weak self] (noti) in
-            // pip stop
-        }
+NotificationCenter.default.addObserver(forName: UIApplication.willEnterForegroundNotification, object: nil, queue: nil) { [weak self] (noti) in
+    // pip stop
+}
         
 ```
 
