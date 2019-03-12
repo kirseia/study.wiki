@@ -10,12 +10,12 @@ print(result) // == wizone
 
 extension Collection where Index == Int, Iterator.Element: Collection, Iterator.Element.Index == Int {
     subscript(indexPath: IndexPath) -> Iterator.Element.Iterator.Element? {
-        if count >= indexPath.section {
+        if count <= indexPath.section {
             return nil
         }
 
         let rows = self[indexPath.section]
-        if rows.count >= indexPath.row {
+        if rows.count <= indexPath.row {
             return nil
         }
 
