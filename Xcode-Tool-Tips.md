@@ -56,6 +56,8 @@
 
 10) preference -> Behaviors -> Custom 에서 Dev Mode/IB Mode 같은걸 만들어낼 수 있음. 
     - 영상을 보자 https://youtu.be/OikRlLIcIWk?t=2192
+    - https://youtu.be/_eCKpeMLzCM?list=PL23Revp-82LKOjp33Kpa9uaXu-IQ2bCx4 
+    - script 실행도 가능, swiftlint / swiftformat 이나 pod update / carthage update 이런걸 실행도 할 수 있음.
 
 
 #### https://www.youtube.com/watch?v=j4X4RVcNf0Q
