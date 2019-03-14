@@ -61,3 +61,4 @@ PresentingViewController - 자신을 호출한 VC
 
 - viewDidLoad 에서 VC present 처리하기 - 추가로 글 써야함
 - zenhub 알아보기
+- https://developer.apple.com/documentation/foundation/datecomponentsformatter/unitsstyle 
