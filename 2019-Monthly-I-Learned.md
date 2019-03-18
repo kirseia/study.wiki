@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 3
+- [Xcode Tip 정리버전](https://github.com/kirseia/study/wiki/Xcode-Tips)
 - [Xcode Tool Tips](https://github.com/kirseia/study/wiki/Xcode-Tool-Tips)
 - [iOS 비디오 PIP 재생 구현](https://github.com/kirseia/study/wiki/iOS-%EB%B9%84%EB%94%94%EC%98%A4-PIP-%EC%9E%AC%EC%83%9D-%EA%B5%AC%ED%98%84)
 - [Swift: IndexPath 로 2d array 접근하기](https://github.com/kirseia/study/wiki/Swift:-IndexPath-%EB%A1%9C-2d-array-%EC%A0%91%EA%B7%BC%ED%95%98%EA%B8%B0)
