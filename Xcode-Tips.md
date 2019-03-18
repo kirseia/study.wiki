@@ -97,6 +97,14 @@
     - Assist Editor 에 Preview 모드로 해놓고 추가해서 게속 넣어놓을 수 있음
 
 ### 디버그 모드
+- Pause & Run
+   - Cmd + Ctrl + Y 
+
+- Step Into - F7
+- Step Over - F6
+- Step Out - F8
+- Add Breakpoints - Cmd + \
+- Activate Breakpoints / Deactivate Breakpoints - Cmd + Y
 
 ### 기타
 - 빌드 시간 표기해주기
