@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 3
+- [개인개발 방법론 변경 - Adobe XD사용](https://github.com/kirseia/study/wiki/%EA%B0%9C%EC%9D%B8%EA%B0%9C%EB%B0%9C-%EB%B0%A9%EB%B2%95%EB%A1%A0(%3F)-%EB%B3%80%EA%B2%BD---Adobe-XD-%EC%82%AC%EC%9A%A9)
 - [Xcode Tip 정리버전](https://github.com/kirseia/study/wiki/Xcode-Tips)
 - [Xcode Tool Tips](https://github.com/kirseia/study/wiki/Xcode-Tool-Tips)
 - [iOS 비디오 PIP 재생 구현](https://github.com/kirseia/study/wiki/iOS-%EB%B9%84%EB%94%94%EC%98%A4-PIP-%EC%9E%AC%EC%83%9D-%EA%B5%AC%ED%98%84)
