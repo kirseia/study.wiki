@@ -1,6 +1,6 @@
 ### Swift 5.0 릴리즈
 
-#### Result Type
+### Result Type
 
 - now
 
@@ -12,7 +12,7 @@ let result = Result { try String(contentsOfFile: someFile) }
 - functional programming 할 때 error chaining 같을 때 유용하 것 같다.
 - [Result 활용법](https://www.hackingwithswift.com/articles/161/how-to-use-result-in-swift)
 
-#### Raw Strings
+### Raw Strings
 - before
 
 ```swift
@@ -33,7 +33,7 @@ let dontpanic = #"The answer to life, the universe, and everything is \#(answer)
 - escaping 을 안해도 된다는 장점은 있음. 특별한 상황에서 유용할 듯
 
 
-#### Customizing string interpolation
+### Customizing string interpolation
 - now
 
 ```swift
@@ -55,7 +55,7 @@ print("User details: \(user)")
 - 편할때가 있긴 한데... 
 - [CustomStringConvertible](https://developer.apple.com/documentation/swift/customstringconvertible/1539130-description) 을 써도 될 것 같긴 하고...
 
-#### New BinaryInteger — isMultiple
+### New BinaryInteger — isMultiple
 
 - before
 
@@ -83,10 +83,10 @@ if rowNumber.isMultiple(of: 2) {
 - 음수일 때 문제가 있긴 했으나 ... 이것도 잘
 
 
-#### count(where:)
+### count(where:)
 - **xcode 10.2에서 제거 됐다고 함.**
 
-####  @dynamicCallable attribte
+### @dynamicCallable attribte
 
 - now
 
@@ -109,7 +109,7 @@ x(label: 1, 2)
 - 유용하게 사용하는 코드를 봐야 알게 될 것 같음
 - 변수를 함수처럼 사용한다는데 
 
-####  본인을 참조하는 WritableKeyPath 추가
+### 본인을 참조하는 WritableKeyPath 추가
 
 ```swift
 let id = \Int.self
@@ -121,7 +121,7 @@ print(x[keyPath: id]) // Prints "3"
 
 - 전체 입력값 참조하는 KeyPath가 없었는데 (자신을 참조하는) .self KeyPath가 추가됨 
 
-#### enum 에 가변 변수 열거형 사용 불가
+### enum 에 가변 변수 열거형 사용 불가
 
 - before
 
@@ -148,7 +148,7 @@ enum X {
 - 의도되지 않았던 것이라 막았다고 함.
 - 대신 배열을 전달하는것이 가능해짐
 
-#### Set, Dictionary 가 생성될 때 다른 seed를 가지게 됨
+### Set, Dictionary 가 생성될 때 다른 seed를 가지게 됨
 ```swift
 let a: Set<Int> = [1, 2, 3, 4, 5]
 let b: Set<Int> = [1, 2, 3, 4, 5]
@@ -159,15 +159,13 @@ print(b) // [4, 2, 5, 1, 3]
 
 - 생성 될 때 원래 비슷했었나봄. 앞으로 생성 할 때 순서가 더 달라질거라고 함.
 
-#### Sequence는 SubSequence Associated type을 갖지 않음.
-
-
+### Sequence는 SubSequence Associated type을 갖지 않음.
 
 > The Sequence protocol no longer has a SubSequence associated type. Methods on Sequence that previously returned SubSequence now return concrete types. For example, suffix(_:) now returns an Array. (45761817)
 
 - 뭔지 잘 모르겠음. 
 
-#### 컴파일 조건에 '<' 추가 됨
+### 컴파일 조건에 '<' 추가 됨
 
 ```swift
 
@@ -203,7 +201,7 @@ let r4 = d.compactMapValues({$0})
 
 - 기존 array 에만 사용하던 compactValues가 dictionary 에도 추가 됨
 
-#### Optional Try
+### Optional Try
 ```swift
 // Swift 4: 'Int??'
 // Swift 5: 'Int?'
@@ -221,7 +219,7 @@ let dict = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
 
 - 기존에 optional 로 나오는게 2중 optional로 나와서 사용하기 귀찮았는데 좋아진 듯
 
-#### No Async Await pattern (아직 도입 안 됨)
+### No Async Await pattern (아직 도입 안 됨)
 ```swift
 func processImageData(completionBlock: (result: Image) -> Void) {
    loadWebResource("dataprofile.txt") { dataResource in
