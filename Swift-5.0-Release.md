@@ -1,8 +1,9 @@
 ### Swift 5.0 릴리즈
 
-##### Result Type
+#### Result Type
 
 - now
+
 ```swift
 let result = Result { try String(contentsOfFile: someFile) } 
 ```
@@ -13,15 +14,16 @@ let result = Result { try String(contentsOfFile: someFile) }
 
 #### Raw Strings
 - before
+
 ```swift
 print("<a href=\"\(url)\" title=\"Apple Developer\">")
 ```
 
 - now 
+
 ```swift
 print(#"<a href="\#(url)" title="Apple Developer">"#)
 ```
-
 
 ```swift
 let answer = 42
@@ -33,6 +35,7 @@ let dontpanic = #"The answer to life, the universe, and everything is \#(answer)
 
 #### Customizing string interpolation
 - now
+
 ```swift
 struct User {
     var name: String
@@ -53,7 +56,9 @@ print("User details: \(user)")
 - [CustomStringConvertible](https://developer.apple.com/documentation/swift/customstringconvertible/1539130-description) 을 써도 될 것 같긴 하고...
 
 #### New BinaryInteger — isMultiple
+
 - before
+
 ```swift
 // Swift:
 7 % 2 == 1 // true
@@ -64,6 +69,7 @@ print("User details: \(user)")
 ```
 
 - now
+
 ```swift
 let rowNumber = 4
 
@@ -78,25 +84,12 @@ if rowNumber.isMultiple(of: 2) {
 
 
 #### count(where:)
-
 - **xcode 10.2에서 제거 됐다고 함.**
 
-- before
-```swift
-let scores = [100, 80, 85]
-let passCount = scores.filter { $0 >= 85 }.count
-```
-
-- now
-```swift
-let scores = [100, 80, 85]
-let passCount = scores.count { $0 >= 85 }
-```
-
-- 코드가 좀 깔끔해지긴 하는데 
-
 ####  @dynamicCallable attribte
+
 - now
+
 ```swift
 @dynamicCallable struct ToyCallable {
     func dynamicallyCall(withArguments: [Int]) {}
@@ -114,8 +107,10 @@ x(label: 1, 2)
 
 - 잘 모르겠음
 - 유용하게 사용하는 코드를 봐야 알게 될 것 같음
+- 변수를 함수처럼 사용한다는데 
 
 ####  본인을 참조하는 WritableKeyPath 추가
+
 ```swift
 let id = \Int.self
 var x = 2
@@ -127,7 +122,9 @@ print(x[keyPath: id]) // Prints "3"
 - 전체 입력값 참조하는 KeyPath가 없었는데 (자신을 참조하는) .self KeyPath가 추가됨 
 
 #### enum 에 가변 변수 열거형 사용 불가
+
 - before
+
 ```swift
 enum X {
     case foo(bar: Int...) 
@@ -138,6 +135,7 @@ enum X {
 ``` 
 
 - now 
+
 ```swift
 enum X {
     case foo(bar: [Int]) 
@@ -163,14 +161,16 @@ print(b) // [4, 2, 5, 1, 3]
 
 #### Sequence는 SubSequence Associated type을 갖지 않음.
 
+
+
 > The Sequence protocol no longer has a SubSequence associated type. Methods on Sequence that previously returned SubSequence now return concrete types. For example, suffix(_:) now returns an Array. (45761817)
 
-- suffix(_:) 은 Array 를 return 함
-- string 관련 메소드가 좀 간단해졌을 것 같음.
-- 테스트 해봐야 함
+- 뭔지 잘 모르겠음. 
 
-#### < 컴파일 조건에 추가 됨
+#### 컴파일 조건에 '<' 추가 됨
+
 ```swift
+
 #if swift(<4.2)
 // This will only be executed if the Swift version is less than 4.2.
 #endif
@@ -185,6 +185,7 @@ print(b) // [4, 2, 5, 1, 3]
 ### compactMapValues
 
 - before
+
 ```swift
 let d: [String: String?] = ["a": "1", "b": nil, "c": "3"]
 let r1 = d.filter { $0.value != nil }.mapValues { $0! }
@@ -193,6 +194,7 @@ let r2 = d.reduce(into: [String: String]()) { (result, item) in result[item.key]
 ```
 
 - now 
+
 ```swift
 let d: [String: String?] = ["a": "1", "b": nil, "c": "3"]
 let r4 = d.compactMapValues({$0})
@@ -219,7 +221,7 @@ let dict = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
 
 - 기존에 optional 로 나오는게 2중 optional로 나와서 사용하기 귀찮았는데 좋아진 듯
 
-#### No Async Await pattern
+#### No Async Await pattern (아직 도입 안 됨)
 ```swift
 func processImageData(completionBlock: (result: Image) -> Void) {
    loadWebResource("dataprofile.txt") { dataResource in
@@ -248,10 +250,13 @@ func processImageData() async -> Image {
 - **이렇게 바꾸자는 논의가 있었으나 도입되지 않음.**
 - funtional programming 과는 어울리지 않는 다는 이유 때문일까 ..?
 
+### String 기본이 UTF16 에서 UTF8로 바뀜 
+
+> The String structure’s native encoding switched from UTF-16 to UTF-8, which may improve the relative performance of String.UTF8View compared to String.UTF16View. Consider re-evaluating any code specifically tuned to use String.UTF16View for performance. (42339222)
+
+- 속도 향상 약간 있다고 함 
+
 
 ### Ref.
 - https://developer.apple.com/documentation/xcode_release_notes/xcode_10_2_release_notes/swift_5_release_notes_for_xcode_10_2
 - https://www.hackingwithswift.com/articles/126/whats-new-in-swift-5-0
-
-// 내용이 약간 틀린게 있는 듯. 애플 문서에서는 count(:where)는 삭제 됐다는데 소개되고 있음.
-- https://hackernoon.com/swift-5-0-whats-new-whats-changed-and-whats-missing-65d3fbf46f4
