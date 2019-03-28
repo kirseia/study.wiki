@@ -112,6 +112,64 @@ jkl.a = 3
 
 
 
+#### 전통적인 방식으로 KVO 하기
+
+- 위 코드를 공유했더니 팀 분이 다른 접근 방식을 알려주었음.
+- Swift 4 이전까지 KeyPath는 #keyPath(ABC.d) 이런식으로 생성하고 있었고, 이 값은 String 이다.
+- String 이면 좀 더 쉽게 List 로 관리가 가능하다.
+
+```swift
+class ObserveItem<Value>: NSObject {
+    private weak var item: NSObject?
+    private var keyPath: String
+    private var changeHandler: (_ old:Value, _ new:Value) -> Void
+
+    init(item: NSObject, keyPath: String, changeHandler: @escaping (_ old:Value, _ new:Value) -> Void) {
+        self.item = item
+        self.keyPath = keyPath
+        self.changeHandler = changeHandler
+    }
+
+    override func observeValue(forKeyPath keyPath: String?, of object: Any?, change: [NSKeyValueChangeKey : Any]?, context: UnsafeMutableRawPointer?) {
+        if keyPath == self.keyPath {
+            changeHandler(change?[.oldKey] as! Value, change?[.newKey] as! Value)
+        }
+    }
+    
+    func invalidate() {
+        if let item = item {
+            item.removeObserver(self, forKeyPath: keyPath)
+            self.item = nil
+        }
+    }
+}
+
+extension NSObject {
+    func add<Value>(keyPath: String, changeHandler: @escaping (_ old:Value, _ new:Value) -> Void) -> ObserveItem<Value> {
+        let observeItem = ObserveItem(item: self, keyPath: keyPath, changeHandler: changeHandler)
+        
+        self.addObserver(observeItem, forKeyPath: keyPath, options: [.new, .old], context: nil)
+        return observeItem
+    }
+}
+
+class TestClass: NSObject {
+    @objc dynamic var a: Int = 0
+}
+
+let testClass = TestClass()
+let obs = testClass.add(keyPath: #keyPath(TestClass.a)) { (_ old: Int, _ new: Int) in
+    print("change : \(new), \(old)")
+}
+
+testClass.a = 10
+obs.invalidate()
+
+testClass.a = 15
+```
+
+
+
 #### Ref.
 
 - https://www.klundberg.com/blog/swift-4-keypaths-and-you/
