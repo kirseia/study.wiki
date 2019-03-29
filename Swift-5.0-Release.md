@@ -256,5 +256,6 @@ func processImageData() async -> Image {
 
 
 ### Ref.
+- https://www.whatsnewinswift.com/
 - https://developer.apple.com/documentation/xcode_release_notes/xcode_10_2_release_notes/swift_5_release_notes_for_xcode_10_2
 - https://www.hackingwithswift.com/articles/126/whats-new-in-swift-5-0
