@@ -84,3 +84,6 @@
 - [간단히 수정해서 사용해본 것](https://github.com/kirseia/Swift-Project-Template)
 
 샘플 만들어서 해보자.
+
+
+- https://github.com/kirseia/study/tree/master/SwiftTemplate 이렇게 하면 될 듯 
