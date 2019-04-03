@@ -1,5 +1,3 @@
-# Xcode project template 만들기
-
 - xcode 프로젝트를 매번 만들때마다 기본 생성되는 프로젝트를 내 스타일로 바꾸는건 간단하지만 매우 귀찮다.
 - 대표적으로 나는 ...
     - xcode empty project 를 생성한다.
@@ -82,3 +80,7 @@
 
 코드를 보니, 샘플 프로젝트 만들어서 그냥 rename 만 해서 사용하는 것으로 보임.
 간단하다.
+
+- [간단히 수정해서 사용해본 것](https://github.com/kirseia/Swift-Project-Template)
+
+샘플 만들어서 해보자.
