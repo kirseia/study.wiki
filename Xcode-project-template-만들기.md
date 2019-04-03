@@ -11,6 +11,17 @@
 - 을 하는데 매번 똑같은걸 반복한다.
 - **이걸 쉽게 하는게 없을까? 라는게 이 글의 주제**
 
+
+### 결론부터...
+- 원하는 형태의 템플릿 프로젝트를 만든다.
+- 'project name'을 특이하게 짓는다. (유니크하게)
+- 'bundle identifier' 도 특이하게 이름을 짓는다. (유니크하게)
+- 원하는 세팅을 끝낸다. (pod 이든 carthage든 환경설정이든)
+- shell script 같은걸 만든다 - (유니크하게 지은 이름을 입력 받은 텍스트로 교체해서 복사하는 스크립트)
+- script를 실행하고, 'project name', 'bundle identifier'를 입력받으면 스크립트는 'project name'으로 복사하고 이름을 전부 변경한다.
+
+- 끝.
+
 ### 글을 찾아보자.
 
 - https://useyourloaf.com/blog/creating-custom-xcode-project-templates/
