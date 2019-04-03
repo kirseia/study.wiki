@@ -77,3 +77,7 @@
 // 이게 가능할까나...
 
 #### 해보는 중... 
+
+> https://github.com/xmartlabs/Swift-Project-Template
+코드를 보니, 샘플 프로젝트 만들어서 그냥 rename 만 해서 사용하는 것으로 보임.
+간단하네. 
