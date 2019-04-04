@@ -20,7 +20,8 @@
 - shell script 같은걸 만든다 - (유니크하게 지은 이름을 입력 받은 텍스트로 교체해서 복사하는 스크립트)
 - script를 실행하고, 'project name', 'bundle identifier'를 입력받으면 스크립트는 'project name'으로 복사하고 이름을 전부 변경한다.
 
-- 끝.
+- 끝. 
+- https://github.com/kirseia/study/tree/master/SwiftTemplate 이렇게 하면 될 듯 
 
 ### 글을 찾아보자.
 
