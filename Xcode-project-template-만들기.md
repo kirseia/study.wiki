@@ -11,6 +11,7 @@
 - 을 하는데 매번 똑같은걸 반복한다.
 - **이걸 쉽게 하는게 없을까? 라는게 이 글의 주제**
 
+<br>
 
 ### 결론부터...
 - 원하는 형태의 템플릿 프로젝트를 만든다.
@@ -23,6 +24,8 @@
 - 끝. 
 - https://github.com/kirseia/study/tree/master/SwiftTemplate 이렇게 하면 될 듯 
 
+<br>
+
 ### 글을 찾아보자.
 
 - https://useyourloaf.com/blog/creating-custom-xcode-project-templates/
@@ -32,6 +35,8 @@
 - https://stackoverflow.com/questions/50213315/customize-xcode-file-template-with-checkbox
 - https://medium.com/@dima.cheverda/xcode-9-templates-596e2ed85609 
 - https://github.com/pgorzelany/iOS-project-template
+
+<br>
 
 ### 어떤게 필요할까?
 - 디렉토리 구조 내가 지정한데로 생성되면 좋겠다.
@@ -43,6 +48,8 @@
 - 내가 필요한 기본 extensions 들이 바로 들어있으면 좋겠다.
 - 원격 git repository 도 연결해주면 좋겠다.
 
+<br>
+
 ### 뭘 할 수 있나?
 - 기존에 만들어진 template을 수정해서 만든다.
 - TemplateInfo.plist 를 수정하자.
@@ -51,6 +58,8 @@
 - check box로 on/off 가능
 - 변수명 주입 가능 
 
+<br>
+
 ### 어떻게 할까?
 
 1. 템플릿을 만든다.
@@ -58,6 +67,7 @@
 2. Shell을 만든다.
 - 좀 더 자유도가 있을 듯
 
+<br>
 
 # 만들어보자.
 
@@ -68,6 +78,8 @@
 - swiftlint 환경설정 파일
 - swiftformat 환경설정 파일 
 - 기본 extensions 파일
+
+<br>
 
 ### 순서
 1. Project 이름 (디렉토리 이름) 입력받기
@@ -86,7 +98,8 @@
 
 // 이게 가능할까나...
 
-#### 해보는 중... 
+
+<br>
 
 > https://github.com/xmartlabs/Swift-Project-Template
 
