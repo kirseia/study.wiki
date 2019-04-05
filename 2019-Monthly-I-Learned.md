@@ -20,12 +20,10 @@
 
 ##### 2019. 2
 - [CoreAnimation 작업 툴 조사](https://github.com/kirseia/study/wiki/Core-Animation-%ED%88%B4-%EC%A1%B0%EC%82%AC)
-
 - [Array<CMTimeRange> 에서 특정 시간에 포함된 아이템 모두 찾기](https://github.com/kirseia/study/wiki/CMTime-Segment-Finder-(binary-search))
 - [텍스트 그라데이션 넣기](https://github.com/kirseia/study/wiki/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EA%B7%B8%EB%9D%BC%EB%8D%B0%EC%9D%B4%EC%85%98-%EB%84%A3%EA%B8%B0) 
 - [Youtube 영상 다운로드](https://github.com/kirseia/study/wiki/Youtube-%EC%98%81%EC%83%81-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%ED%95%98%EA%B8%B0)
 - [Moving Poster 리서치](https://github.com/kirseia/study/wiki/Moving-Poster-%EB%A6%AC%EC%84%9C%EC%B9%98)
-
 - HEVC / HEIF 파일 처리
     - ios10 에서 hevc 의 경우 사진에서는 로드 되는데 내가 만든 앱에서 로드가 안됨 (icloud 다운로드 실패)
     - 다운로드 요청 할 때 PHVideoRequestOptions 에서 deliveryMode 를 highQualityFormat 으로 놓아서 그럼. automatic 으로 수정하면 됨. ios11 이상에서는 high / 그 아래는 automatic 으로 해도 되긴 함. 
