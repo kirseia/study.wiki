@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 4
+- [에어비앤비의 근무수칙](https://brunch.co.kr/@svillustrated/54) 과 [포스트모템](https://brunch.co.kr/@svillustrated/13)
 - [OverCurrentContext vs OverFullScreen modalPresentationStyle](https://happyteamlabs.com/blog/difference-of-overfullscreen-and-overcurrentcontext-modalpresentationstyle-in-ios/)
 - [Slack Alternative](https://github.com/kirseia/study/wiki/Slack-Alternative---Mattermost,-...)
 - [swift 코드 템플릿](https://www.iosapptemplates.com/mobiletemplates/free-swift-ios-app-templates-xcode) - 이런것도 잇네...
