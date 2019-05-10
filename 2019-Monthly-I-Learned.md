@@ -1,6 +1,9 @@
 ##### 꾸준할 수 있을것인가...
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
+##### 2019. 5
+- 
+
 ##### 2019. 4
 - [에어비앤비의 근무수칙](https://brunch.co.kr/@svillustrated/54) 과 [포스트모템](https://brunch.co.kr/@svillustrated/13)
 - [OverCurrentContext vs OverFullScreen modalPresentationStyle](https://happyteamlabs.com/blog/difference-of-overfullscreen-and-overcurrentcontext-modalpresentationstyle-in-ios/)
