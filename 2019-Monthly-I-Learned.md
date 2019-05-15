@@ -3,6 +3,7 @@
 
 ##### 2019. 5
 - 5월은 프로젝트가 바쁘고 리프래시 휴가 관계상 거의 못 쓸거 같다 😭 
+- [iOS layout update 가이드](https://itpeace.tistory.com/44)
 - [버튼 디자인 가이드](https://blog.prototypr.io/8-rules-for-perfect-button-design-185d1202ee9c)
 
 ##### 2019. 4
