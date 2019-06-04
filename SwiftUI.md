@@ -1,2 +1,10 @@
+- Code로 쉽게 Custom View를 만들 수 있게 되었음.
+- preview도 쉽게 볼 수 있음
+
+- import SwiftUI 를 하고, View를 상속받아서 만들면 됨
+- PreviewProvider를 상속받아서 만든 뷰를 프리뷰 할 수 있음
+- 내용을 dyanmic 하게 로드해서 테스트도 할 수 있음
+- 디바이스를 종류별로 미리 설정해서 프리뷰도 할 수 있음 (iphone 8, iphone xs 등 다른 타입 2가지를 동시에 로드 가능)
+
 #### Ref. 
 - https://developer.apple.com/tutorials/swiftui/tutorials
