@@ -2,7 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 6
-- [SwiftUI]()
+- [SwiftUI](https://github.com/kirseia/study/wiki/SwiftUI)
 
 ##### 2019. 5
 - 5월은 프로젝트가 바쁘고 리프래시 휴가 관계상 거의 못 쓸거 같다 😭 
