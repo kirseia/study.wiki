@@ -2,6 +2,12 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 6
+- [iOS 13의 비전 라이브러리](https://qiita.com/shu223/items/c59e5854396d66ee00dd)
+    - 이미지 유사도, 동물 디텍션, detection 추적 (depth camera 같은?), 세그멘테이션, 소리 분석, CIFilter 관련 변경 등등
+- [iOS Library Cheet Sheet](https://qiita.com/kntkymt/items/ad0ec4da3f510b885bea)
+- [Firebase Translate text with ML Kit on iOS](https://firebase.google.com/docs/ml-kit/ios/translate-text)
+    - 언어 모델이 다운되어있으면 오프라인도 가능
+    - Ref. https://qiita.com/iincho/items/383292240a04162b1e63
 - [iOS 13 변화점](https://github.com/kirseia/study/wiki/iOS-13-%EB%B3%80%ED%99%94)
 - [iOS 13부터 사용될 시스템 이미지 접근하기](https://github.com/kirseia/study/wiki/iOS13-%EC%9D%B4%ED%9B%84-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%91%EA%B7%BC%ED%95%98%EA%B8%B0)
 - [iOS 13의 Dark mode](https://github.com/kirseia/study/wiki/Dark-Mode)
