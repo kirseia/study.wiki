@@ -13,6 +13,7 @@
 - UIKit / SwiftUI 섞어서 사용 가능함 
 
 - [퀵 스타트](https://www.hackingwithswift.com/quick-start/swiftui)
+    - [정리](https://github.com/kirseia/study/wiki/SwiftUI-Study)
 
 - SwiftUI Data Flow
     - https://qiita.com/shiz/items/6eaf87fa79499623306a
