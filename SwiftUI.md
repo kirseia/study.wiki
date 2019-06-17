@@ -6,6 +6,11 @@
 - 내용을 dyanmic 하게 로드해서 테스트도 할 수 있음
 - 디바이스를 종류별로 미리 설정해서 프리뷰도 할 수 있음 (iphone 8, iphone xs 등 다른 타입 2가지를 동시에 로드 가능)
 
+- 겁나 빠르다고 함.
+- Autolayout 은 SwiftUI에서 사용하지 않음, flexible box layout system을 사용함
+- 아직은 UITableView 같은건 SwiftUI로 완전 대체할 수 없음
+- 색이 약간 다름. dark mode / light mode에 적합하게 알아서 컨트롤 됨
+
 - [퀵 스타트](https://www.hackingwithswift.com/quick-start/swiftui)
 
 - SwiftUI Data Flow
