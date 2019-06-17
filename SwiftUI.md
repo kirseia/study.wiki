@@ -6,6 +6,7 @@
 - 내용을 dyanmic 하게 로드해서 테스트도 할 수 있음
 - 디바이스를 종류별로 미리 설정해서 프리뷰도 할 수 있음 (iphone 8, iphone xs 등 다른 타입 2가지를 동시에 로드 가능)
 
+- [퀵 스타트](https://www.hackingwithswift.com/quick-start/swiftui)
 
 - SwiftUI Data Flow
     - https://qiita.com/shiz/items/6eaf87fa79499623306a
