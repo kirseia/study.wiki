@@ -13,7 +13,7 @@
 - [iOS 13 변화점](https://github.com/kirseia/study/wiki/iOS-13-%EB%B3%80%ED%99%94)
 - [iOS 13부터 사용될 시스템 이미지 접근하기](https://github.com/kirseia/study/wiki/iOS13-%EC%9D%B4%ED%9B%84-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%91%EA%B7%BC%ED%95%98%EA%B8%B0)
 - [iOS 13의 Dark mode](https://github.com/kirseia/study/wiki/Dark-Mode)
-- [SwiftUI](https://github.com/kirseia/study/wiki/SwiftUI)
+- [SwiftUI](https://github.com/kirseia/study/wiki/SwiftUI) - [공부](https://github.com/kirseia/study/wiki/SwiftUI-Study)
 - [Combine Framework](https://github.com/kirseia/study/wiki/Combine-Framework)
 
 ##### 2019. 5
