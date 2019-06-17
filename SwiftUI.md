@@ -10,6 +10,7 @@
 - Autolayout 은 SwiftUI에서 사용하지 않음, flexible box layout system을 사용함
 - 아직은 UITableView 같은건 SwiftUI로 완전 대체할 수 없음
 - 색이 약간 다름. dark mode / light mode에 적합하게 알아서 컨트롤 됨
+- UIKit / SwiftUI 섞어서 사용 가능함 
 
 - [퀵 스타트](https://www.hackingwithswift.com/quick-start/swiftui)
 
