@@ -130,4 +130,37 @@ struct ContentView_Previews : PreviewProvider {
 
 #### * 상태 이용하기
 
-- 
+- 선언형 vs 명령형 프로그래밍
+- Reactive 스타일 = 선언형 프로그래밍 스타일
+    - 명령형은 하나하나 열거하는데 반해 , 선언형은 결국 뭘 하고 싶은지를 정해놓는다고 생각하면 될 듯.
+    - 예를 들어 식당에 가서 밥을 먹으려고 하면...
+    - 명령형은 식당에 간다 -> 둘러본다 -> 자리를 확인한다 -> 인원수에 맞는지 체크한다 -> 자리에 가서 앉는다.
+    - 선언형은 식당에서 인원수에 해당하는 인원이 앉을 수 있는지 물어본다. 
+
+    - (-_- 설명이 뭔가 이상하지만...)
+    - 자세한건 Reactive 쪽을 살펴보는게...
+
+
+- 암튼 Binding 을 이제 이용할 수 있게 되었음.
+
+```swift
+struct ContentView : View {
+    @State var showGreeting = true
+
+    var body: some View {
+        VStack {
+            Toggle(isOn: $showGreeting) {
+                Text("Show welcome message")
+            }.padding()
+
+            if showGreeting {
+                Text("Hello World!")
+            }
+        }
+    }
+}
+```
+
+@State 를 이용해서 상태값을 활용할 수 있게 됨
+
+- [ ] Toggle 안에는 $showGreeting 인데 if 에는 showGreeting이 바로 들어감. 무슨 차이일까?
