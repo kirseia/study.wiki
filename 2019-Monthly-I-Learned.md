@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 6
+- [선언형(Declarative) vs 명령형 프로그래밍(Imperative)](https://github.com/chocoma87/ToyProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-6-(Imperative-vs-Declarative-Programming))
 - [[weak self] 는 언제 쓸까?](https://medium.com/flawless-app-stories/you-dont-always-need-weak-self-a778bec505ef)
 - [UIRefreshControl + UITable](https://useyourloaf.com/blog/refresh-control-changes-in-ios-10/)
 - [맥에서 음성 읽기 기능 활용하기](https://github.com/kirseia/study/wiki/%EB%A7%A5%EC%97%90%EC%84%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%9D%BD%EA%B8%B0(TTS)-%EA%B8%B0%EB%8A%A5-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
