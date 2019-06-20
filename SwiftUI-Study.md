@@ -42,3 +42,92 @@ var body: some View {
 
 와 같이 Group 을 묶어서 특정 뷰 타입을 return 하지 않을 때 처리 할 수 있음.
 AnyView를 써도 되지만 좀 더 복잡함. 
+
+#### * Loop 사용하기
+
+- ForEach() 를 사용하면 됨
+```swift
+struct ContentView : View {
+    let colors: [Color] = [.red, .green, .blue]
+
+    var body: some View {
+        VStack {
+            ForEach(colors.identified(by: \.self)) { color in
+                Text(color.description.capitalized)
+                    .padding()
+                    .background(color)
+            }
+        }
+    }
+}
+```
+
+특정 타입의 값을 가져오기위해서는 identified(by:)를 사용해야 함. 
+뷰를 찾기 위해서 필요한 값
+
+#### * Environment 가져오기  (**동작 안하는 듯??**)
+
+```swift
+struct ContentView : View {
+    @Environment(\.horizontalSizeClass) var horizontalSizeClass: UserInterfaceSizeClass?
+
+    var body: some View {
+        if horizontalSizeClass == .compact {
+            return Text("Compact")
+        } else {
+            return Text("Regular")
+        }
+    }
+}
+```
+
+- 왜 인지 동작 안함. 
+
+// https://www.hackingwithswift.com/quick-start/swiftui/how-to-create-different-layouts-using-size-classes
+
+#### * 뷰를 safe area 넘어에 위치 시키기
+
+- 기본적으로 SwiftUI 는 safeArea 안에 놓이게 되어있음.
+
+```swift
+Text("Hello World")
+    .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
+    .background(Color.red)
+    .edgesIgnoringSafeArea(.all)
+```
+
+// 프리뷰상에서 safe area를 넘지 않음. 왜 동작 안하는지 모르겠음 -_-)
+- [ ] 기기에서 돌려봐야 알 듯
+
+// https://www.hackingwithswift.com/quick-start/swiftui/how-to-place-content-outside-the-safe-area
+
+
+#### * Preview 여러 장비 세팅하기
+
+```swift
+#if DEBUG
+struct ContentView_Previews : PreviewProvider {
+   static var previews: some View {
+      Group {
+         ContentView()
+            .previewDevice(PreviewDevice(rawValue: "iPhone SE"))
+            .previewDisplayName("iPhone SE")
+
+         ContentView()
+            .previewDevice(PreviewDevice(rawValue: "iPhone XS Max"))
+            .previewDisplayName("iPhone XS Max")
+      }
+   }
+}
+#endif
+```
+
+// rawValue를 쓰는게 불편. 아마도 정식에서는 enum 같은걸로 바로 붙일 수 있지 않을라나
+
+// https://www.hackingwithswift.com/quick-start/swiftui/how-to-preview-your-layout-in-different-devices
+
+
+
+#### * 상태 이용하기
+
+- 
