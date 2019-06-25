@@ -542,3 +542,25 @@ struct ContentView : View {
 }
 ```
 - Group 스타일 만들기
+
+
+#### List 아이템은 묵시적으로 HStack으로 감싸져 있음
+
+```swift
+struct ContentView : View {
+    let users = [User(), User(), User()]
+
+    var body: some View {
+        List(users) { user in
+            Image("paul-hudson")
+                .resizable()
+                .frame(width: 40, height: 40)
+            Text(user.username)
+        }
+    }
+}
+```
+
+- Image 와 Text는 HStack으로 감싸진것처럼 옆으로 나란히 나온다.
+
+- [ ] 리스트의 최소 높이를 더 줄이고 싶으면 어떻게 하지? HStack을 키우면 늘어나는데 줄인다고 더 줄어들진 않는데...
