@@ -142,6 +142,7 @@ struct ContentView_Previews : PreviewProvider {
 
 
 - 암튼 Binding 을 이제 이용할 수 있게 되었음.
+@State 로 변수 만들고, 각 UI에서 binding 지원하는 곳에서 $변수 로 세팅 가능, 사용은 그냥 변수 이름으로 사용 할 수 있음 
 
 ```swift
 struct ContentView : View {
@@ -164,3 +165,92 @@ struct ContentView : View {
 @State 를 이용해서 상태값을 활용할 수 있게 됨
 
 - [ ] Toggle 안에는 $showGreeting 인데 if 에는 showGreeting이 바로 들어감. 무슨 차이일까?
+
+
+#### Picker 사용
+```
+struct ContentView : View {
+    var dateFormatter: DateFormatter {
+        let formatter = DateFormatter()
+        formatter.dateStyle = .long
+        return formatter
+    }
+
+    @State var birthDate = Date()
+
+    var body: some View {
+        VStack {
+            DatePicker(
+                $birthDate,
+                maximumDate: Date(),
+                displayedComponents: .date
+            )
+
+            Text("Date is \(birthDate, formatter: dateFormatter)")
+        }
+    }
+}
+```
+
+#### Gesture 달기
+
+```
+Image("example-image")
+    .tapAction(count: 2) {
+        print("Double tapped!")
+    }
+```
+
+```
+struct ContentView : View {
+    @State private var scale: Length = 1.0
+
+    var body: some View {
+        Image("example-image")
+            .scaleEffect(scale)
+
+            .gesture(
+                TapGesture()
+                    .onEnded { _ in
+                        self.scale += 0.1
+                    }
+            )
+    }
+}
+```
+
+
+#### 뷰 생명 주기 이벤트 받기 (appear / disappear)
+
+```
+struct ContentView : View {
+    var body: some View {
+        NavigationView {
+            NavigationButton(destination: DetailView()) {
+                Text("Hello World")
+            }
+        }.onAppear {
+            print("ContentView appeared!")
+        }.onDisappear {
+            print("ContentView disappeared!")
+        }
+    }
+}
+
+struct DetailView : View {
+    var body: some View {
+        VStack {
+            Text("Second View")
+        }.onAppear {
+                print("DetailView appeared!")
+        }.onDisappear {
+                print("DetailView disappeared!")
+        }
+    }
+}
+```
+
+.onAppear { } 
+.onDisappear { }
+
+활용해서 사용 가능 
