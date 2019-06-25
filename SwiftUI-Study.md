@@ -168,7 +168,7 @@ struct ContentView : View {
 
 
 #### Picker 사용
-```
+```swift
 struct ContentView : View {
     var dateFormatter: DateFormatter {
         let formatter = DateFormatter()
@@ -194,14 +194,14 @@ struct ContentView : View {
 
 #### Gesture 달기
 
-```
+```swift
 Image("example-image")
     .tapAction(count: 2) {
         print("Double tapped!")
     }
 ```
 
-```
+```swift
 struct ContentView : View {
     @State private var scale: Length = 1.0
 
@@ -222,7 +222,7 @@ struct ContentView : View {
 
 #### 뷰 생명 주기 이벤트 받기 (appear / disappear)
 
-```
+```swift
 struct ContentView : View {
     var body: some View {
         NavigationView {
@@ -254,3 +254,291 @@ struct DetailView : View {
 .onDisappear { }
 
 활용해서 사용 가능 
+
+- [x] 근데 실제 실행해보면 print 가 실행이 안됨. debug도 안됨. 원래 안되는지 확인 필요
+    - https://www.hackingwithswift.com/quick-start/swiftui/swiftui-tips-and-tricks 
+    - How to make print() work 참고, play 버튼에 우클릭해서 debug preview 하면 됨 
+
+- [x] onDisappear() 는 호출이 안됨 - xcode 11 beta 1 에서는 안되는 듯
+
+#### @ObjectBinding, @State, @EnvironmentObject 차이?
+
+// https://www.hackingwithswift.com/quick-start/swiftui/whats-the-difference-between-objectbinding-state-and-environmentobject
+
+- @State : 일반 적인 상태 저장용
+- @ObjectBinding : 커스텀 타입이나 여러 뷰에 걸쳐서 공유되는 값들에 사용 
+    - @ObjectBinding을 사용하려면 BindableObject protocol 을 구현해야 함
+    - BindableObject 는 didChange 하나만 구현하면 되긴 함. - **반드시 main thread에서 해야 함**
+    - **가장 유용함**
+- @EnvironmentObject 
+    - 어플리케이션에서 사용되는 값, 모든 뷰에 공유 됨. static 변수 같은... 
+
+
+#### @ObjectBinding 사용하기
+
+```swift
+class UserSettings: BindableObject {
+    var didChange = PassthroughSubject<Void, Never>()
+
+    var score = 0 {
+        didSet {
+            didChange.send(())
+        }
+    }
+}
+
+struct ContentView : View {
+    @ObjectBinding var settings = UserSettings() // <- not private !!!
+
+    var body: some View {
+        VStack {
+            Text("Your score is \(settings.score)")
+            Button(action: {
+                self.settings.score += 1
+            }) {
+                Text("Increase Score")
+            }
+        }
+    }
+}
+```
+
+@ObjectBinding 은 private 이 아님. 왜냐하면 다른 뷰에서 써야 하니까 (보통 shared 하기 위해서 만든거니까...)
+
+
+#### @ObjectBinding 다른 뷰랑 공유하기 
+
+
+#### @EnvironmentObject 사용해보기
+
+SceneDelegate.swift 에 var settings = UserSettings() 를 추가한다. 
+```swift
+let window = UIWindow(frame: UIScreen.main.bounds)
+window.rootViewController = UIHostingController(rootView: ContentView())
+
+->
+
+window.rootViewController = UIHostingController(rootView: ContentView().environmentObject(settings)
+```
+
+```swift
+struct ContentView : View {
+    @EnvironmentObject var settings: UserSettings
+
+    var body: some View {
+        NavigationView {
+            VStack {
+                // A button that writes to the environment settings
+                Button(action: {
+                    self.settings.score += 1
+                }) {
+                    Text("Increase Score")
+                }
+
+                NavigationButton(destination: DetailView()) {
+                    Text("Show Detail View")
+                }
+            }
+        }
+    }
+}
+
+struct DetailView: View {
+    @EnvironmentObject var settings: UserSettings
+
+    var body: some View {
+        // A text view that reads from the environment settings
+        Text("Score: \(settings.score)")
+    }
+}
+```
+
+하면 된다는데 왜 빌드가 안될까...
+
+#### List - UITableView 와 비슷한 것
+
+```swift
+struct RestaurantRow: View {
+    var name: String
+
+    var body: some View {
+        Text("Restaurant: \(name)")
+    }
+}
+
+struct ContentView: View {
+    var body: some View {
+        List {
+            RestaurantRow(name: "Joe's Original")
+            RestaurantRow(name: "The Real Joe's Original")
+            RestaurantRow(name: "Original Joe's")
+        }
+    }
+}
+```
+
+- List 에 다른 타입이 들어가도 됨
+
+- 여러 타입을 사용하려면 각 아이템을 identify 할 수 있어야 함 -> Identifiable protocol을 구현해주면 됨
+
+```swift
+struct Restaurant: Identifiable {
+    var id = UUID()
+    var name: String
+}
+
+struct RestaurantRow: View {
+    var restaurant: Restaurant
+
+    var body: some View {
+        Text("Come and eat at \(restaurant.name)")
+    }
+}
+
+struct ContentView: View {
+    var body: some View {
+        let first = Restaurant(name: "Joe's Original")
+        let second = Restaurant(name: "The Real Joe's Original")
+        let third = Restaurant(name: "Original Joe's")
+        let restaurants = [first, second, third]
+
+        return List(restaurants) { restaurant in
+            RestaurantRow(restaurant: restaurant)
+        }
+    }
+}
+```
+
+OR
+
+```swift
+struct Restaurant: View, Identifiable {
+    var id = UUID()
+    var name: String
+   
+    var body: some View {
+        Text("name : \(name)")
+    }
+}
+
+struct ListView: View {
+    var body: some View {
+        List {
+            Restaurant(name: "kfc")
+            Restaurant(name: "lotteria")
+        }
+    }
+}
+```
+
+#### List 조작하기
+
+```swift
+struct ContentView : View {
+    @State var users = ["Paul", "Taylor", "Adele"]
+
+    var body: some View {
+        NavigationView {
+            List {
+                ForEach(users.identified(by: \.self)) { user in
+                    Text(user)
+                }
+                .onDelete(perform: delete)
+            }
+        }
+    }
+
+    func delete(at offsets: IndexSet) {
+        if let first = offsets.first {
+            users.remove(at: first)
+        }
+    }
+}
+```
+
+좌로 밀면 delete 가 나오고 적용 가능함
+
+```swift
+struct ContentView : View {
+    @State var users = ["Paul", "Taylor", "Adele"]
+
+    var body: some View {
+        NavigationView {
+            List {
+                ForEach(users.identified(by: \.self)) { user in
+                    Text(user)
+                }
+                .onMove(perform: move)
+            }
+            .navigationBarItems(trailing: EditButton())
+        }
+    }
+
+    func move(from source: IndexSet, to destination: Int) {
+        // sort the indexes low to high
+        let reversedSource = source.sorted()
+
+        // then loop from the back to avoid reordering problems
+        for index in reversedSource.reversed() { 
+            // for each item, remove it and insert it at the destination
+            users.insert(users.remove(at: index), at: destination)
+        }
+    }
+}
+```
+
+- .navigationBarItems(trailing: EditButton()) 이거 추가 안하면 동작 안함.
+- edit 버튼 누르면 삭제 가능
+
+#### List에 Section 추가
+
+```swift
+struct ContentView : View {
+    var body: some View {
+        List {
+            Section(header: Text("Important tasks")) {
+                TaskRow()
+                TaskRow()
+                TaskRow()
+            }
+
+            Section(header: Text("Other tasks")) {
+                TaskRow()
+                TaskRow()
+                TaskRow()
+            }
+        }
+    }
+}
+```
+
+간단. 그냥 section 추가 하면 됨. Section에는 header / footer 도 사용 가능
+
+```swift
+Section(header: Text("Other tasks"), footer: Text("End")) {
+    TaskRow()
+    TaskRow()
+    TaskRow()
+}
+```
+
+```swift
+struct ExampleRow: View {
+    var body: some View {
+        Text("Example Row")
+    }
+}
+
+struct ContentView : View {
+    var body: some View {
+        List {
+            Section(header: Text("Examples")) {
+                ExampleRow()
+                ExampleRow()
+                ExampleRow()
+            }
+        }.listStyle(.grouped)
+    }
+}
+```
+- Group 스타일 만들기
