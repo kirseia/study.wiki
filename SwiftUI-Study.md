@@ -1,5 +1,6 @@
 ### SwiftUI 공부 (with hackingwithswift.com)
 - Ref. https://www.hackingwithswift.com/quick-start/swiftui
+- Ref. https://www.hackingwithswift.com/quick-start/swiftui/swiftui-tips-and-tricks
 
 - 준비물
     - osx 10.15 beta + xcode 11 beta 
@@ -24,6 +25,8 @@ struct 뷰_이름: View {
 
 Text(), Rectangle(), Circle(), HStack(), VStack(), ZStack() 등등
 배경색, 채움색, padding, scale 등등 다양한 옵션 선택 가능
+
+- [x] 프리뷰는 Option + Cmd + P 로 바로 reload & resume 가능 
 
 #### * 타입이 정해져있지 않은 뷰 
 // https://www.hackingwithswift.com/quick-start/swiftui/how-to-return-different-view-types
@@ -564,3 +567,30 @@ struct ContentView : View {
 - Image 와 Text는 HStack으로 감싸진것처럼 옆으로 나란히 나온다.
 
 - [ ] 리스트의 최소 높이를 더 줄이고 싶으면 어떻게 하지? HStack을 키우면 늘어나는데 줄인다고 더 줄어들진 않는데...
+
+
+#### 반복적인 Style 미리 만들어서 사용하기
+
+- ViewModifier 라고 함
+
+```swift
+struct PrimaryLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .padding()
+            .background(Color.black)
+            .foregroundColor(Color.white)
+            .font(.largeTitle)
+            .cornerRadius(10)
+    }
+}
+```
+
+```swift
+struct ContentView : View {
+    var body: some View {
+        Text("Hello World")
+            .modifier(PrimaryLabel())
+    }
+}
+```
