@@ -568,6 +568,24 @@ struct ContentView : View {
 
 - [ ] 리스트의 최소 높이를 더 줄이고 싶으면 어떻게 하지? HStack을 키우면 늘어나는데 줄인다고 더 줄어들진 않는데...
 
+#### View 붙여 쓰기
+
+```swift
+struct ContentView : View {
+    var body: some View {
+        Text("Colored ")
+            .color(.red)
+        +
+        Text("SwifUI ")
+                .color(.green)
+        +
+        Text("Text")
+            .color(.blue)
+    }
+}
+```
+
+이런식으로 쓰면 붙어서 나옴, HStack 으로 붙이는건 Padding 같은게 기본으로 들어가는데, 위 방식은 text attributes 만 바꿔서 넣는 것처럼 동작 함. 
 
 #### 반복적인 Style 미리 만들어서 사용하기
 
@@ -594,3 +612,7 @@ struct ContentView : View {
     }
 }
 ```
+
+
+#### Form 사용하기
+- SwiftUI 의 Form 은 기본적으로 container 처럼 동작 (HStack 이나 VStack 처럼)
