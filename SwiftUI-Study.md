@@ -661,3 +661,25 @@ var body: some View {
     }
 }
 ```
+
+
+#### Alert 사용하기
+
+```swift
+struct ContentView : View {
+    @State var showingAlert = false
+
+    var body: some View {
+        Button(action: {
+            self.showingAlert = true
+        }) {
+            Text("Show Alert")
+        }
+            .presentation($showingAlert) {
+                Alert(title: Text("Are you sure you want to delete this?"), message: Text("There is no undo"), primaryButton: .destructive(Text("Delete")) {
+                        print("Deleting...")
+                }, secondaryButton: .cancel())
+            }
+    }
+}
+```
