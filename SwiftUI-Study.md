@@ -616,3 +616,48 @@ struct ContentView : View {
 
 #### Form 사용하기
 - SwiftUI 의 Form 은 기본적으로 container 처럼 동작 (HStack 이나 VStack 처럼)
+
+#### NavigationView
+
+```swift
+var body: some View {
+    NavigationView {
+        Text("SwiftUI")
+            .navigationBarTitle(Text("Welcome"), displayMode: .inline) // displayMode 로 large / inline 선택 가능
+            .navigationBarItems(trailing:
+                Button(action: {
+                    print("Help tapped!")
+                }) {
+                    Text("Help")
+                })
+    }
+}
+```
+
+#### SwiftUI view 갯수 제한
+
+- 최대 10개까지만 됨
+- 넘게 하려면 Group {} 을 활용하면 됨
+
+```swift
+var body: some View {
+    VStack {
+        Group {
+            Text("Line")
+            Text("Line")
+            Text("Line")
+            Text("Line")
+            Text("Line")
+            Text("Line")
+        }
+
+        Group {
+            Text("Line")
+            Text("Line")
+            Text("Line")
+            Text("Line")
+            Text("Line")
+        }
+    }
+}
+```
