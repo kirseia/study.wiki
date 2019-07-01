@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 6
+- [ViewController 전환 애니메이션(트랜지션, Transition)](https://www.raywenderlich.com/322-custom-uiviewcontroller-transitions-getting-started)
 - [선언형(Declarative) vs 명령형 프로그래밍(Imperative)](https://github.com/chocoma87/ToyProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-6-(Imperative-vs-Declarative-Programming))
 - [[weak self] 는 언제 쓸까?](https://medium.com/flawless-app-stories/you-dont-always-need-weak-self-a778bec505ef)
 - [UIRefreshControl + UITable](https://useyourloaf.com/blog/refresh-control-changes-in-ios-10/)
