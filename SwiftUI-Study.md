@@ -683,3 +683,191 @@ struct ContentView : View {
     }
 }
 ```
+
+
+#### 네비게이션 버튼으로 새 뷰 Push 하기 
+```swift
+struct DetailView: View {
+    var body: some View {
+        Text("Detail")
+    }
+}
+
+struct ContentView : View {
+    var body: some View {
+        NavigationView {
+            NavigationButton(destination: DetailView()) {
+                Text("Click")
+            }.navigationBarTitle(Text("Navigation"))
+        }
+    }
+}
+```
+
+- NavigationButton(destination: DetailView()) 이게 핵심.
+
+#### 리스트에서 보여주기 
+```swift
+struct RestaurantView: View {
+    var restaurant: Restaurant
+
+    var body: some View {
+        Text("Come and eat at \(restaurant.name)")
+            .font(.largeTitle)
+    }
+}
+
+struct ContentView: View {
+    var body: some View {
+        let first = Restaurant(name: "Joe's Original")
+        let restaurants = [first]
+
+        return NavigationView {
+            List(restaurants) { restaurant in
+                // RestaurantRow(restaurant: restaurant)
+                NavigationButton(destination: RestaurantView(restaurant: restaurant)) {
+                    RestaurantRow(restaurant: restaurant)
+                }
+            }.navigationBarTitle(Text("Select a restaurant"))
+        }
+    }
+}
+```
+
+#### 네비게이션 Push 대신 Present VC 하기 
+
+```swift
+struct DetailView: View {
+    var body: some View {
+        Text("Detail")
+    }
+}
+
+struct ContentView : View {
+    var body: some View {
+        PresentationButton(Text("Click to show"), destination: DetailView())
+    }
+}
+```
+
+#### 뷰에 커스텀 프레임 세팅하기
+
+```swift
+Button(action: {
+    print("Button tapped")
+}) {
+    Text("Welcome")
+        .frame(minWidth: 0, maxWidth: 200, minHeight: 0, maxHeight: 200)
+        .font(.largeTitle)
+}
+
+OR 
+
+Text("Please log in")
+.frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
+    .font(.largeTitle)
+    .foregroundColor(.white)
+    .background(Color.red)
+```
+
+```swift
+VStack {
+    Text("Home")
+    Text("Options")
+        .offset(y: 15)
+        .padding(.bottom, 15) // padding 없으면 아래 뷰랑 겹쳐서 나옴 
+    Text("Help")
+}
+```
+
+#### 뷰 데코레이션 순서 
+
+```swift
+Text("Hacking with Swift")
+    .background(Color.black)
+    .foregroundColor(.white)
+    .padding()
+
+
+Text("Hacking with Swift")
+    .padding()
+    .background(Color.black)
+    .foregroundColor(.white)
+```
+
+- 첫 번째는 컬러 적용 한 뒤에 확장하는거라서 패딩 영역에는 백그라운드 컬러가 들어가지 않음
+- 두 번째는 패딩 적용 한 뒤에 확장하는거라서 패딩 영역에 백그라운드 컬러가 들어감 
+
+```swift
+Text("Forecast: Sun")
+    .font(.largeTitle)
+    .foregroundColor(.white)
+    .padding()
+    .background(Color.red)
+    .padding()
+    .background(Color.orange)
+    .padding()
+    .background(Color.yellow)
+```
+
+- [ ] foregroundColor를 위 코드 처럼 넣으면 폰트 컬러가 white 가 안들어감, 
+- 마지막 background(Color.yellow) 뒤에 넣으면 잘 됨 (이유는?!)
+
+#### 기타 뷰 꾸미기
+
+```swift
+    Text("Hello world")
+        .border(Color.red, width: 4, cornerRadius: 16)
+```
+
+```swift
+    Text("Hacking with Swift")
+    .padding()
+    .shadow(color: .red, radius: 5)
+    .border(Color.red, width: 4)
+
+    Text("Hacking with Swift")
+    .padding()
+    .shadow(color: .red, radius: 5, x: 20, y: 20)
+    .border(Color.red, width: 4)
+    
+    Text("Hacking with Swift")
+    .padding()
+    .border(Color.red, width: 4)
+    .shadow(color: .red, radius: 5, x: 20, y: 20)
+
+    Text("Hacking with Swift")
+    .padding()
+    .border(Color.red, width: 4)
+    .clipped()
+    .shadow(color: .red, radius: 5, x: 20, y: 20)
+```
+
+- 첫 번째는 텍스트에 그림자, 두 번째도 텍스트에 그림자인데 x:20, y:20 위치 이동
+- 세 번째는 border에 그림자가 들어감
+- 네 번째는 clipped()를 하면 그 만큼만 보여줌. 
+
+#### 모양대로 자르기 
+```swift
+Button(action: {
+    print("Button tapped")
+}) {
+    Image(systemName: "bolt.fill")
+        .foregroundColor(.white)
+        .padding()
+        .background(Color.green)
+        .clipShape(Circle())
+}
+
+Button(action: {
+    print("Button tapped")
+}) {
+    Image(systemName: "bolt.fill")
+        .foregroundColor(.white)
+        .padding(EdgeInsets(top: 10, leading: 20, bottom: 10, trailing: 20))
+        .background(Color.green)
+        .clipShape(Capsule())
+}
+```
+
+- clipShape(Capsule()) -> 이건 cornerRadius + clipToBounds 한거랑 비슷함 
