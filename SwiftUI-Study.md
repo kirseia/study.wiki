@@ -871,3 +871,35 @@ Button(action: {
 ```
 
 - clipShape(Capsule()) -> 이건 cornerRadius + clipToBounds 한거랑 비슷함 
+
+#### 뷰 회전 처리
+```swift
+struct ContentView: View {
+    @State var rotation: Double = 0
+
+    var body: some View {
+        VStack {
+            Slider(value: $rotation, from: 0.0, through: 360.0, by: 1.0)
+            Text("Up we go")
+                .rotationEffect(.degrees(rotation))
+                // .rotationEffect(.radians(.pi))
+        }
+    }
+}
+```
+
+```swift
+struct ContentView: View {
+    @State var rotation: Double = 0
+
+    var body: some View {
+        VStack {
+            Slider(value: $rotation, from: 0.0, through: 360.0, by: 1.0)
+            Text("Up we go")
+                .rotationEffect(.degrees(rotation), anchor: UnitPoint(x: 0, y: 0))
+        }
+    }
+}
+```
+
+// anchor 지정해서 center 같은걸 지정할 수 있음 
