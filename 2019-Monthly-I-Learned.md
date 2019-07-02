@@ -4,6 +4,7 @@
 ##### 2019. 7
 - [CollectionView Cell Reordering](https://www.ioscreator.com/tutorials/reorder-collection-view-cells-ios-tutorial)
     - 핵심은 override func collectionView(_ collectionView: UICollectionView, moveItemAt sourceIndexPath: IndexPath, to destinationIndexPath: IndexPath) 를 구현 하는 것
+    - 또는 https://www.raywenderlich.com/9477-uicollectionview-tutorial-reusable-views-selection-and-reordering 참고, UICollectionViewDragDelegate 를 활용
 
 ##### 2019. 6
 - [ViewController 전환 애니메이션(트랜지션, Transition)](https://www.raywenderlich.com/322-custom-uiviewcontroller-transitions-getting-started)
