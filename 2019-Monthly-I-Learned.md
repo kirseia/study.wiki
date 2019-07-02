@@ -1,6 +1,10 @@
 ##### 꾸준할 수 있을것인가...
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
+##### 2019. 7
+- [CollectionView Cell Reordering](https://www.ioscreator.com/tutorials/reorder-collection-view-cells-ios-tutorial)
+    - 핵심은 override func collectionView(_ collectionView: UICollectionView, moveItemAt sourceIndexPath: IndexPath, to destinationIndexPath: IndexPath) 를 구현 하는 것
+
 ##### 2019. 6
 - [ViewController 전환 애니메이션(트랜지션, Transition)](https://www.raywenderlich.com/322-custom-uiviewcontroller-transitions-getting-started)
 - [선언형(Declarative) vs 명령형 프로그래밍(Imperative)](https://github.com/chocoma87/ToyProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-6-(Imperative-vs-Declarative-Programming))
