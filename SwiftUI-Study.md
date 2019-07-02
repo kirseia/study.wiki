@@ -960,3 +960,124 @@ Image("paul-hudson")
 Image("paul-hudson")
     .colorMultiply(.red)
 ```
+
+#### 애니메이션 처리
+```swift
+struct ContentView: View {
+    @State var angle: Double = 0
+    @State var borderThickness: Length = 1
+
+    var body: some View {
+        Button(action: {
+            self.angle += 45
+            self.borderThickness += 1
+        }) {
+            Text("Tap here")
+                .padding()
+                .border(Color.red, width: borderThickness)
+                .rotationEffect(.degrees(angle))
+                .animation(.basic())
+        }
+    }
+}
+
+Text("Tap here")
+    .scaleEffect(scale)
+    .animation(.basic(duration: 3))
+
+Text("Tap here")
+    .scaleEffect(scale)
+    .animation(.basic(curve: .easeIn))
+
+// spring 애니메이션 !
+Button(action: {
+    self.angle += 45
+}) {
+    Text("Tap here")
+        .padding()
+        .rotationEffect(.degrees(angle))
+        .animation(.spring(mass: 1, stiffness: 1, damping: 0.1, initialVelocity: 10))
+}
+
+```
+
+```swift
+struct ContentView : View {
+    @State var showingWelcome = false
+
+    var body: some View {
+        VStack {
+            Toggle(isOn: $showingWelcome.animation()) {
+                Text("Toggle label")
+            }
+
+            if showingWelcome {
+                Text("Hello World")
+            }
+        }
+    }
+}
+```
+
+-[ ] 원래라면 toggel 버튼 누르면 아래 text가 애니메이션되면서 나와야 하지만 버그 때문인지 동작 안함;
+
+
+```swift
+struct ContentView: View {
+    @State var opacity: Double = 1
+
+    var body: some View {
+        Button(action: {
+            withAnimation {
+                self.opacity -= 0.2
+            }
+        }) {
+            Text("Tap here")
+                .padding()
+                .opacity(opacity)
+        }
+    }
+}
+```
+
+// withAnimation { } 을 이용해서 시간이나 애니메이션 타입등을 지정할 수 있음
+
+
+#### 애니메이션 + Transition 
+
+```swift
+struct ContentView: View {
+    @State var showDetails = false
+
+    var body: some View {
+        VStack {
+            Button(action: {
+                withAnimation {
+                    self.showDetails.toggle()
+                }
+            }) {
+                Text("Tap to show details")
+            }
+
+            if showDetails {
+                Text("Details go here.")
+            }
+        }
+    }
+}
+
+// transition 정할 수 있음
+Text("Details go here.")
+    .transition(.move(edge: .bottom))
+
+// or
+
+Text("Details go here.")
+    .transition(.slide)
+
+// or
+
+Text("Details go here.")
+    .transition(.scale())
+```
+
