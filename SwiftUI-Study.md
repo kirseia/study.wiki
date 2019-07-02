@@ -903,3 +903,60 @@ struct ContentView: View {
 ```
 
 // anchor 지정해서 center 같은걸 지정할 수 있음 
+
+### 뷰 변형 기타 
+
+```swift
+// scale 조절
+Text("Hello world").scaleEffect(5)
+Text("Hello world").scaleEffect(5, anchor: UnitPoint(x: 1, y: 1))
+
+// corner Radius
+Text("Round Me")
+    .padding()
+    .background(Color.red)
+    .cornerRadius(25)
+
+// opacity - 아래는 텍스트 뷰 전체에 opacity 적용됨 
+Text("Now you see me")
+    .padding()
+    .background(Color.red)
+    .opacity(0.3)
+
+// accent color - Button text 가 accent color 가 됨 
+VStack {
+    Button(action: {}) {
+        Text("Tap here")
+    }
+}.accentColor(Color.orange)
+
+// mask 처리
+Image("stripes")
+    .resizable()
+    .frame(width: 300, height: 300)
+    .mask(Text("SWIFT!")
+        .font(Font.system(size: 72).weight(.black)))
+
+// blur 처리
+Image("paul-hudson")
+    .resizable()
+    .frame(width: 300, height: 300)
+    .blur(radius: 20)
+
+// blending 처리 - z-order를 이용, 아래처럼 blendMode이용해야 함
+ZStack {
+    Image("paul-hudson")
+    Image("example-image")
+        .blendMode(.multiply)
+}
+
+// constrast / saturation, colorMuliply 
+Image("paul-hudson")
+    .contrast(0.5)
+
+Image("paul-hudson")
+    .saturation(0.5)
+
+Image("paul-hudson")
+    .colorMultiply(.red)
+```
