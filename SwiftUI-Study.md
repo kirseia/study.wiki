@@ -1170,3 +1170,199 @@ struct ContentView: View {
     }
 }
 ```
+
+
+#### 뷰 합치기
+
+```swift
+
+// Text() 에 .font 하면 return type이 그대로 Text() 라서 가능
+var body: some View {
+    Text("SwiftUI ")
+        .font(.largeTitle)
+    + Text("is ")
+        .font(.headline)
+    + Text("awesome")
+        .font(.footnote)
+}
+
+// Text() 에 .foregroundColor 하면 return type이 변경되어서 동작하지 않음 
+Text("SwiftUI ")
+    .foregroundColor(.red)
++ Text("is ")
+    .foregroundColor(.orange)
++ Text("awesome")
+    .foregroundColor(.blue)
+```
+
+#### 뷰를 프로퍼티 처럼 사용하기
+```swift
+struct ContentView : View {
+    let title = Text("Paul Hudson")
+                    .font(.largeTitle)
+    let subtitle = Text("Author")
+                    .foregroundColor(.secondary)
+
+    var body: some View {
+        VStack {
+            title
+            subtitle
+        }
+    }
+}
+
+// 이렇게 한번 설정해놓고 추가로 .color() 처럼 변경 가능, 당연히 원본 title 을 변경하진 않음
+VStack {
+    title
+        .color(.red)
+    subtitle
+}
+```
+
+#### 뷰 modifier 만들기
+```swift
+struct PrimaryLabel: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .padding()
+            .background(Color.red)
+            .foregroundColor(Color.white)
+            .font(.largeTitle)
+    }
+}
+
+struct ContentView : View {
+    var body: some View {
+        Text("Hello, SwiftUI")
+            .modifier(PrimaryLabel())
+    }
+}
+```
+
+#### 디버그 프리뷰 설정
+
+```swift
+#if DEBUG
+struct ContentView_Previews : PreviewProvider {
+   static var previews: some View {
+      Group {
+         ContentView()
+            .environment(\.sizeCategory, .extraSmall)
+
+         ContentView()
+
+         ContentView()
+            .environment(\.sizeCategory, .accessibilityExtraExtraExtraLarge)   
+      }
+   }
+}
+#endif
+
+#if DEBUG
+struct ContentView_Previews : PreviewProvider {
+   static var previews: some View {
+      Group {
+         ContentView()
+            .environment(\.colorScheme, .light)
+
+         ContentView()
+            .environment(\.colorScheme, .dark)
+      }
+   }
+}
+#endif
+
+#if DEBUG
+struct ContentView_Previews : PreviewProvider {
+   static var previews: some View {
+      Group {
+         ContentView()
+            .previewDevice(PreviewDevice(rawValue: "iPhone SE"))
+            .previewDisplayName("iPhone SE")
+
+         ContentView()
+            .previewDevice(PreviewDevice(rawValue: "iPhone XS Max"))
+            .previewDisplayName("iPhone XS Max")
+      }
+   }
+}
+#endif
+
+// NavigationView 를 debug view에서 붙여서 테스트 할 수도 있음. 
+#if DEBUG
+struct ContentView_Previews : PreviewProvider {
+   static var previews: some View {
+      NavigationView {
+         ContentView()
+      }
+   }
+}
+#endif
+```
+
+#### SwiftUI View 프로파일링 하기
+
+- Ref. https://www.hackingwithswift.com/quick-start/swiftui/how-to-use-instruments-to-profile-your-swiftui-code-and-identify-slow-layouts
+
+```swift
+import Combine
+import SwiftUI
+
+class FrequentUpdater: BindableObject {
+   var didChange = PassthroughSubject<Void, Never>()
+   var timer: Timer?
+
+   init() {
+      timer = Timer.scheduledTimer(
+         withTimeInterval: 0.01,
+         repeats: true
+      ) { _ in
+         self.didChange.send(())
+      }
+   }
+}
+
+struct ContentView : View {
+   @ObjectBinding var updater = FrequentUpdater()
+   @State var tapCount = 0
+
+   var body: some View {
+      VStack {
+         Text("\(UUID().uuidString)")
+
+         Button(action: {
+            self.tapCount += 1
+         }) {
+            Text("Tap count: \(tapCount)")
+         }
+      }
+   }
+}
+```
+
+- 위 코드에 버튼을 탭하면 그때부터 uuid가 계속 변경되는 것을 확인 할 수 있음.
+- 스트래스 테스트용 코드
+- Cmt + I 로 Instrument 를 실행하면 SwiftUI 아이콘이 추가되있음. 그거 실행
+- 'View Body' - 뷰가 얼마나 많이 만들어지고, 뷰 생성에 시간이 얼마 소요되는지를 보여줌 
+    - 실제로 보면 뷰가 병합되있는것을 볼 수 있음, VStack 같은게 보일거라는 기대는 하지마세요 라고... 
+    - 시간은 min/max, avg 등등이 있어서 좋음 
+- 'View Properties' - 뷰들에 어떤 프로퍼티가 있는지, 시간에 따라 어떻게 변화되는지 보여줌
+- 'Core Animation Commits' - Core Animation 이 얼마나 commit 되었는지 보여줌
+- 'Time Profiler'  - function call 이 시간이 얼마나 소요됐는지 보여줌 
+
+
+
+
+#### [Tips & Tricks](https://www.hackingwithswift.com/quick-start/swiftui/swiftui-tips-and-tricks)
+
+- resume the live preview - Option + Cmd + P 로 
+- @State 는 private 으로 만들자
+- 디자인 보기 위해서 TextField나 Slider 등에 binding 될 변수를 넣어주는게 귀찮다면 .constant 를 활용하면 됨
+```swift
+TextField(.constant("Hello"))
+    .textFieldStyle(.roundedBorder)
+
+Slider(value: .constant(0.5))
+```
+- 10개 제한되는 뷰를 더 넣고 싶다면, Group으로 넣으면 됨 
+- UIColor 말고 Color.red는 symantic color 라서 순수 red가 아님, light / dark mode 에 따라서 변하는 색. 
