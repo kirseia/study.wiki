@@ -11,6 +11,13 @@
 - UICollectionView / UITextView 는 대체 불가
 
 
+#### 목표
+
+- [ ] 기본적인 UI 사용을 익혀서 뷰를 구성할 수 있다
+- [ ] 애니메이션 처리 해본다
+- [ ] 기본 Storyboard / xib 랑 같이 사용 할 수 있나 알아본다
+
+
 #### * 기본 뷰 만들기
 ```swift
 struct 뷰_이름: View {
@@ -1079,5 +1086,87 @@ Text("Details go here.")
 
 Text("Details go here.")
     .transition(.scale())
+
+// combine & custom transition
+Text("Details go here.").transition(AnyTransition.opacity.combined(with: .slide))
+
+// ->
+
+extension AnyTransition {
+    static var moveAndScale: AnyTransition {
+        AnyTransition.move(edge: .bottom).combined(with: .scale())
+    }
+}
+
+Text("Details go here.").transition(.moveAndScale)
+
+// 보여질때랑 사라질때 서로 다른 애니메이션 사용하기 - .asymmetric 을 사용하면 됨 
+Text("Details go here.").transition(.asymmetric(insertion: .move(edge: .leading), removal: .move(edge: .bottom)))
 ```
 
+
+#### Custom View 합쳐서 사용하기
+```swift
+struct User {
+    var name: String
+    var jobTitle: String
+    var emailAddress: String
+    var profilePicture: String
+}
+
+struct ProfilePicture: View {
+    var imageName: String
+
+    var body: some View {
+        Image(imageName)
+            .resizable()
+            .frame(width: 100, height: 100)
+            .clipShape(Circle())
+    }
+}
+
+struct EmailAddress: View {
+    var address: String
+
+    var body: some View {
+        HStack {
+            Image(systemName: "envelope")
+            Text(address)
+        }
+    }
+}
+
+struct UserDetails: View {
+    var user: User
+
+    var body: some View {
+        VStack(alignment: .leading) {
+            Text(user.name)
+                .font(.largeTitle)
+                .foregroundColor(.primary)
+            Text(user.jobTitle)
+                .foregroundColor(.secondary)
+            EmailAddress(address: user.emailAddress)
+        }
+    }
+}
+
+struct UserView: View {
+    var user: User
+
+    var body: some View {
+        HStack {
+            ProfilePicture(imageName: user.profilePicture)
+            UserDetails(user: user)
+        }
+    }
+}
+
+struct ContentView: View {
+    let user = User(name: "Paul Hudson", jobTitle: "Editor, Hacking with Swift", emailAddress: "paul@hackingwithswift.com", profilePicture: "paul-hudson")
+
+    var body: some View {
+        UserView(user: user)
+    }
+}
+```
