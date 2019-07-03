@@ -13,10 +13,19 @@
 
 #### 목표
 
-- [ ] 기본적인 UI 사용을 익혀서 뷰를 구성할 수 있다
-- [ ] 애니메이션 처리 해본다
-- [ ] 기본 Storyboard / xib 랑 같이 사용 할 수 있나 알아본다
+- [x] 기본적인 UI 사용을 익혀서 뷰를 구성할 수 있다
+- [x] 애니메이션 처리 해본다
+- [x] 기본 Storyboard / xib 랑 같이 사용 할 수 있나 알아본다
+    - SwiftUI 에서 XIB / Storyboard의 view를 사용 할 수 있다.
+    - storyboard 사용 가능함 
+        - viewController 로 사용은 안되고, viewController의 view를 이용할 수 있음
+    - xib 사용 가능함 
+        - UIViewRepresentable protocol 을 활용하면 됨 
+        - Ref. https://wwdcbysundell.com/2019/swiftui-common-questions/
+        - Ref. https://qiita.com/kntkymt/items/dcb0a1bf70a83ba6b3c9
 
+- [ ] ViewController 처리 
+ - UIViewControllerRepresentable
 
 #### * 기본 뷰 만들기
 ```swift
