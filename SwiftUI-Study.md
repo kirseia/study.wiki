@@ -1376,3 +1376,11 @@ Slider(value: .constant(0.5))
 - 10개 제한되는 뷰를 더 넣고 싶다면, Group으로 넣으면 됨 
 - UIColor 말고 Color.red는 symantic color 라서 순수 red가 아님, light / dark mode 에 따라서 변하는 색. 
 - 프리뷰에서 Cmd + Click 해서 Extract View 라던가 다양한 기능을 쓸 수 있음
+
+
+### Apple Swift Tutorials
+
+- https://developer.apple.com/tutorials/swiftui/tutorials
+
+1) SwiftUI Essentials
+    - 뷰 만들고 합치는 것. 
