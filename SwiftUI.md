@@ -19,5 +19,22 @@
     - https://qiita.com/shiz/items/6eaf87fa79499623306a
     - https://developer.apple.com/videos/play/wwdc2019/226/
 
-#### Ref. 
-- https://developer.apple.com/tutorials/swiftui/tutorials
+- 애플 Tutorial
+    - https://developer.apple.com/tutorials/swiftui/tutorials
+
+- SwiftUI WWDC 세션 모음
+    - https://developer.apple.com/videos/
+
+    - [Introducing SwiftUI: Building Your First App](https://developer.apple.com/videos/play/wwdc2019/204/)
+    - [SwiftUI Essentials](https://developer.apple.com/videos/play/wwdc2019/216/)
+    - [Integrating SwiftUI](https://developer.apple.com/videos/play/wwdc2019/231/)
+    - [Building Custom Views with SwiftUI](https://developer.apple.com/videos/play/wwdc2019/237/)
+    - [SwiftUI On All Devices](https://developer.apple.com/videos/play/wwdc2019/240/)
+    - [SwiftUI on watchOS](https://developer.apple.com/videos/play/wwdc2019/219/)
+    - [Data Flow Through SwiftUI](https://developer.apple.com/videos/play/wwdc2019/226/)
+    - [Accessibility in SwiftUI](https://developer.apple.com/videos/play/wwdc2019/238/)
+
+
+- 공부 자료
+    - https://github.com/Juanpe/About-SwiftUI
+
