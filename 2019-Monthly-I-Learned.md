@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [Notification 사용](https://medium.com/flawless-app-stories/ios-remote-push-notifications-in-a-nutshell-d05f5ccac252)
+- [애플 앱스토어 앱 등록 방법](https://ithub.tistory.com/95)
 - [이미지에 Tint Color 바로 반영하기](https://qiita.com/ttiger55/items/50c0870195af14ede15a)
     - 한 줄 요약 - self.imageView.tintColorDidChange() 가 호출되어야 하는데 그냥 Storyboard에서 세팅하면 안되서 코드로 호출해주면 됨. 상속 받아서 awakeFromNib을 override 한 뒤에 세팅해주면 됨
 - [다크모드에서의 Color 사용](https://github.com/kirseia/study/wiki/Dark-mode-%EC%97%90%EC%84%9C%EC%9D%98-Color-%EC%82%AC%EC%9A%A9)
