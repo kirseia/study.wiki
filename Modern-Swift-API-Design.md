@@ -1,4 +1,4 @@
-## Modern Swift API Design
+## [Modern Swift API Design](https://developer.apple.com/videos/play/wwdc2019/415/)
 
 - Clarity at the point of use
 - No Prefixes in Swift-only Frameworks
