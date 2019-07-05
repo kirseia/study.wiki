@@ -6,6 +6,12 @@
     - osx 10.15 beta + xcode 11 beta 
     - **osx 10.15 beta 가 없으면 SwiftUI 의 Preview가 동작하지 않습니다**
 
+#### 만들어보기
+
+- TabbedView를 포함하기
+- 첫 번째 탭은 List 를 포함하고, Detail View를 가지고 있음. - List <-> Detail view 사이에 @ObjectBinding 로 데이터 전달
+- 두 번째 탭은 Setting, Setting에 있는 어떤 값을 @EnvironmentObject 로 저장해서 list/detail 에서 사용할 수 있게 하기
+
 #### [UIKit -> SwiftUI 만들기](https://www.hackingwithswift.com/quick-start/swiftui/migrating-from-uikit-to-swiftui)
 - 모든 UIKit을 SwiftUI로 대체할 순 없음
 - UICollectionView / UITextView 는 대체 불가
@@ -1377,10 +1383,14 @@ Slider(value: .constant(0.5))
 - UIColor 말고 Color.red는 symantic color 라서 순수 red가 아님, light / dark mode 에 따라서 변하는 색. 
 - 프리뷰에서 Cmd + Click 해서 Extract View 라던가 다양한 기능을 쓸 수 있음
 
+#### TabbedView 사용하기
+
+- TabbedView
 
 ### Apple Swift Tutorials
 
 - https://developer.apple.com/tutorials/swiftui/tutorials
+- https://developer.apple.com/tutorials/swiftui/composing-complex-interfaces 이건 따라해보기 
 
-1) SwiftUI Essentials
-    - 뷰 만들고 합치는 것. 
+
+
