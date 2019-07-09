@@ -2,6 +2,9 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [TextKit](https://github.com/kirseia/study/wiki/TextKit)
+- [iPad Apps for Mac](https://github.com/kirseia/study/wiki/iPad-Apps-for-Mac)
+- [iOS13 디자인 추가된 것](https://github.com/kirseia/study/wiki/iOS-13-%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Notification 사용](https://medium.com/flawless-app-stories/ios-remote-push-notifications-in-a-nutshell-d05f5ccac252)
 - [애플 앱스토어 앱 등록 방법](https://ithub.tistory.com/95)
 - [이미지에 Tint Color 바로 반영하기](https://qiita.com/ttiger55/items/50c0870195af14ede15a)
