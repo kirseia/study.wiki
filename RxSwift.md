@@ -1,9 +1,9 @@
 ### 학습 문서
-    - [RxSwift 기초 - 한글](https://medium.com/@bobthedeveloper/%EB%B0%A5%EA%B3%BC-%ED%95%A8%EA%BB%98-rxswift-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-4fe5eb76a9b1)
+- [RxSwift 기초 - 한글](https://medium.com/@bobthedeveloper/%EB%B0%A5%EA%B3%BC-%ED%95%A8%EA%BB%98-rxswift-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-4fe5eb76a9b1)
 
-    - https://pilgwon.github.io/blog/2018/04/29/RxSwift-Why.html
-    - [MVVM + Input/Output 1](https://medium.com/blablacar-tech/rxswift-mvvm-66827b8b3f10)
-    - [MVVM + Input/Output 2](https://blog.usejournal.com/login-screen-implementation-using-mvvm-rxswift-efe832c687fa)
+- https://pilgwon.github.io/blog/2018/04/29/RxSwift-Why.html
+- [MVVM + Input/Output 1](https://medium.com/blablacar-tech/rxswift-mvvm-66827b8b3f10)
+- [MVVM + Input/Output 2](https://blog.usejournal.com/login-screen-implementation-using-mvvm-rxswift-efe832c687fa)
 
 ### 정리
 
