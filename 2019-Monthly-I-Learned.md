@@ -78,7 +78,7 @@
 - MVVM 새로운 방식 - protocol oriented programming 과 결합 
     - [ViewModelOwners](https://github.com/krzysztofzablocki/ViewModelOwners)
     - [참고](http://merowing.info/2016/08/better-mvvm-setup-with-pop-and-runtime/)
-- [MVVM + RxSwift](https://medium.com/flawless-app-stories/practical-mvvm-rxswift-a330db6aa693)
+- [MVVM](https://github.com/kirseia/study/wiki/MVVM-with-RxSwift)
 - [PHAsset / AVAsset / UIImage / CIImage / CGImage / NSData 에서 위치 정보 가져오기](https://github.com/kirseia/study/wiki/PHAsset---AVAsset---UIImage---CIImage---CGImage---NSData-%EC%97%90%EC%84%9C-%EC%9C%84%EC%B9%98-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 - [clustering 알고리즘](https://github.com/kirseia/study/wiki/Clustering-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 - [swiftformat 사용해보기](https://github.com/nicklockwood/SwiftFormat)
