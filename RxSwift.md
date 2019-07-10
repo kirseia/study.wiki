@@ -17,7 +17,10 @@
 - ReplaySubject - 버퍼 크기 만큼의 값을 저장하고 있을 수 있음
 - BehaviorSubject - 하나의 버퍼를 가지는 Subject, 구독 후 마지막 값을 전달
 - Variable - BehaviorSubject를 감쌌으며 complete나 error가 발생하지 않음, 해제 될 때 complete 발생 
+    - Variable은 없어지고 BehaviorRelay 로 대체됨
+- [참고](https://codeburst.io/rxswift-reactive-thinking-part-2-efb209237e6e),
 
 #### [Driver](http://minsone.github.io/programming/reactive-swift-observable-vs-driver)
 - 기본이 main thread 이 Observable 
-- 
+
+
