@@ -18,7 +18,10 @@
 - BehaviorSubject - 하나의 버퍼를 가지는 Subject, 구독 후 마지막 값을 전달
 - Variable - BehaviorSubject를 감쌌으며 complete나 error가 발생하지 않음, 해제 될 때 complete 발생 
     - Variable은 없어지고 BehaviorRelay 로 대체됨
-- [참고](https://codeburst.io/rxswift-reactive-thinking-part-2-efb209237e6e),
+- [참고1](https://codeburst.io/rxswift-reactive-thinking-part-2-efb209237e6e)
+- [참고2](https://eunjin3786.tistory.com/37)
+<br>
+- UI에서 사용하기 위해 Subject를 Relay 로 만든 것처럼 (error 안나는), Observable이 에러를 무시하려면 Driver / Signal로 써야 함 
 
 #### [Driver](http://minsone.github.io/programming/reactive-swift-observable-vs-driver)
 - 기본이 main thread 이 Observable 
