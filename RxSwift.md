@@ -5,6 +5,8 @@
 - [MVVM + Input/Output 1](https://medium.com/blablacar-tech/rxswift-mvvm-66827b8b3f10)
 - [MVVM + Input/Output 2](https://blog.usejournal.com/login-screen-implementation-using-mvvm-rxswift-efe832c687fa)
 
+- [RxSwift 기능 정리 - 일본어](https://qiita.com/k5n/items/e80ab6bff4bbb170122d)
+
 ### 정리
 
 #### [Subjects](http://minsone.github.io/programming/reactive-swift-subject)
