@@ -18,6 +18,11 @@ VC  - 소유 -> View Model - 소유 -> Model
 - Button 등 액션을 bind 한다.
 - 액션이 이뤄지면 viewmodel의 명령어를 수행해서 view model / model 을 업데이트 한다. 
 
+### 정리?
+- [RxRelay](https://github.com/ReactiveX/RxSwift/blob/master/Documentation/Subjects.md#relays)를 사용하면 BehaviorRelay(최초 값을 갖는)과 PublishRelay 를 사용할 수 있음
+- error와 completed 를 발생하지 않음. 
+- Driver 는 RxCocoa로 제공된 UI 조작 특화 Observable, 메인 스레드에서 처리되는 특징있음.
+
 ### Ref.
 - https://medium.com/99ridho/mvvm-with-rxswift-ec6dbf211be4
 - [MVVM + RxSwift](https://medium.com/flawless-app-stories/practical-mvvm-rxswift-a330db6aa693)
