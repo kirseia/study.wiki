@@ -24,3 +24,4 @@ VC  - 소유 -> View Model - 소유 -> Model
 
 - https://kayathomas.info/refactoring-to-mvvm-with-rxswift/
 - https://medium.com/swift2go/mvvm-with-rxswift-the-user-login-cc43df423c9e
+- https://blog.usejournal.com/login-screen-implementation-using-mvvm-rxswift-efe832c687fa
