@@ -8,8 +8,8 @@ VC  - 소유 -> View Model - 소유 -> Model
 - ViewModel 은 input / output 으로 구분
 
 ### ViewModel
-- Input 은 -> user action 으로 들어오는 값, Observer 
-- Output 은 화면 업데이트를 위해 사용되는 값, Observable
+- Input 은 -> user action 으로 들어오는 값, Observer (View의 TextField, Button 등이 -> subscribe(input) 형태)
+- Output 은 화면 업데이트를 위해 사용되는 값, Observable (View에서 Output.subscribe(...) 형태)
 
 ### VC
 - viewModel의 observable (output)을  label / view 등에 bind 한다.
@@ -21,3 +21,6 @@ VC  - 소유 -> View Model - 소유 -> Model
 ### Ref.
 - https://medium.com/99ridho/mvvm-with-rxswift-ec6dbf211be4
 - [MVVM + RxSwift](https://medium.com/flawless-app-stories/practical-mvvm-rxswift-a330db6aa693)
+
+- https://kayathomas.info/refactoring-to-mvvm-with-rxswift/
+- https://medium.com/swift2go/mvvm-with-rxswift-the-user-login-cc43df423c9e
