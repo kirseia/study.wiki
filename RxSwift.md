@@ -25,5 +25,5 @@
 
 #### [Driver](http://minsone.github.io/programming/reactive-swift-observable-vs-driver)
 - 기본이 main thread 이 Observable 
-
+- signal 은 subscribe 이후에 (like publishSubject), driver 는 subscribe 시점에 이전값도 (like behaviorSubject)
 
