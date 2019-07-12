@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [Xcode11 변경 사항, 일본어](https://qiita.com/shtnkgm/items/0ad6367406bae2a30754)
 - [CAEmitter​Layer/색종이 뿌림 효과 레이어 만들기](https://nshipster.com/caemitterlayer/)
 - [PropertyWrapper - Swift 5.1에 추가되는 기능](https://nshipster.com/propertywrapper/)
 - [NSObject.prepareForInterfaceBuilder()](https://developer.apple.com/documentation/objectivec/nsobject/1402908-prepareforinterfacebuilder)
