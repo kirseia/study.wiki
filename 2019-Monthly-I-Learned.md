@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [CAEmitter​Layer/색종이 뿌림 효과 레이어 만들기](https://nshipster.com/caemitterlayer/)
 - [PropertyWrapper - Swift 5.1에 추가되는 기능](https://nshipster.com/propertywrapper/)
 - [NSObject.prepareForInterfaceBuilder()](https://developer.apple.com/documentation/objectivec/nsobject/1402908-prepareforinterfacebuilder)
     - @IBDesignable 이 있을 때 object 생성 시점에 인터페이스 빌더가 호출함, 보여지기전 세팅 할 값들을 세팅 할 수 있음 ([예제](https://www.hackingwithswift.com/example-code/xcode/how-to-render-example-content-using-prepareforinterfacebuilder))
