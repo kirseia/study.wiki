@@ -1387,10 +1387,15 @@ Slider(value: .constant(0.5))
 
 - TabbedView
 
+#### Push/Pop programmatically
+
+- https://ryanashcraft.me/swiftui-programmatic-navigation/
+
 ### Apple Swift Tutorials
 
 - https://developer.apple.com/tutorials/swiftui/tutorials
 - https://developer.apple.com/tutorials/swiftui/composing-complex-interfaces 이건 따라해보기 
+
 
 
 
