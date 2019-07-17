@@ -1391,6 +1391,34 @@ Slider(value: .constant(0.5))
 
 - https://ryanashcraft.me/swiftui-programmatic-navigation/
 
+#### ViewModifier 만들기
+- https://alejandromp.com/blog/2019/06/09/playing-with-swiftui-buttons/
+- https://alejandromp.com/blog/2019/06/22/swiftui-reusable-button-style/
+
+```swift
+struct MyButtonStyle: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .padding()
+            .background(Color.yellow)
+            .cornerRadius(5)
+    }
+}
+
+extension View {
+    func myButtonStyle() -> some View {
+        Modified(content: self, modifier: MyButtonStyle())
+    }
+}
+
+Button(action: doSomething) {
+    VStack {
+        Image(systemName: "rectangle.grid.1x2.fill")
+        Text("Vertical Button!")
+    }
+    .myButtonStyle()
+}
+```
 ### Apple Swift Tutorials
 
 - https://developer.apple.com/tutorials/swiftui/tutorials
