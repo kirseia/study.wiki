@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [각종 포매터 정리 (영문)](https://nshipster.com/formatter/)
 - [앱 정기구독 결제 관련 정리](https://blog.apphud.com/subscriptions-notifications/) , [구현](https://blog.apphud.com/swift-ui-subscriptions/)
 - [Encoding/Decoding in Swift (json codable)](https://www.raywenderlich.com/3418439-encoding-and-decoding-in-swift)
 - [Xcode Project Renaming](http://jslim.net/blog/2015/01/08/how-to-rename-xcode-project-thoroughly/) , [참고 2)](https://egeek.me/2015/06/07/renaming-xcode-project/), [참고 3)](https://github.com/kyle-fox/rename-xcode-files)
