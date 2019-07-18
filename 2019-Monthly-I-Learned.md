@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [Network Framework - 영문](https://www.appcoda.com/network-framework/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [UIKeyCommend - 단축키 (영문)](https://www.avanderlee.com/swift/uikeycommand-keyboard-shortcuts/)
 - [각종 포매터 정리 (영문)](https://nshipster.com/formatter/)
 - [앱 정기구독 결제 관련 정리](https://blog.apphud.com/subscriptions-notifications/) , [구현](https://blog.apphud.com/swift-ui-subscriptions/)
