@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [Carthage on Xcode run script build phase](https://github.com/Carthage/Carthage/issues/2613)
 - [iOS Texture (metal, opengl...) 기본 컬러 포맷 - BGRA가 기본. rgba 로 하면 reorder 때문에 약간의 속도저하가 있다](https://stackoverflow.com/questions/53378966/trade-offs-between-rgba-and-bgra-formats-for-metal-textures)
 - [Network Framework - 영문](https://www.appcoda.com/network-framework/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [UIKeyCommend - 단축키 (영문)](https://www.avanderlee.com/swift/uikeycommand-keyboard-shortcuts/)
