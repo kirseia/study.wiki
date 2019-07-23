@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [Xcode Cache 제거하기](https://github.com/vashpan/xcode-dev-cleaner)
 - [사용하지 않는 이미지 제거하기](https://www.avanderlee.com/optimization/unused-images-clean-up/)
 - [Carthage on Xcode run script build phase](https://github.com/Carthage/Carthage/issues/2613)
 - [iOS Texture (metal, opengl...) 기본 컬러 포맷 - BGRA가 기본. rgba 로 하면 reorder 때문에 약간의 속도저하가 있다](https://stackoverflow.com/questions/53378966/trade-offs-between-rgba-and-bgra-formats-for-metal-textures)
