@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [다크모드를 위한 텍스트 컬러 계산하기 (배경색에 다른 텍스트 컬러 계산)](https://stackoverflow.com/questions/1855884/determine-font-color-based-on-background-color)
 - [Date 연산 읽기 쉽게 표현하기 - Calendar 사용하기](https://www.tutorialspoint.com/how-add-1-day-to-date-in-swift)
 - [NSDateFormatter 프리뷰](https://nsdateformatter.com/)
 - [Xcode Cache 제거하기](https://github.com/vashpan/xcode-dev-cleaner)
