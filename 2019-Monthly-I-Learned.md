@@ -5,7 +5,7 @@
 - [사용하지 않은 코드 찾기](https://stackoverflow.com/questions/35233564/how-to-find-unused-code-in-xcode-7)
     - [Unused](https://github.com/PaulTaykalo/swift-scripts)
 - 소스 중복코드 찾아내기 - 플러그인(?)
-    - [CPD](https://pmd.github.io/latest/pmd_userdocs_cpd.html)
+    - [CPD?PMD?](https://pmd.github.io/latest/pmd_userdocs_cpd.html)
     - [jscpd](https://github.com/kucherenko/jscpd)
 - [Apple ID + Firebase 사용 - 일본어](https://qiita.com/fromkk/items/573ed96bc6a367bbf167)
 - [Swift 5.1 Collection Diffing - 일본어](https://qiita.com/shiz/items/0e363219a0151d790d03)
