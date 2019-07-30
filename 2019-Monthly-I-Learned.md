@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [Apple ID + Firebase 사용 - 일본어](https://qiita.com/fromkk/items/573ed96bc6a367bbf167)
 - [Swift 5.1 Collection Diffing - 일본어](https://qiita.com/shiz/items/0e363219a0151d790d03)
 - [Swift 5.1 변화](https://www.raywenderlich.com/4187396-what-s-new-in-swift-5-1)
 - [다크모드를 위한 텍스트 컬러 계산하기 (배경색에 다른 텍스트 컬러 계산)](https://stackoverflow.com/questions/1855884/determine-font-color-based-on-background-color)
