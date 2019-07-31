@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 7
+- [사용하지 않은 코드 찾기 & 중복 코드 찾기 정리](https://github.com/kirseia/study/wiki/Xcode-(swift)-Unused-Code-%EC%B0%BE%EA%B8%B0-%EB%B0%8F-CPD-(%EC%A4%91%EB%B3%B5%EC%BD%94%EB%93%9C-%EC%B0%BE%EA%B8%B0))
 - [사용하지 않은 코드 찾기](https://stackoverflow.com/questions/35233564/how-to-find-unused-code-in-xcode-7)
     - [Unused](https://github.com/PaulTaykalo/swift-scripts)
 - 소스 중복코드 찾아내기 - 플러그인(?)
