@@ -1,6 +1,10 @@
 ##### 꾸준할 수 있을것인가...
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
+##### 2019. 8
+- [AVAssetWriterInput 사용할때 isReadyForMoreMediaData 사용](https://stackoverflow.com/questions/5877149/avassetwriterinput-and-readyformoremediadata)
+    - isReadyForMoreMediaData 가 KVO라서 위 링크처럼 사용하면 좀 더 효율적 (wait 코드 같은거 없이 처리 가능함)
+
 ##### 2019. 7
 - [사용하지 않은 코드 찾기 & 중복 코드 찾기 정리](https://github.com/kirseia/study/wiki/Xcode-(swift)-Unused-Code-%EC%B0%BE%EA%B8%B0-%EB%B0%8F-CPD-(%EC%A4%91%EB%B3%B5%EC%BD%94%EB%93%9C-%EC%B0%BE%EA%B8%B0))
 - [사용하지 않은 코드 찾기](https://stackoverflow.com/questions/35233564/how-to-find-unused-code-in-xcode-7)
