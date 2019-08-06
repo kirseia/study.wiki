@@ -3,3 +3,7 @@
     - [RxSwift](https://github.com/kirseia/study/wiki/RxSwift)
     - [SwiftUI](https://github.com/kirseia/study/wiki/SwiftUI)
         - [Study](https://github.com/kirseia/study/wiki/SwiftUI-Study)
+
+
+- OSX
+    - [OSX 추천 툴 정리](https://github.com/kirseia/study/wiki/OSX-%EC%B6%94%EC%B2%9C-%ED%88%B4-&-%EA%B0%9C%EB%B0%9C-%EC%B6%94%EC%B2%9C-%ED%88%B4-%EC%A0%95%EB%A6%AC)
