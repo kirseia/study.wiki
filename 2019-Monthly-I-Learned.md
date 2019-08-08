@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 8
+- [Moya 사용하기](https://www.raywenderlich.com/5121-moya-tutorial-for-ios-getting-started)
+    - Provider / Target / Endpoint로 구분, 각각의 역할을 잘 이해, 구현하면 됨
 - [Push 등록하기](https://github.com/kirseia/study/wiki/Push-Device-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
 - StackView에 뷰 추가하기 
     - addSubView가 아니라 addArrangedSubview를 사용해야 함, 삭제도 removeFromView말고 removeArragedSubview를 사용하기
