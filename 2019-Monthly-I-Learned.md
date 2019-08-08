@@ -2,6 +2,9 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 8
+- [Push 등록하기](https://github.com/kirseia/study/wiki/Push-Device-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
+- StackView에 뷰 추가하기 
+    - addSubView가 아니라 addArrangedSubview를 사용해야 함, 삭제도 removeFromView말고 removeArragedSubview를 사용하기
 - [AVAssetWriterInput 사용할때 isReadyForMoreMediaData 사용](https://stackoverflow.com/questions/5877149/avassetwriterinput-and-readyformoremediadata)
     - isReadyForMoreMediaData 가 KVO라서 위 링크처럼 사용하면 좀 더 효율적 (wait 코드 같은거 없이 처리 가능함)
 
