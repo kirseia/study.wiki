@@ -6,7 +6,8 @@
 - 서버 -> apns -> 내 기기로 푸시 성공
 
 ### Ref.
-- https://www.raywenderlich.com/8164-push-notifications-tutorial-getting-started#toc-anchor-006
+- [이것만 보면 됨](https://www.raywenderlich.com/8164-push-notifications-tutorial-getting-started#toc-anchor-006)
+- https://www.hackingwithswift.com/example-code/uikit/why-can-i-not-register-for-push-notifications
 
 - https://developer.apple.com/documentation/usernotifications
 - https://developer.apple.com/documentation/usernotifications/registering_your_app_with_apns
