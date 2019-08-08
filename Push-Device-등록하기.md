@@ -6,12 +6,11 @@
 - 서버 -> apns -> 내 기기로 푸시 성공
 
 ### Ref.
+- https://www.raywenderlich.com/8164-push-notifications-tutorial-getting-started#toc-anchor-006
 
-https://www.raywenderlich.com/8164-push-notifications-tutorial-getting-started#toc-anchor-006
-
-https://developer.apple.com/documentation/usernotifications
-https://developer.apple.com/documentation/usernotifications/registering_your_app_with_apns
-https://developer.apple.com/documentation/usernotifications/asking_permission_to_use_notifications
-https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server
-https://developer.apple.com/documentation/usernotifications/handling_notifications_and_notification-related_actions
-https://developer.apple.com/documentation/usernotifications/declaring_your_actionable_notification_types
+- https://developer.apple.com/documentation/usernotifications
+- https://developer.apple.com/documentation/usernotifications/registering_your_app_with_apns
+- https://developer.apple.com/documentation/usernotifications/asking_permission_to_use_notifications
+- https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server
+- https://developer.apple.com/documentation/usernotifications/handling_notifications_and_notification-related_actions
+- https://developer.apple.com/documentation/usernotifications/declaring_your_actionable_notification_types
