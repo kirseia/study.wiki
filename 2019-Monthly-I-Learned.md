@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 8
+- [Drag & Drop](https://www.raywenderlich.com/3121851-drag-and-drop-tutorial-for-ios)
 - [Carthage 프레임워크 만들기](https://medium.com/@filippotosetto/how-to-create-a-carthage-framework-8d9d65f98ac2)
 - [Moya 사용하기](https://www.raywenderlich.com/5121-moya-tutorial-for-ios-getting-started)
     - Provider / Target / Endpoint로 구분, 각각의 역할을 잘 이해, 구현하면 됨
