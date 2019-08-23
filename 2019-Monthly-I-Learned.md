@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 8
+- [Property wrappers / function builder](https://medium.com/flawless-app-stories/how-can-property-wrappers-and-function-builders-be-leveraged-d43160de338f)
 - [Design patterns in swift](https://github.com/ochococo/Design-Patterns-In-Swift)
 - [InAppViewDebugger](https://github.com/indragiek/InAppViewDebugger)
 - 파일에 한글 검색하기 '[가-힣]+' 정규식으로 검색 
