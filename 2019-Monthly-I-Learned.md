@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 8
+- [InAppViewDebugger](https://github.com/indragiek/InAppViewDebugger)
 - 파일에 한글 검색하기 '[가-힣]+' 정규식으로 검색 
 - [AVFoundation - Export 결과에 초록색줄](https://stackoverflow.com/questions/22883525/avassetexportsession-giving-me-a-green-border-on-right-and-bottom-of-output-vide)
     - width / height가 16으로 나눠지지 않는 숫자면 그럴 수 있다고 함
