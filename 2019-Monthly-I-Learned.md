@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 8
+- [URLCache 이용한 image url cache](https://gist.github.com/amosavian/a05044e57c290b5e064f4f7acfc3b506)
 - [사용하지 않는 이미지 리소스 찾기](https://github.com/tinymind/LSUnusedResources)
 - iOS 앱 빌드했을 때 프레임워크, 리소스, 코드가 차지하는 용량 알기 - 나이스한 방법은 없다아... 
 - [PDF 문서 만들기 with PDFKit - Swift](https://www.raywenderlich.com/4023941-creating-a-pdf-in-swift-with-pdfkit)
