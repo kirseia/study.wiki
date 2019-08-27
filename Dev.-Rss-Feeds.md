@@ -1,22 +1,63 @@
 ### Feedly로 구독하고 있는 개발 블로그 리스트
 
-- https://nshipster.com/
-- https://medium.com/@studymongolian
-- https://medium.com/daangn
-- http://minsone.github.io/
-- http://woowabros.github.io/
-- https://blog.naver.com/iyooha
-- https://brunch.co.kr/@kakao-it#articles
-- https://medium.com/harrythegreat
-- http://appventure.me/
-- https://benoitpasquier.com/
-- https://cheesecakelabs.com/blog/
-- https://medium.com/flawless-app-stories
-- https://medium.com/happyprogrammer-in-jeju
-- https://item4.github.io/
-- https://jaanus.com/blog/
-- https://www.swiftbysundell.com/
-- https://www.avanderlee.com/
-- https://theswiftdev.com/
-- http://engineering.vcnc.co.kr/
-
+-  Clean Swift - http://clean-swift.com 
+-  Stories by Jongdae Lim on Medium - https://medium.com/@jongdae.lim?source=rss-ec24e1bbe5d8------2 
+-  Erica Sadun - https://ericasadun.com 
+-  우아한형제들 기술 블로그 - http://woowabros.github.io/ 
+-  VCNC Engineering Blog - http://engineering.vcnc.co.kr/ 
+-  Alejandro Martinez - http://alejandromp.com 
+-  PilGwonKim - https://pilgwon.github.io/blog/pilgwon.github.io 
+-  Channy's Blog - http://channy.creation.net 
+-  고무망치의 Dev N Life - https://rhammer.tistory.com/ 
+-  tucan9389's blog - https://blog.canapio.com/ 
+-  Jesse Squires - https://www.jessesquires.com 
+-  Figure - http://www.figure.ink/ 
+-  HappyProgrammer - https://medium.com/happyprogrammer-in-jeju?source=rss----ef63a5c020fe---4 
+-  아기개발자의 성장일기 - https://eunjin3786.tistory.com/ 
+-  Spoqa tech blog - https://spoqa.github.io/ 
+-  Apphud Blog » Feed - https://blog.apphud.com 
+-  AppCoda - https://www.appcoda.com 
+-  The.Swift.Dev. - https://theswiftdev.com/ 
+-  Swift by Sundell - https://www.swiftbysundell.com/ 
+-  NSHipster - https://nshipster.com/ 
+-  Rambo.codes - https://rambo.codes/ 
+-  마기의 개발 블로그 - https://magi82.github.io 
+-  노노니의 앱 서비스 기획 - http://nononi.kr 
+-  Stories by Gabriel Lewis on Medium - https://medium.com/@gabriel_lewis?source=rss-e472a437d34f------2 
+-  Swift Unboxed - https://swiftunboxed.com/ 
+-  Releases - Apple Developer - https://developer.apple.com/news/ 
+-  NSHipster - https://nshipster.co.kr/ 
+-  Flawless App Stories - https://medium.com/flawless-app-stories?source=rss----50830ecdf35d---4 
+-  Khanlou - http://khanlou.com/ 
+-  카카오 정책산업 연구 - https://brunch.co.kr/@@1oU7 
+-  Stories by Geoff Hackworth on Medium - https://medium.com/@hacknicity?source=rss-4a59fa99a5c4------2 
+-  Ryan Ashcraft's Blog - https://ryanashcraft.me 
+-  Stories by Sa-ryong Kang on Medium - https://medium.com/@justfaceit?source=rss-18e39dc8d413------2 
+-  이유하 닷컴 - https://blog.naver.com/iyooha 
+-  Fucking SwiftUI changelog - https://headwayapp.co/fucking-swiftui-changelog 
+-  민소네 - http://minsOne.github.io 
+-  해리의 유목코딩 - https://medium.com/harrythegreat?source=rss----1cecf53038a3---4 
+-  Jaanus - https://jaanus.com 
+-  Blog Name - http://blog.url.com/ 
+-  당근마켓 팀블로그 - https://medium.com/daangn?source=rss----4505f82a2dbd---4 
+-  Tez's Programming &amp; IT - https://tez.kr/ 
+-  WWDC by Sundell - https://wwdcbysundell.com 
+-  item4 dev story RSS Feed - https://item4.github.io/ 
+-  RSS - https://medium.com/@m.muizzsuddin_25037?source=rss-ab304432be0d------2 
+-  개발 이야기 - https://faith-developer.tistory.com/ 
+-  kakao 기술 블로그 - http://tech.kakao.com/ 
+-  기억보단 기록을 - https://jojoldu.tistory.com/ 
+-  Integerous DevLog on Integerous DevLog - http://integerous.github.io/ 
+-  Ray Wenderlich | High quality programming tutorials: iOS, Android, Swift, Kotlin, Unity, and more - https://www.raywenderlich.com 
+-  Stories by Lukas Thoms on Medium - https://medium.com/@lukasthinks?source=rss-2faf982e6a5c------2 
+-  Benoit Pasquier - Senior iOS developer - https://benoitpasquier.com/ 
+-  RSS - https://medium.com/@99ridho?source=rss-6dcf61ec31bc------2 
+-  News - Apple Developer - https://developer.apple.com/news/ 
+-  Blog – Cheesecake Labs - https://cheesecakelabs.com 
+-  SwiftLee - https://www.avanderlee.com 
+-  Sangkon Han(SigmaDream, sd or SD) - https://www.sangkon.com/ 
+-  StyleShare - https://medium.com/styleshare?source=rss----ed9cf866ec01---4 
+-  Realm이 제공하는 모바일 개발 뉴스 - https://realm.io/kr/blog/ 
+-  Swift Developer News - Hacking with Swift - https://www.hackingwithswift.com/articles/rss 
+-  Indie Stack - https://indiestack.com 
+-  Swift2Go - https://medium.com/swift2go?source=rss----50305438540d---4 
