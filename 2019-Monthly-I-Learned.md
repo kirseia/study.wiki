@@ -1,6 +1,9 @@
 ##### 꾸준할 수 있을것인가...
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
+##### 2019. 9 
+- [MVVM with Combine](https://www.raywenderlich.com/4161005-mvvm-with-combine-tutorial-for-ios)
+
 ##### 2019. 8
 - [Xcode build 속도 빠르게](https://medium.com/flawless-app-stories/optimize-swift-build-and-compile-times-in-xcode-8a212e2e7d86)
 - [URLCache 이용한 image url cache](https://gist.github.com/amosavian/a05044e57c290b5e064f4f7acfc3b506)
