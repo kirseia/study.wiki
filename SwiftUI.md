@@ -76,3 +76,4 @@
     - https://github.com/Juanpe/About-SwiftUI
 
     - [raywenderlich 강좌](https://www.raywenderlich.com/4919757-your-first-ios-and-swiftui-app)
+    - [spash image 만들기](https://www.raywenderlich.com/4503153-how-to-create-a-splash-screen-with-swiftui)
