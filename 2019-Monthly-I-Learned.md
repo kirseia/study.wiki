@@ -161,3 +161,4 @@ PresentingViewController - 자신을 호출한 VC
 - zenhub 알아보기
 - https://developer.apple.com/documentation/foundation/datecomponentsformatter/unitsstyle 
 - [Template Image] ... 
+- WKWebView - 정리필요. 보고 있는 페이지 타이틀 보여주기, navigation history 가져오기, 페이지 제한 처리 
