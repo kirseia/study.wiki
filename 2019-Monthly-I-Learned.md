@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- iOS 스플래시 이미지
+    - os 단에서 캐시됨, uiview 의 bg color 등은 캐시 안되는데 이미지 등은 캐시됨, 삭제 후 재부팅 하고 재설치해야 캐시된 걸 삭제 가능
 - [MVVM with Combine](https://www.raywenderlich.com/4161005-mvvm-with-combine-tutorial-for-ios)
 
 ##### 2019. 8
