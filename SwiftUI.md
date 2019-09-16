@@ -75,5 +75,6 @@
 - 공부 자료
     - https://github.com/Juanpe/About-SwiftUI
 
+    - [SwiftUI VIew 생명주기](https://medium.com/flawless-app-stories/the-simple-life-cycle-of-a-swiftui-view-95e2e14848a2)
     - [raywenderlich 강좌](https://www.raywenderlich.com/4919757-your-first-ios-and-swiftui-app)
     - [spash image 만들기](https://www.raywenderlich.com/4503153-how-to-create-a-splash-screen-with-swiftui)
