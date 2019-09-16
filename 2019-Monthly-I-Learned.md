@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [VisionKit/Metal 이용한 사진 쌓기](https://www.raywenderlich.com/3733151-photo-stacking-in-ios-with-vision-and-metal#c-rate)
+- [ARKit 을 이용한 FaceTracking](https://www.appcoda.com/arkit-face-tracking/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [Xcode 컴파일 속도 향상 팁](https://medium.com/flawless-app-stories/improve-your-xcode-swift-compile-time-d9c1d3786473)
     - var 보단 let 사용, final class 사용할 수 있으면 사용, let a = "a" 보다는 let a: String = "a" 사용 등.
 - iOS 스플래시 이미지
