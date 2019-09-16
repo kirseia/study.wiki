@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [Xcode 컴파일 속도 향상 팁](https://medium.com/flawless-app-stories/improve-your-xcode-swift-compile-time-d9c1d3786473)
+    - var 보단 let 사용, final class 사용할 수 있으면 사용, let a = "a" 보다는 let a: String = "a" 사용 등.
 - iOS 스플래시 이미지
     - os 단에서 캐시됨, uiview 의 bg color 등은 캐시 안되는데 이미지 등은 캐시됨, 삭제 후 재부팅 하고 재설치해야 캐시된 걸 삭제 가능
 - [MVVM with Combine](https://www.raywenderlich.com/4161005-mvvm-with-combine-tutorial-for-ios)
