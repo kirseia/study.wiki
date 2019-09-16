@@ -6,5 +6,8 @@
     - [Combine](https://github.com/kirseia/study/wiki/Combine-Framework-Topics)
     - [Carthage](https://github.com/kirseia/study/wiki/Carthage)
 
+- Xcode
+    - [컴파일/빌드 속도 향상 Tips](https://github.com/kirseia/study/wiki/Xcode-compile-performance-increase-TIPS)
+
 - OSX
     - [OSX 추천 툴 정리](https://github.com/kirseia/study/wiki/OSX-%EC%B6%94%EC%B2%9C-%ED%88%B4-&-%EA%B0%9C%EB%B0%9C-%EC%B6%94%EC%B2%9C-%ED%88%B4-%EC%A0%95%EB%A6%AC)
