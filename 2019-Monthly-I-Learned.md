@@ -2,6 +2,15 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- Array 합치기 (https://stackoverflow.com/questions/25146382/how-do-i-concatenate-or-merge-arrays-in-swift)
+```swift
+let array1 = [1, 2, 3]
+let array2 = [4, 5, 6]
+
+let flattenArray = [array1, array2].flatMap({ (element: [Int]) -> [Int] in
+    return element
+})
+```
 - Custom Transition - ViewController
     - [Basic](https://medium.com/flawless-app-stories/cool-view-controller-transitions-easy-8390bd8e378)
     - [Advance](https://medium.com/flawless-app-stories/cool-custom-view-controller-transitions-advanced-df2d0ca08029)
