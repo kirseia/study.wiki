@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [Typographic](https://medium.com/flawless-app-stories/ui-vs-print-contradictions-in-typographical-practice-1396b857bcf7)
 - [URL 인코딩 옵션](https://eddiekwon.github.io/swift/2018/09/01/Encoding101/)
 - [SHA1 생성하기](https://github.com/kirseia/study/wiki/sha1-key-%EC%83%9D%EC%84%B1-%EB%B0%8F-hash-%EC%B2%98%EB%A6%AC)
 - [VisionKit/Metal 이용한 사진 쌓기](https://www.raywenderlich.com/3733151-photo-stacking-in-ios-with-vision-and-metal#c-rate)
