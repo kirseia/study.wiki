@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [Testability 높은 코드 작성하기](https://eunjin3786.tistory.com/90)
+    - SRP를 높이는 방법이기도 합니다.
 - [Sign in with Apple 정리 - qiita](https://qiita.com/akatsuki174/items/77734fb95b74cfa5cdad)
 - [개발자 채용때 어떤 점을 볼 것인가 - qiita 아티클](https://qiita.com/lovee/items/d76c68341ec3e7beb611)
 - Array 합치기 (https://stackoverflow.com/questions/25146382/how-do-i-concatenate-or-merge-arrays-in-swift)
