@@ -22,6 +22,7 @@ let flattenArray = [array1, array2].flatMap({ (element: [Int]) -> [Int] in
 - [URL 인코딩 옵션](https://eddiekwon.github.io/swift/2018/09/01/Encoding101/)
 - [SHA1 생성하기](https://github.com/kirseia/study/wiki/sha1-key-%EC%83%9D%EC%84%B1-%EB%B0%8F-hash-%EC%B2%98%EB%A6%AC)
 - [VisionKit/Metal 이용한 사진 쌓기](https://www.raywenderlich.com/3733151-photo-stacking-in-ios-with-vision-and-metal#c-rate)
+- [VisionKit 이용한 고양이 /문자 인식](https://www.appcoda.com/animal-recognition-vision-framework/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [ARKit 을 이용한 FaceTracking](https://www.appcoda.com/arkit-face-tracking/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [Xcode 컴파일 속도 향상 팁](https://medium.com/flawless-app-stories/improve-your-xcode-swift-compile-time-d9c1d3786473)
     - var 보단 let 사용, final class 사용할 수 있으면 사용, let a = "a" 보다는 let a: String = "a" 사용 등.
