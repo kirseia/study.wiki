@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [CollectionView DragDelegate/DropDelegate](https://github.com/kirseia/study/wiki/Collection-TableView-with-Drag-&-Drop)
 - [Testability 높은 코드 작성하기](https://eunjin3786.tistory.com/90)
     - SRP를 높이는 방법이기도 합니다.
 - [Sign in with Apple 정리 - qiita](https://qiita.com/akatsuki174/items/77734fb95b74cfa5cdad)
@@ -188,3 +189,4 @@ PresentingViewController - 자신을 호출한 VC
 - https://developer.apple.com/documentation/foundation/datecomponentsformatter/unitsstyle 
 - [Template Image] ... 
 - WKWebView - 정리필요. 보고 있는 페이지 타이틀 보여주기, navigation history 가져오기, 페이지 제한 처리 
+- https://digitalleaves.com/blog/2017/07/drag-and-drop-on-ios/ <- 구현해보기 
