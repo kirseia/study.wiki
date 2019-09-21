@@ -2,7 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
-- [CollectionView DragDelegate/DropDelegate](https://github.com/kirseia/study/wiki/Collection-TableView-with-Drag-&-Drop)
+- [CollectionView DragDelegate/DropDelegate](https://github.com/kirseia/study/wiki/Collection-TableView-with-Drag-&-Drop) - [WWDC Drag&Drop Articles](https://developer.apple.com/videos/frameworks/ui-frameworks?q=drag)
 - [Testability 높은 코드 작성하기](https://eunjin3786.tistory.com/90)
     - SRP를 높이는 방법이기도 합니다.
 - [Sign in with Apple 정리 - qiita](https://qiita.com/akatsuki174/items/77734fb95b74cfa5cdad)
