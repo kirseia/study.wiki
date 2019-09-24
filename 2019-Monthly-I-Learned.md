@@ -2,6 +2,10 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- UIView animation 처리하는 다른 방법 - UIViewPropertyAnimator
+    - animation cancel 이 가능함, displayLink 와 타이밍을 맞출 수 있음 
+    - https://www.thinkandbuild.it/quick-guide-animations-with-uiviewpropertyanimator/
+    - https://www.appcoda.com/interactive-animation-uiviewpropertyanimator/
 - [CollectionView DragDelegate/DropDelegate](https://github.com/kirseia/study/wiki/Collection-TableView-with-Drag-&-Drop) - [WWDC Drag&Drop Articles](https://developer.apple.com/videos/frameworks/ui-frameworks?q=drag)
 - [Testability 높은 코드 작성하기](https://eunjin3786.tistory.com/90)
     - SRP를 높이는 방법이기도 합니다.
