@@ -2,6 +2,8 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- 삽질 기록 Timer.scheduledTimer(withTimeInterval: ... , repeats: ...) 이 동작안했던 이유 
+    - main thread 에서 등록하지 않아서 repeat이 되지 않았었음
 - UIView animation 처리하는 다른 방법 - UIViewPropertyAnimator
     - animation cancel 이 가능함, displayLink 와 타이밍을 맞출 수 있음 
     - https://www.thinkandbuild.it/quick-guide-animations-with-uiviewpropertyanimator/
