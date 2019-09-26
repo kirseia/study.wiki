@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [변수/메소드 작명법](https://qiita.com/Koki_jp/items/f3d3e824f98d182d4100)
 - 삽질 기록 Timer.scheduledTimer(withTimeInterval: ... , repeats: ...) 이 동작안했던 이유 
     - main thread 에서 등록하지 않아서 repeat이 되지 않았었음
 - UIView animation 처리하는 다른 방법 - UIViewPropertyAnimator
