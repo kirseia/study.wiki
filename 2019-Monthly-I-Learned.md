@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- DB Query Error 찾기 - https://www.eversql.com/sql-syntax-check-validator/ 를 활요하자
 - AVAudioMix 에서 fade in out 할 때 0 -> volume n 으로 하고, n -> 0 으로 하면 pop noise 발생. 0.0001 -> n / n -> 0.0001 하면 괜찮음.
 - [Text가 어떤 언어인지 검사하기 - NLLanguageRecognizer](https://nshipster.co.kr/nllanguagerecognizer/)
 - 이모지는 텍스트 컬러 alpha가 적용되지 않는다 (어쩌면 당연한것) 이모지에 alpha 를 넣으려면 label.alpha 에 적용하자
