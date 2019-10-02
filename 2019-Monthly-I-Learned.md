@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [CloudKit](https://www.raywenderlich.com/4878052-cloudkit-tutorial-getting-started)
 - [SwiftUI in Playgrounds](https://www.hackingwithswift.com/articles/203/how-to-use-swiftui-in-swift-playgrounds)
 - [Full Text Search 하기 - SQL을 써라, Core Data는 쓰지마](https://medium.com/flawless-app-stories/how-to-use-full-text-search-on-ios-7cc4553df0e0)
 - DB Query Error 찾기 - https://www.eversql.com/sql-syntax-check-validator/ 를 활요하자
