@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019. 9 
+- [SwiftUI in Playgrounds](https://www.hackingwithswift.com/articles/203/how-to-use-swiftui-in-swift-playgrounds)
 - [Full Text Search 하기 - SQL을 써라, Core Data는 쓰지마](https://medium.com/flawless-app-stories/how-to-use-full-text-search-on-ios-7cc4553df0e0)
 - DB Query Error 찾기 - https://www.eversql.com/sql-syntax-check-validator/ 를 활요하자
 - AVAudioMix 에서 fade in out 할 때 0 -> volume n 으로 하고, n -> 0 으로 하면 pop noise 발생. 0.0001 -> n / n -> 0.0001 하면 괜찮음.
