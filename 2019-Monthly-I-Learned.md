@@ -1,6 +1,9 @@
 ##### 꾸준할 수 있을것인가...
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
+##### 2019.10
+- [UX 연구, 이름/성 보다는 FullName 을 써라](https://blog.prototypr.io/full-name-vs-first-last-name-ux-best-practice-8c2db7178fd1)
+
 ##### 2019. 9 
 - [CloudKit](https://www.raywenderlich.com/4878052-cloudkit-tutorial-getting-started)
 - [SwiftUI in Playgrounds](https://www.hackingwithswift.com/articles/203/how-to-use-swiftui-in-swift-playgrounds)
