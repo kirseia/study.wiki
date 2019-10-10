@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.10
+- [OpenCV](https://faith-developer.tistory.com/184)
 - [UX 연구, 이름/성 보다는 FullName 을 써라](https://blog.prototypr.io/full-name-vs-first-last-name-ux-best-practice-8c2db7178fd1)
 
 ##### 2019. 9 
