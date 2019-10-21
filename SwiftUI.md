@@ -1,3 +1,8 @@
+#### 해결못한 점
+
+- drag gesture + geometry reader 같이 사용하기
+- 버튼 영역 확장 시키기 어떻게 하나 
+
 #### 정리
 - Code로 쉽게 Custom View를 만들 수 있게 되었음.
 - preview도 쉽게 볼 수 있음
