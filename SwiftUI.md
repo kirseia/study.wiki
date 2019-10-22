@@ -2,6 +2,8 @@
 
 - drag gesture + geometry reader 같이 사용하기
 - 버튼 영역 확장 시키기 어떻게 하나 
+- optional value 처리하기 - https://ericasadun.com/2019/06/20/swiftui-handling-optionals/
+    - a.map { $0 } 처럼 처리하는게 젤 편했음;
 
 #### 정리
 - Code로 쉽게 Custom View를 만들 수 있게 되었음.
