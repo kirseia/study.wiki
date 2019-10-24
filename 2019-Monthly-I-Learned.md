@@ -3,7 +3,7 @@
 
 ##### 2019.10
 - [swiftui traits](https://medium.com/flawless-app-stories/swiftui-accessibility-traits-5fee4b56c272)
-- [performance 측정하기 MetricKit](using https://nshipster.com/metrickit/)
+- [performance 측정하기 MetricKit](https://nshipster.com/metrickit/)
     - cpu / gpu / framerate / location / celluar condition / memory / disk io ... 
 - [코드 리뷰 팁](https://soojin.ro/review/reviewer) - [무엇을 볼 것인가](https://soojin.ro/review/looking-for)
 - [신규입사자 조직안착 과정](http://woowabros.github.io/experience/2019/10/11/developer-onboarding.html)
