@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.10
+- [Unused Code 찾는 다른 방법](https://github.com/peripheryapp/periphery)
 - [SwiftUI AVPlayer - Progress Binding](https://github.com/kirseia/study/wiki/SwiftUI-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-AVPlayer---Progress-Binding-%EC%B2%98%EB%A6%AC)
 - [swiftui traits](https://medium.com/flawless-app-stories/swiftui-accessibility-traits-5fee4b56c272)
 - [performance 측정하기 MetricKit](https://nshipster.com/metrickit/)
