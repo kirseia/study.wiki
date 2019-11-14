@@ -1,11 +1,14 @@
 ##### 꾸준할 수 있을것인가...
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
-##### 2019.10
+##### 2019.11
 - [숫자 애니메이션 (공항 항공편 보드같은...?) 처리](https://eunjin3786.tistory.com/101)
 - [다크모드를 위한 컬러 콘트라스트](https://github.com/kirseia/study/wiki/%EB%8B%A4%ED%81%AC%EB%AA%A8%EB%93%9C%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%BB%AC%EB%9F%AC-%EC%BD%98%ED%8A%B8%EB%9D%BC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Unused image resource 찾기](https://github.com/onevcat/FengNiao)
 - [Unused Code 찾는 다른 방법](https://github.com/peripheryapp/periphery)
+
+
+##### 2019.10
 - [SwiftUI AVPlayer - Progress Binding](https://github.com/kirseia/study/wiki/SwiftUI-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-AVPlayer---Progress-Binding-%EC%B2%98%EB%A6%AC)
 - [swiftui traits](https://medium.com/flawless-app-stories/swiftui-accessibility-traits-5fee4b56c272)
 - [performance 측정하기 MetricKit](https://nshipster.com/metrickit/)
