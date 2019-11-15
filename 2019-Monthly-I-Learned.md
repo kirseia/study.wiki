@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.11
+- [Swift 에서 MARK의 의미](https://github.com/kirseia/study/wiki/Swift-%EC%97%90%EC%84%9C-MARK%EC%9D%98-%EC%9D%98%EB%AF%B8)
 - [숫자 애니메이션 (공항 항공편 보드같은...?) 처리](https://eunjin3786.tistory.com/101)
 - [다크모드를 위한 컬러 콘트라스트](https://github.com/kirseia/study/wiki/%EB%8B%A4%ED%81%AC%EB%AA%A8%EB%93%9C%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%BB%AC%EB%9F%AC-%EC%BD%98%ED%8A%B8%EB%9D%BC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Unused image resource 찾기](https://github.com/onevcat/FengNiao)
