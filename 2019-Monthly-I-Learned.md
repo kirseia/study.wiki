@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.11
+- [아이폰에서 개발 데이터 추출하기](https://github.com/kirseia/study/wiki/%EC%95%84%EC%9D%B4%ED%8F%B0%EC%97%90%EC%84%9C-%EA%B0%9C%EB%B0%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0)
 - [SwiftUI를 이용한 UIKit View Preview만들기](https://eunjin3786.tistory.com/102)
 - [Swift 에서 MARK의 의미](https://github.com/kirseia/study/wiki/Swift-%EC%97%90%EC%84%9C-MARK%EC%9D%98-%EC%9D%98%EB%AF%B8)
 - [숫자 애니메이션 (공항 항공편 보드같은...?) 처리](https://eunjin3786.tistory.com/101)
