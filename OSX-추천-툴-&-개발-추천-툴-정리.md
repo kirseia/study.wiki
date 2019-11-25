@@ -9,3 +9,7 @@
     - 하드 부족할 때 한번씩 돌리자.
 - [Go2Shell](https://zipzapmac.com/Go2Shell)
     - Finder에서 shell 바로 띄우기
+- [MediaInfo](https://mediaarea.net/ko/MediaInfo/Download/Mac_OS)
+    - 동영상 정보 분석하는 프로그램 
+    - MacApp UI 버전은 유료
+    - Command line tool은 무료
