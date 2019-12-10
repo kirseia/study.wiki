@@ -4,7 +4,12 @@
 ##### 2019.12
 - ViewController 가 최초로 보여질 때 처리
 - collectionView.reloadItems 애니메이션 없이 하기
-- collectionView.selectItems animation 시간 조절하기 
+- collectionView.scrollToItem 애니메이션 길이 조정
+```swift
+UIView.animate(withDuration: 5, animations: { [weak self] in
+    self?.collectionView.scrollToItem(at: IndexPath(item: 10, section: 10), at: .middle, animated: false) // false 가 핵심
+})
+```
 
 ##### 2019.11
 - [아이폰에서 개발 데이터 추출하기](https://github.com/kirseia/study/wiki/%EC%95%84%EC%9D%B4%ED%8F%B0%EC%97%90%EC%84%9C-%EA%B0%9C%EB%B0%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B6%94%EC%B6%9C%ED%95%98%EA%B8%B0)
