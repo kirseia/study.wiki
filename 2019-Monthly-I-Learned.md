@@ -4,6 +4,11 @@
 ##### 2019.12
 - ViewController 가 최초로 보여질 때 처리
 - collectionView.reloadItems 애니메이션 없이 하기
+```swift
+UIView.performWithoutAnimation {
+    self.collectionView.reloadItemsAtIndexPaths(indexPaths)
+}
+```
 - collectionView.scrollToItem 애니메이션 길이 조정
 ```swift
 UIView.animate(withDuration: 5, animations: { [weak self] in
