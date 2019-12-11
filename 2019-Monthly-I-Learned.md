@@ -2,6 +2,13 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.12
+- AVFoundation 의 재밌는 것... -_-)
+```
+AVMutableCompositionTrack.insertTimeRange 는 emptyTimeRange를 밀어내고 'insert' 된다.
+emtpyTimeRange가 0~50초가 있을 때
+insertTimeRange 를 10~20초 구간에 하면... 전체 timeRange는 0~10(empty), 10~20(insert된..), 20~60(empty)가 되버림
+시작 시간 순서대로 insert 하지 않으면 emtpyTimeRange가 밀려나는 것을 확인할 수 있습니다...
+```
 - ViewController 가 최초로 보여질 때 처리
 - collectionView.reloadItems 애니메이션 없이 하기
 ```swift
