@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.12
+- [UITest 할 때 시간 단축하는 법](https://medium.com/flawless-app-stories/speeding-up-automated-tests-in-ios-fdf20080710e)
 - AVFoundation 의 재밌는 것... -_-)
 ```
 AVMutableCompositionTrack.insertTimeRange 는 emptyTimeRange를 밀어내고 'insert' 된다.
