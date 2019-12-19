@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.12
+- [iOS 무선 디버깅](https://wingsnote.com/93)
 - [앱 진단](https://www.avanderlee.com/workflow/fixing-crashes-bugs/)
 - [InApp Rating & Review](https://medium.com/flawless-app-stories/adding-appstores-rate-and-review-feature-to-your-ios-application-5d3cecbce311)
 - [UITest 할 때 시간 단축하는 법](https://medium.com/flawless-app-stories/speeding-up-automated-tests-in-ios-fdf20080710e)
