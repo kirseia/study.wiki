@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.12
+- [iOS 디스크 용량 부족 테스트하기](https://www.avanderlee.com/debugging/no-space-left-on-device/)
 - [Context Menu Tutorial](https://www.raywenderlich.com/6328155-context-menus-tutorial-for-ios-getting-started)
 - [비개발 - 2020년 팬톤 컬러](https://medium.com/sketch-app-sources/what-is-the-pantone-color-of-the-year-and-why-is-it-important-1e6f498aedc4)
 - [기본으로... SOLID 원칙](https://medium.com/flawless-app-stories/s-o-l-i-d-principle-with-swift-b42f597ba7e2)
