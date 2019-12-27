@@ -2,6 +2,7 @@
 - Today I Learned (TIL)은 무리일것 같아서 월별로 -_-);
 
 ##### 2019.12
+- [한글 유니코드 조합/분리](https://blog.zective.com/2016/01/21/unicode-%EA%B8%B0%EC%A4%80-%ED%95%9C%EA%B8%80-%ED%98%95%ED%83%9C%EC%86%8C-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0-%EC%A1%B0%ED%95%A9%ED%95%98%EA%B8%B0/)
 - [iOS 디스크 용량 부족 테스트하기](https://www.avanderlee.com/debugging/no-space-left-on-device/)
 - [Context Menu Tutorial](https://www.raywenderlich.com/6328155-context-menus-tutorial-for-ios-getting-started)
 - [비개발 - 2020년 팬톤 컬러](https://medium.com/sketch-app-sources/what-is-the-pantone-color-of-the-year-and-why-is-it-important-1e6f498aedc4)
