@@ -8,6 +8,7 @@
 
 - Xcode
     - [컴파일/빌드 속도 향상 Tips](https://github.com/kirseia/study/wiki/Xcode-compile-performance-increase-TIPS)
+    - [사용 팁](https://medium.com/flawless-app-stories/7-useful-tips-and-tricks-for-xcode-52182ac1dfa1)
 
 - Xcode Server
     - [submodule 사용 중일때 업데이트 하기](https://stackoverflow.com/questions/5828324/update-git-submodule-to-latest-commit-on-origin)
