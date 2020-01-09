@@ -13,6 +13,18 @@
 - Xcode Server
     - [submodule 사용 중일때 업데이트 하기](https://stackoverflow.com/questions/5828324/update-git-submodule-to-latest-commit-on-origin)
     - [bot 백업/복구 방법](http://monibu1548.github.io/2019/01/09/xcode-server-backup/)
+    - Bot Integrate Number를 빌드 넘버로 사용하기
+```
+#!/bin/sh
 
+cd $XCS_PRIMARY_REPO_DIR
+
+if [ "the$XCS_INTEGRATION_NUMBER" == "the" ]; then
+  echo "Not an integration build…"
+else
+  echo "Setting integration build number: $XCS_INTEGRATION_NUMBER"
+  xcrun agvtool new-version -all "$XCS_INTEGRATION_NUMBER"
+fi
+```
 - OSX
     - [OSX 추천 툴 정리](https://github.com/kirseia/study/wiki/OSX-%EC%B6%94%EC%B2%9C-%ED%88%B4-&-%EA%B0%9C%EB%B0%9C-%EC%B6%94%EC%B2%9C-%ED%88%B4-%EC%A0%95%EB%A6%AC)
