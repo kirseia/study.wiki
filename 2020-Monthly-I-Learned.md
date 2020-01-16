@@ -1,5 +1,9 @@
 
 ##### 2020. 1
+- 기기에서 H.265 지원하는지 확인하기
+```swift
+let isHEVC = AVOutputSettingsAssistant.availableOutputSettingsPresets().contains(.hevc3840x2160)
+```
 - [Print Unescaped String](https://sarunw.com/tips/print-unescaped-string/)
 - [비개발 - 스타트업에서 임원으로 보수를 받을 때 - 주총을 거치지 않으면 반환해야 할지도](https://platum.kr/archives/134549)
 - [Xcode Build Process](https://zeddios.tistory.com/919)
