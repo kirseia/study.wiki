@@ -1,5 +1,17 @@
 
 ##### 2020. 1
+- 앱스토어 업로드 후 Too many symbol files 메시지 처리 - [참조](https://zetal.tistory.com/entry/Too-many-symbol-files-%EB%A9%94%EC%84%B8%EC%A7%80-%EB%8C%80%EC%B2%98%EB%B2%95)
+    - 결과적으로는 pod 라이브러리의 dsym 이 문제인듯
+```
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['ENABLE_BITCODE'] = 'NO' 
+      config.build_settings['DEBUG_INFORMATION_FORMAT'] = 'dwarf' <- 요거만 하면 될 듯, bitcode는 상관없을 듯 (아마?)
+    end
+  end
+end
+```
 - AVAudioMixParameters 에서 audioPitchAlgorithm 을 영상 배속이 빠를 경우 timeDomain / spectral 이 계산량이 varispeed 보다 높거나 낮음에도 불구하고 비정상 동작을 함, varispeed의 경우 계산량은 중간이지만 pitch correction 이 빠져서인지, 이유는 모르겠지만 정상동작 함. (composition 구성시에 재생은 잘되나, export 가 안되는 현상이 있었음)
 - 기기에서 H.265 지원하는지 확인하기
 ```swift
