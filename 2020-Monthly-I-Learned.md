@@ -1,5 +1,7 @@
 
 ##### 2020. 1
+- [All about memory leaks in iOS](https://medium.com/flawless-app-stories/all-about-memory-leaks-in-ios-cdd450d0cc34)
+
 - 앱스토어 업로드 후 Too many symbol files 메시지 처리 - [참조](https://zetal.tistory.com/entry/Too-many-symbol-files-%EB%A9%94%EC%84%B8%EC%A7%80-%EB%8C%80%EC%B2%98%EB%B2%95)
     - 결과적으로는 pod 라이브러리의 dsym 이 문제인듯
 ```
