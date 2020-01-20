@@ -15,7 +15,7 @@ post_install do |installer|
   end
 end
 
-+ carthage 쪽은
++ carthage 쪽은 빌드 할 때 '--no-use-binaries' 옵션을 준다
 
 In Xcode, look in Build Settings for “Strip Debug Symbols During Copy” (COPY_PHASE_STRIP). When enabled, debug symbols are omitted from your .app and placed into a .dSYM file. Otherwise your .app contains these symbols. (By default, debug symbols are stripped from release builds for reasons of obfuscation. You probably shouldn’t change this setting for the release configuration.)
 ```
