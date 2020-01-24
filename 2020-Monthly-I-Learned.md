@@ -1,5 +1,6 @@
 
 ##### 2020. 1
+- [Crash Logs 분석, 크래시 로그 분석](https://medium.com/flawless-app-stories/understanding-crashes-and-crash-logs-fff9781a5df4)
 - [All about memory leaks in iOS](https://medium.com/flawless-app-stories/all-about-memory-leaks-in-ios-cdd450d0cc34)
 
 - 앱스토어 업로드 후 Too many symbol files 메시지 처리 - [참조](https://zetal.tistory.com/entry/Too-many-symbol-files-%EB%A9%94%EC%84%B8%EC%A7%80-%EB%8C%80%EC%B2%98%EB%B2%95)
