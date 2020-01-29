@@ -1,5 +1,6 @@
 
 ##### 2020. 1
+- [좋은 코드 작성하기](https://qiita.com/alt_yamamoto/items/25eda376e6b947208996)
 - [Crash Logs 분석, 크래시 로그 분석](https://medium.com/flawless-app-stories/understanding-crashes-and-crash-logs-fff9781a5df4)
 - [All about memory leaks in iOS](https://medium.com/flawless-app-stories/all-about-memory-leaks-in-ios-cdd450d0cc34)
 
