@@ -1,3 +1,4 @@
+- https://www.sangkon.com/ios-newbie-03/
 - https://heckj.github.io/swiftui-notes/
 
 - https://medium.com/flawless-app-stories/swiftui-plus-combine-equals-love-791ad444a082
