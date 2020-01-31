@@ -1,5 +1,6 @@
 
 ##### 2020. 1
+- [didReceiveMemoryWarning 시에 죽는 것 해결하기](https://devnote2.tistory.com/entry/%EB%A9%94%EB%AA%A8%EB%A6%AC%EA%B2%BD%EA%B3%A0-%EB%B0%9C%EC%83%9D%EC%8B%9C-didReceiveMemoryWarning-Modal-%EC%B0%BD%EC%9D%98-Parent-%EB%B7%B0-%EB%8B%A4%EC%9A%B4-%ED%98%84%EC%83%81-%EB%B0%A9%EC%A7%80)
 - [Combine 관련 정리](https://www.sangkon.com/ios-newbie-03/)
 - [API Key 안전하게 유지하기 - Git secret 활용](https://qiita.com/uhooi/items/c3fd487f2ba6cd1990af)
 - [좋은 코드 작성하기](https://qiita.com/alt_yamamoto/items/25eda376e6b947208996)
