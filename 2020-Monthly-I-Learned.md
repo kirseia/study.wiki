@@ -1,3 +1,18 @@
+##### 2020. 2
+- destructuring tuple - https://medium.com/flawless-app-stories/tuples-in-swift-f55d64c55cf4
+```swift
+    func testTuple() {
+        let (a, b) = makeTuple()
+        print(a)
+        print(b)
+    }
+    
+    func makeTuple() -> (Int, Int) {
+        return (1, 1)
+    }
+```
+
+- [유용한 swift extension 모음](https://medium.com/flawless-app-stories/5-swift-extensions-to-make-your-life-easier-1accb384cbac)
 
 ##### 2020. 1
 - [didReceiveMemoryWarning 시에 죽는 것 해결하기](https://devnote2.tistory.com/entry/%EB%A9%94%EB%AA%A8%EB%A6%AC%EA%B2%BD%EA%B3%A0-%EB%B0%9C%EC%83%9D%EC%8B%9C-didReceiveMemoryWarning-Modal-%EC%B0%BD%EC%9D%98-Parent-%EB%B7%B0-%EB%8B%A4%EC%9A%B4-%ED%98%84%EC%83%81-%EB%B0%A9%EC%A7%80)
