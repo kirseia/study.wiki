@@ -1,4 +1,7 @@
 ##### 2020. 2
+- [view content-hugging vs content-compression](https://medium.com/flawless-app-stories/content-hugging-vs-content-compression-resistance-57d4b5d2d015)
+![](https://miro.medium.com/max/744/1*QuvAsZVU9N4qJwlGTl0chA.png)
+
 - destructuring tuple - https://medium.com/flawless-app-stories/tuples-in-swift-f55d64c55cf4
 ```swift
     func testTuple() {
