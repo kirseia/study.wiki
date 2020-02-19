@@ -1,4 +1,11 @@
 ##### 2020. 2
+- [switch case 한방에 다 입력하기](https://stackoverflow.com/questions/22096852/how-to-autocomplete-enum-switch-using-xcode/22382457)
+- Memory Warning 일으키기
+    - 시뮬레이터에서 옵션으로 실행 (Simulate Memory Warning menu item.)
+    - [Private api 를 사용](https://stackoverflow.com/questions/2784892/simulate-memory-warnings-from-the-code-possible)
+```swift
+[[UIApplication sharedApplication] performSelector:@selector(_performMemoryWarning)];
+```
 - [iOS 성능 향상 팁 - 주로 UI관련](https://www.fadel.io/blog/posts/ios-performance-tips-you-probably-didnt-know/)
 - [시뮬레이터에서 Push 테스트](https://sarunw.com/tips/testing-remote-push-notification-in-ios-simulator/)
 - [Git-flow가 아닌 Git-deploy 전략](https://medium.com/daangn/deploy-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95-545f278ca878)
