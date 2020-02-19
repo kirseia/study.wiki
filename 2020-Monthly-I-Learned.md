@@ -1,4 +1,5 @@
 ##### 2020. 2
+- [iOS 성능 향상 팁 - 주로 UI관련](https://www.fadel.io/blog/posts/ios-performance-tips-you-probably-didnt-know/)
 - [시뮬레이터에서 Push 테스트](https://sarunw.com/tips/testing-remote-push-notification-in-ios-simulator/)
 - [Git-flow가 아닌 Git-deploy 전략](https://medium.com/daangn/deploy-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EB%B2%95-545f278ca878)
 - [view content-hugging vs content-compression](https://medium.com/flawless-app-stories/content-hugging-vs-content-compression-resistance-57d4b5d2d015)
