@@ -1,4 +1,41 @@
 ##### 2020. 2
+- [Array init 속도 비교](https://stackoverflow.com/questions/45045811/swift-array-accessors-5-times-slower-than-native-arrays-which-are-the-recommen)
+```swift
+// average: 0.315 seconds (macOS Sierra 10.12.5)
+func testInitializedArrayPerformance() {
+    self.measure {
+        var array = [Float](repeating: 1, count: 2048 * 2048)
+        for i in 0..<array.count {
+            array[(i+1)%array.count] = Float(i)
+        }
+    }
+}
+
+// average: 0.043 seconds (macOS Sierra 10.12.5)
+func testUninitializedArrayPerformance() {
+    self.measure {
+        var array : [Float] = []
+        array.reserveCapacity(2048 * 2048) <- 젤 빠름
+        array.append(0)
+        for i in 0..<(2048 * 2048) {
+            array.append(Float(i))
+        }
+        array[0] = Float(2048 * 2048-1)
+    }
+}
+
+// average: 0.077 seconds (macOS Sierra 10.12.5)
+func testNativeArrayPerformance() {
+    self.measure {
+        let count = 2048 * 2048
+        let array = UnsafeMutablePointer<Float>.allocate(capacity: count)
+        for i in 0..<count {
+            array[(i+1)%count] = Float(i)
+        }
+        array.deallocate(capacity: count)
+    }
+}
+```
 - [switch case 한방에 다 입력하기](https://stackoverflow.com/questions/22096852/how-to-autocomplete-enum-switch-using-xcode/22382457)
 - Memory Warning 일으키기
     - 시뮬레이터에서 옵션으로 실행 (Simulate Memory Warning menu item.)
