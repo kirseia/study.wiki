@@ -1,6 +1,7 @@
 ##### 2020. 2
 - [컴파일 속도를 느리게하는 코드들 1](https://gist.github.com/tylermilner/84d4f88b03c21ce6ec488e72505bec53)
 - [컴파일 속도를 느리게하는 코드들 2](https://www.swiftbysundell.com/articles/improving-swift-compile-times/)
+- [컴파일 속도 최적화 팁 - 한글](https://devmjun.github.io/archive/Swift_Compiler)
 - [Array init 속도 비교](https://stackoverflow.com/questions/45045811/swift-array-accessors-5-times-slower-than-native-arrays-which-are-the-recommen)
 ```swift
 // average: 0.315 seconds (macOS Sierra 10.12.5)
