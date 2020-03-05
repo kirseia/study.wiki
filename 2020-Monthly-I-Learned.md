@@ -1,4 +1,5 @@
 ##### 2020. 2
+- [xib/storyboard 뷰가 업데이트가 안될때](https://github.com/kirseia/study/wiki/XIB-Storyboard-%EB%B7%B0-%ED%99%94%EB%A9%B4%EC%9D%B4-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%EA%B0%80-%EC%95%88%EB%90%A0%EB%95%8C-(%22An-internal-error-occurred.-Editing-functionality-may-be-limited.%22))
 - [컴파일 속도를 느리게하는 코드들 1](https://gist.github.com/tylermilner/84d4f88b03c21ce6ec488e72505bec53)
 - [컴파일 속도를 느리게하는 코드들 2](https://www.swiftbysundell.com/articles/improving-swift-compile-times/)
 - [컴파일 속도 최적화 팁 - 한글](https://devmjun.github.io/archive/Swift_Compiler)
