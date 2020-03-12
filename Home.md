@@ -9,3 +9,5 @@ Welcome to the study wiki!
 - [Dev. Rss Feeds](https://github.com/kirseia/study/wiki/Dev.-Rss-Feeds)
 
 - [iOS 개발자 스터디 로드맵](https://github.com/kirseia/study/wiki/iOS-%EC%95%B1-%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80-%EB%90%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EB%A1%9C%EB%93%9C%EB%A7%B5)
+
+- [면접 관련 자료](https://github.com/kirseia/study/wiki/%EB%A9%B4%EC%A0%91-%EA%B4%80%EB%A0%A8-%EC%9E%90%EB%A3%8C)
