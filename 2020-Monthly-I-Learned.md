@@ -1,4 +1,5 @@
 ##### 2020. 3
+- [빌드 속도 분석/개선 팁](https://medium.com/flawless-app-stories/analyzing-and-improving-build-times-in-ios-5e2b77ef408e)
 - [class 에 추가하는 protocol 은 class 대신 AnyObject 를 구현하자](https://sarunw.com/tips/class-only-protocols-class-or-anyobject/)
 
 ##### 2020. 2
