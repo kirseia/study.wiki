@@ -1,3 +1,7 @@
+##### 2020. 4
+- [Swift 5.2 변경사항](https://qiita.com/koher/items/50baade1eda4940c279c)
+- [LinkPresentation.framework](https://qiita.com/shiz/items/93a33446f289a8a9b65d)
+
 ##### 2020. 3
 - [유용한 iOS 개발 도움 프로그램들](https://www.hackingwithswift.com/articles/214/essential-apps-for-ios-developers)
 - [XCLogParser](https://github.com/spotify/XCLogParser)
