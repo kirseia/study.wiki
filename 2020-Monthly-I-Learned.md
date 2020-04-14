@@ -1,6 +1,10 @@
 ##### 2020. 4
 - iOS 디바이스 사용 메모리/전체 메모리 확인 함수
 ```swift
+    static var totalMemorySpace: UInt64 {
+        ProcessInfo.processInfo.physicalMemory / UInt64(1024 * 1024)
+    }
+
     static var usedMemorySpace: UInt64 {
         // The `TASK_VM_INFO_COUNT` and `TASK_VM_INFO_REV1_COUNT` macros are too
         // complex for the Swift C importer, so we have to define them ourselves.
