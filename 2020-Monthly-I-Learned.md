@@ -1,4 +1,30 @@
 ##### 2020. 4
+- iOS 디바이스 사용 메모리/전체 메모리 확인 함수
+```swift
+    static var usedMemorySpace: UInt64 {
+        // The `TASK_VM_INFO_COUNT` and `TASK_VM_INFO_REV1_COUNT` macros are too
+        // complex for the Swift C importer, so we have to define them ourselves.
+        let TASK_VM_INFO_COUNT = mach_msg_type_number_t(MemoryLayout<task_vm_info_data_t>.size / MemoryLayout<integer_t>.size)
+        guard let memoryLayout = MemoryLayout.offset(of: \task_vm_info_data_t.min_address) else {
+            return 0
+        }
+        
+        let TASK_VM_INFO_REV1_COUNT = mach_msg_type_number_t(memoryLayout / MemoryLayout<integer_t>.size)
+        var info = task_vm_info_data_t()
+        var count = TASK_VM_INFO_COUNT
+        let kr = withUnsafeMutablePointer(to: &info) { infoPtr in
+            infoPtr.withMemoryRebound(to: integer_t.self, capacity: Int(count)) { intPtr in
+                task_info(mach_task_self_, task_flavor_t(TASK_VM_INFO), intPtr, &count)
+            }
+        }
+        
+        guard kr == KERN_SUCCESS, count >= TASK_VM_INFO_REV1_COUNT else {
+            return 0
+        }
+        
+        return info.phys_footprint / UInt64(1024 * 1024)
+    }
+```
 - [Swift 5.2 변경사항](https://qiita.com/koher/items/50baade1eda4940c279c)
 - [LinkPresentation.framework](https://qiita.com/shiz/items/93a33446f289a8a9b65d)
 
