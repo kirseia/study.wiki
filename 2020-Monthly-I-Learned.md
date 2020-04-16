@@ -1,4 +1,5 @@
 ##### 2020. 4
+- [스플래시 이미지 업데이트 안될때 강제로 삭제하고 테스트 하는 방법](https://papago.naver.net/website?locale=ko&source=ja&target=ko&url=https%3A%2F%2Fqiita.com%2Fyanamura%2Fitems%2F5d33450a48caf4b43aeb)
 - iOS memory warning 관련 
     - 메모리 부족시 3가지 방법으로 알 수 있음
 ```
