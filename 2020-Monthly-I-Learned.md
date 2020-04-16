@@ -1,4 +1,12 @@
 ##### 2020. 4
+- iOS memory warning 관련 
+    - 메모리 부족시 3가지 방법으로 알 수 있음
+```
+AppDelegate.applicationDidReceiveMemoryWarning(_:) <- 이게 가장 먼저 호출됨
+UIApplicationDidReceiveMemoryWarningNotification
+UIViewController.didReceiveMemoryWarning() <- 마지막 호출 됨
+```
+
 - [iOS CVPixelBuffer resize using Accelerate](https://github.com/hollance/CoreMLHelpers/blob/master/CoreMLHelpers/CVPixelBuffer%2BHelpers.swift)
 - iOS 디바이스 사용 메모리/전체 메모리 확인 함수
 ```swift
