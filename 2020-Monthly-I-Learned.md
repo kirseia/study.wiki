@@ -1,3 +1,6 @@
+##### 2020. 5
+- [Version string 비교하기](https://sarunw.com/posts/how-to-compare-two-app-version-strings-in-swift/)
+
 ##### 2020. 4
 - [스플래시 이미지 업데이트 안될때 강제로 삭제하고 테스트 하는 방법](https://papago.naver.net/website?locale=ko&source=ja&target=ko&url=https%3A%2F%2Fqiita.com%2Fyanamura%2Fitems%2F5d33450a48caf4b43aeb)
 - iOS memory warning 관련 
