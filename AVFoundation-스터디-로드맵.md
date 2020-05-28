@@ -61,6 +61,8 @@
     - AVMutableComposition
     - AVMutableVideoComposition
         - AVVideoCompositor
+
+- https://developer.apple.com/library/archive/technotes/tn2447/_index.html
         https://developer.apple.com/library/content/samplecode/AVCustomEdit/Introduction/Intro.html#//apple_ref/doc/uid/DTS40013411-Intro-DontLinkElementID_2
         https://developer.apple.com/library/content/samplecode/AVCustomEdit/Introduction/Intro.html#//apple_ref/doc/uid/DTS40013411-Intro-DontLinkElementID_2
     - AVAudioMix
