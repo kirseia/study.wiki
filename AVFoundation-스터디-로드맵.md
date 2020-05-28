@@ -63,6 +63,7 @@
         - AVVideoCompositor
 
 - https://developer.apple.com/library/archive/technotes/tn2447/_index.html
+- http://dev-zhuang.github.io/blog/2014/06/30/ming-bai-avfoundation/
         https://developer.apple.com/library/content/samplecode/AVCustomEdit/Introduction/Intro.html#//apple_ref/doc/uid/DTS40013411-Intro-DontLinkElementID_2
         https://developer.apple.com/library/content/samplecode/AVCustomEdit/Introduction/Intro.html#//apple_ref/doc/uid/DTS40013411-Intro-DontLinkElementID_2
     - AVAudioMix
@@ -77,6 +78,7 @@
 
 ![](https://docs.microsoft.com/en-us/samples/xamarin/ios-samples/avcompositiondebugviewerios/media/01.png) { height=30% }
 ![](https://i.stack.imgur.com/IFQIv.png) { height=50% }
+
 
 <br><br>
 ### 4) AVAsset Import / Export
