@@ -73,6 +73,9 @@
     - 영상과 영상 사이에 Transition 적용은?
     - 영상의 소리를 다른 음악으로 대체 하려면?
 
+![](https://docs.microsoft.com/en-us/samples/xamarin/ios-samples/avcompositiondebugviewerios/media/01.png) { height=30% }
+![](https://i.stack.imgur.com/IFQIv.png) { height=50% }
+
 <br><br>
 ### 4) AVAsset Import / Export
 - https://developer.apple.com/documentation/avfoundation/media_assets_playback_and_editing/asset_file_import_and_export
