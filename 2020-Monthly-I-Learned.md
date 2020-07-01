@@ -1,3 +1,14 @@
+##### 2020. 7
+- [WWDC 2020 세션들](https://developer.apple.com/videos/)
+- [iOS 14 디자인 바뀐점](https://blog.prototypr.io/dear-product-designers-this-is-new-in-ios-14-e70035083cc)
+- [iOS 14 - App Clip 살펴보기](https://wwdcbysundell.com/2020/a-first-look-at-app-clips-in-ios-14/)
+    - App clip - 전체를 다운로드하지 않고 작은 기능 조각을 제공하는 것, 제약이 많음
+- [iOS 14 - Widget 만들기](https://wwdcbysundell.com/2020/getting-started-with-widgetkit/)
+- [os.log 사용해보기](https://wwdcbysundell.com/2020/meet-the-new-logger-api/)
+- [앱 상태기억하기 - NSUserActivity](https://zeddios.tistory.com/1049)
+- [Launch Screen by info.plist](https://wwdcbysundell.com/2020/launch-screen-info-plist/)
+- [CIFilter with LUT](https://eunjin3786.tistory.com/192)
+
 ##### 2020. 6
 - [Xcode build system](https://medium.com/flawless-app-stories/xcode-build-system-know-it-better-96936e7f52a)
 - [Meta tutorial](https://zeddios.tistory.com/1044)
