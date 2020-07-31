@@ -10,6 +10,10 @@
 - [CIFilter with LUT](https://eunjin3786.tistory.com/192)
 - [App Extension 과 자료 공유 - UserDefaults 사용](https://eunjin3786.tistory.com/213)
 - WidgetKit - https://zeddios.tistory.com/1077 / https://eunjin3786.tistory.com/210
+- [Launch Screen](https://www.avanderlee.com/xcode/launch-screen/)
+    - launchscreen:// 을 이용한 딥링크로 개별 런치스크린을 제공할 수도 있음
+    - 글 중에 [RocketSim](https://www.avanderlee.com/workflow/rocketsim-simulator-recording/) 앱을 통해 시뮬레이터에서 레코딩/스킴테스트/딥링크 테스트를 가능하게 해줌
+
 ##### 2020. 6
 - [Xcode build system](https://medium.com/flawless-app-stories/xcode-build-system-know-it-better-96936e7f52a)
 - [Meta tutorial](https://zeddios.tistory.com/1044)
