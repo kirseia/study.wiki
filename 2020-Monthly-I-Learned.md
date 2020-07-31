@@ -8,7 +8,8 @@
 - [앱 상태기억하기 - NSUserActivity](https://zeddios.tistory.com/1049)
 - [Launch Screen by info.plist](https://wwdcbysundell.com/2020/launch-screen-info-plist/)
 - [CIFilter with LUT](https://eunjin3786.tistory.com/192)
-
+- [App Extension 과 자료 공유 - UserDefaults 사용](https://eunjin3786.tistory.com/213)
+- WidgetKit - https://zeddios.tistory.com/1077 / https://eunjin3786.tistory.com/210
 ##### 2020. 6
 - [Xcode build system](https://medium.com/flawless-app-stories/xcode-build-system-know-it-better-96936e7f52a)
 - [Meta tutorial](https://zeddios.tistory.com/1044)
