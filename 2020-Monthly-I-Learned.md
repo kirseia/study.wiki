@@ -1,3 +1,7 @@
+##### 2020. 8
+- [sourcetree git invalid name or password 대응](https://helloinyong.tistory.com/230)
+    - ssh 방식이면 이런일이 없겠지만 커맨드라인에서 업데이트해도 sourcetree 에서 문제 생길때 system git 을 쓰면 됨 
+
 ##### 2020. 7
 - [WWDC 2020 세션들](https://developer.apple.com/videos/)
 - [iOS 14 디자인 바뀐점](https://blog.prototypr.io/dear-product-designers-this-is-new-in-ios-14-e70035083cc)
