@@ -1,4 +1,5 @@
 ##### 2020. 8
+- [Debug 빌드 속도 향상 팁 - sha256 -> sha1, code signing speed up](https://eisel.me/jekyll/update/2020/08/07/signing.html)
 - [sourcetree git invalid name or password 대응](https://helloinyong.tistory.com/230)
     - ssh 방식이면 이런일이 없겠지만 커맨드라인에서 업데이트해도 sourcetree 에서 문제 생길때 system git 을 쓰면 됨 
 
