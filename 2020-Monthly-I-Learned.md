@@ -3,6 +3,7 @@
 - [sourcetree git invalid name or password 대응](https://helloinyong.tistory.com/230)
     - ssh 방식이면 이런일이 없겠지만 커맨드라인에서 업데이트해도 sourcetree 에서 문제 생길때 system git 을 쓰면 됨. 
 - [Custom scheme 테스트하기 (시뮬레이터)](https://sarunw.com/posts/quick-way-to-open-custom-url-scheme-in-ios-simulator/)
+- [빌드속도 개선하기](https://zeddios.tistory.com/1090)
 
 ##### 2020. 7
 - [WWDC 2020 세션들](https://developer.apple.com/videos/)
