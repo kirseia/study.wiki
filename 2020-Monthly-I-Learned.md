@@ -5,6 +5,7 @@
 - [Custom scheme 테스트하기 (시뮬레이터)](https://sarunw.com/posts/quick-way-to-open-custom-url-scheme-in-ios-simulator/)
 - [빌드속도 개선하기](https://zeddios.tistory.com/1090)
 - [URLComponent](https://zeddios.tistory.com/1103)
+- [이미지 리사이즈/생성할 로직 개선으로 메모리 절약하기](https://medium.com/flawless-app-stories/techniques-to-reduce-memory-footprint-and-oom-terminations-in-ios-a0f6bef38217)
 
 ##### 2020. 7
 - [WWDC 2020 세션들](https://developer.apple.com/videos/)
