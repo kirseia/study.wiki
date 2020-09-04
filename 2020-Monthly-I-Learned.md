@@ -1,3 +1,6 @@
+##### 2020. 9
+- [날짜, 리스트, 숫자 다국어 처리](https://medium.com/flawless-app-stories/display-data-in-the-right-way-in-swift-list-date-number-and-measurement-formatters-a7ce22fedb4d)
+
 ##### 2020. 8
 - [Debug 빌드 속도 향상 팁 - sha256 -> sha1, code signing speed up](https://eisel.me/jekyll/update/2020/08/07/signing.html)
 - [sourcetree git invalid name or password 대응](https://helloinyong.tistory.com/230)
