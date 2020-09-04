@@ -1,5 +1,6 @@
 ##### 2020. 9
 - [날짜, 리스트, 숫자 다국어 처리](https://medium.com/flawless-app-stories/display-data-in-the-right-way-in-swift-list-date-number-and-measurement-formatters-a7ce22fedb4d)
+- [비디오 다운로드 디스크 캐시](https://medium.com/flawless-app-stories/video-download-disk-cache-in-ios-swift-49c87910faa2)
 
 ##### 2020. 8
 - [Debug 빌드 속도 향상 팁 - sha256 -> sha1, code signing speed up](https://eisel.me/jekyll/update/2020/08/07/signing.html)
