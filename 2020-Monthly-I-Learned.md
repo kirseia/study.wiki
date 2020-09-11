@@ -1,4 +1,5 @@
 ##### 2020. 9
+- [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
 - [날짜, 리스트, 숫자 다국어 처리](https://medium.com/flawless-app-stories/display-data-in-the-right-way-in-swift-list-date-number-and-measurement-formatters-a7ce22fedb4d)
 - [비디오 다운로드 디스크 캐시](https://medium.com/flawless-app-stories/video-download-disk-cache-in-ios-swift-49c87910faa2)
 
