@@ -5,6 +5,7 @@
 - [ios14 에서 기본 브라우저를 바꿨을때 canOpenUrl 동작 오류](https://papago.naver.net/website?locale=ko&source=auto&target=ko&url=https%3A%2F%2Fqiita.com%2Ftoto_kit%2Fitems%2F757dfe0a9fddb28eeff5)
 - [램 디스크를 활용한 빌드 속도 개선](https://coderwall.com/p/1p4mha/reduce-xcode-build-times)
     - 는 내가 사용하는 프로젝트에서는 효과 없었음, 다만 ssd 수명 향상에는 도움이 될 것 같음, 디스크 용량 줄이는거랑
+- [텍스트 세로 쓰기 뷰 샘플](https://qiita.com/fuziki/items/b31055a69330a3ce55a5)
 
 ##### 2020. 8
 - [Debug 빌드 속도 향상 팁 - sha256 -> sha1, code signing speed up](https://eisel.me/jekyll/update/2020/08/07/signing.html)
