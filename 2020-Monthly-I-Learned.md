@@ -1,3 +1,6 @@
+##### 2020.10
+- [고정폭숫자 사용하기](https://stackoverflow.com/questions/33800488/ios-prevent-timer-uilabel-shaking-when-numbers-change/33800583#33800583)
+
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
 - [날짜, 리스트, 숫자 다국어 처리](https://medium.com/flawless-app-stories/display-data-in-the-right-way-in-swift-list-date-number-and-measurement-formatters-a7ce22fedb4d)
