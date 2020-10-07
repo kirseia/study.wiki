@@ -1,4 +1,5 @@
 ##### 2020.10
+- [iOS 13 이후로 XCode12 에서 svg 벡터 이미지 지원](https://www.avanderlee.com/xcode/svg-image-assets/)
 - [고정폭숫자 사용하기](https://stackoverflow.com/questions/33800488/ios-prevent-timer-uilabel-shaking-when-numbers-change/33800583#33800583)
 - [SwiftUI 치트시트](https://qiita.com/takoikatakotako/items/0838d1bb7a15ad1edb87)
 - [iOS 14 대응 목록](https://qiita.com/OkamotoHaru/items/5b2d2dd8d71f6edef777)
