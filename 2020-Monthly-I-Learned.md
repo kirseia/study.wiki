@@ -5,6 +5,7 @@
 - [iOS 14 대응 목록](https://qiita.com/OkamotoHaru/items/5b2d2dd8d71f6edef777)
 - [SKOverlay - 앱 설치 추천](https://www.hackingwithswift.com/quick-start/swiftui/how-to-recommend-another-app-using-appstoreoverlay)
 - [iOS 14 새 기능들](https://medium.com/swlh/10-code-snippets-from-wwdc20-5dba158e2903)
+- [SwiftUI+AVPlayer](https://benoitpasquier.com/playing-video-avplayer-swiftui/)
 
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
