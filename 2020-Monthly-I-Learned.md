@@ -8,6 +8,7 @@
 - [SwiftUI+AVPlayer](https://benoitpasquier.com/playing-video-avplayer-swiftui/)
 - [SwiftUI 텍스트 필드 responder 동작시 키보드 위치에 맞게 위치 이동처리](https://qiita.com/chocoyama/items/647cf56c21c3af790c6a)
 - [Apple true type font manual](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html)
+- [vertical glyph : true 했을 때 label 사이즈 계산](https://stackoverflow.com/questions/3374591/ctframesettersuggestframesizewithconstraints-sometimes-returns-incorrect-size?noredirect=1&lq=1)
 
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
