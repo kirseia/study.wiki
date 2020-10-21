@@ -9,6 +9,18 @@
 - [SwiftUI 텍스트 필드 responder 동작시 키보드 위치에 맞게 위치 이동처리](https://qiita.com/chocoyama/items/647cf56c21c3af790c6a)
 - [Apple true type font manual](https://developer.apple.com/fonts/TrueType-Reference-Manual/RM06/Chap6AATIntro.html)
 - [vertical glyph : true 했을 때 label 사이즈 계산](https://stackoverflow.com/questions/3374591/ctframesettersuggestframesizewithconstraints-sometimes-returns-incorrect-size?noredirect=1&lq=1)
+- [if let b = a as? Int 보다 if case let b as Int = a 가 빠르다고 함](https://qiita.com/ObuchiYuki/items/80b349231c8f8414144f)
+```swift
+let a: Any = 120
+if let b = a as? Int {
+    // 0.011 s 
+}
+보다 
+let a: Any = 120
+if case let b as Int = a {
+    // 0.001 s
+}
+```
 
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
