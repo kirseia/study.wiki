@@ -21,7 +21,9 @@ if case let b as Int = a {
     // 0.001 s
 }
 ```
-- [텍스트 세로 쓰기 참고 할 것 추가](https://github.com/usagimaru/Tanzaku/blob/master/Tanzaku/Tanzaku.swift)
+- [텍스트 세로 쓰기 참고 할 것 추가 라이브러리](https://github.com/usagimaru/Tanzaku/blob/master/Tanzaku/Tanzaku.swift)
+- [세로 쓰기 관련 w3.org 문서 1](https://www.w3.org/TR/2008/WD-jlreq-20081015/)
+- [세로 쓰기 관련 w3.org 문서 2](https://w3c.github.io/i18n-drafts/articles/vertical-text/index.en)
 
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
