@@ -21,6 +21,7 @@ if case let b as Int = a {
     // 0.001 s
 }
 ```
+- [텍스트 세로 쓰기 참고 할 것 추가](https://github.com/usagimaru/Tanzaku/blob/master/Tanzaku/Tanzaku.swift)
 
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
