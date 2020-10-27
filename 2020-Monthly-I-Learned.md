@@ -35,6 +35,7 @@ if case let b as Int = a {
     - 는 내가 사용하는 프로젝트에서는 효과 없었음, 다만 ssd 수명 향상에는 도움이 될 것 같음, 디스크 용량 줄이는거랑
 - 텍스트 세로 쓰기 뷰 샘플 - [1](https://qiita.com/fuziki/items/b31055a69330a3ce55a5), [2](https://appcoding.net/swift-vertical-writing/), [3](https://hrt1ro.hatenablog.com/entry/2019/03/07/144351)
 - [중국에서 사이트 접속되는지 테스트하기](https://www.comparitech.com/privacy-security-tools/blockedinchina/)
+- [언어 필터링 Regular expression](https://medium.com/@h2s1880/how-to-use-regular-expressions-to-distinguish-national-languages-in-swift-c19d6d8d0a97)
 
 ##### 2020. 8
 - [Debug 빌드 속도 향상 팁 - sha256 -> sha1, code signing speed up](https://eisel.me/jekyll/update/2020/08/07/signing.html)
