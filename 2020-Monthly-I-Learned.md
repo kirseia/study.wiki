@@ -25,6 +25,8 @@ if case let b as Int = a {
 - [세로 쓰기 관련 w3.org 문서 1](https://www.w3.org/TR/2008/WD-jlreq-20081015/)
 - [세로 쓰기 관련 w3.org 문서 2](https://w3c.github.io/i18n-drafts/articles/vertical-text/index.en)
 - [앱스토어 등록시 필요한 자료](https://www.notion.so/35733ff0663a4251a55088878eef97b0)
+- [언어 필터링용 RegEx](https://ko.javascript.info/regexp-unicode)
+- [이모지 필터링 RegEx](https://www.regextester.com/106421)
 
 ##### 2020. 9
 - [symbolicate 안되어있는 크래시 로그 변환하기](https://www.avanderlee.com/xcode/symbolicate-crashlogs-xcode-9-bitcode/)
