@@ -1,3 +1,6 @@
+##### 2020.11
+- [Regex 에 Not 조건 + 포함 조건 넣기](https://regexr.com/5ffae)
+
 ##### 2020.10
 - [iOS 13 이후로 XCode12 에서 svg 벡터 이미지 지원](https://www.avanderlee.com/xcode/svg-image-assets/)
 - [고정폭숫자 사용하기](https://stackoverflow.com/questions/33800488/ios-prevent-timer-uilabel-shaking-when-numbers-change/33800583#33800583)
