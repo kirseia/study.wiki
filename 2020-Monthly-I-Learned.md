@@ -1,4 +1,8 @@
 ##### 2020.11
+- [swift 에서 a == false 가 !a 보다 빌드 속도가 느리다?](https://forums.swift.org/t/boolean-comparison-causes-extremely-slow-compilation/41609/38)
+    - 대충 코멘트들 보니 == 연산자 오버라이드가 많은 타입에서(약 70개) 이용되고 있어서 타입체킹하는데 오래 걸리는것 같음
+    - Bool(false) 처럼 false 의 타입을 명확히 명시해주면 해결되는 것 같음
+    - 코드 가독성을 위해서는 특별히 == false 를 포기할 필요는 없을것 같지만, 함수 컴파일 타임 검사해서 오래걸리면 타입 명시를 해주는게 좋을 듯
 - [Regex 에 Not 조건 + 포함 조건 넣기](https://regexr.com/5ffae)
 
 ##### 2020.10
