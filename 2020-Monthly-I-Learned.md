@@ -1,4 +1,5 @@
 ##### 2020.11
+- [UIFont가 어떤 언어를 지원하는지 체크하기](https://stackoverflow.com/questions/53359789/get-meta-info-from-uifont-or-cgfont-ios-swift)
 - App Share Extension [1](https://diamantidis.github.io/2020/01/11/share-extension-custom-ui), [2](https://www.appcoda.com/ios8-share-extension-swift/), [3](https://www.jellyfishtechnologies.com/blog/share-extension-ios-swift/), [4](https://www.atomicbird.com/blog/sharing-with-app-extensions/)
 - [App Group 을 이용해 Share extension 과 데이터 교환](https://www.atomicbird.com/blog/sharing-with-app-extensions/), [파일저장](https://stackoverflow.com/questions/54859942/save-image-to-documents-folder-using-share-extension)
 
