@@ -1,7 +1,9 @@
 ##### 2020.11
 - [UIFont가 어떤 언어를 지원하는지 체크하기](https://stackoverflow.com/questions/53359789/get-meta-info-from-uifont-or-cgfont-ios-swift)
 - App Share Extension [1](https://diamantidis.github.io/2020/01/11/share-extension-custom-ui), [2](https://www.appcoda.com/ios8-share-extension-swift/), [3](https://www.jellyfishtechnologies.com/blog/share-extension-ios-swift/), [4](https://www.atomicbird.com/blog/sharing-with-app-extensions/)
+- [App Share Extension Multi target 지원 스크립트](https://gist.github.com/damian-rzeszot/0b23ad87e5ab5d52aa15c095cbf43c59)
 - [App Group 을 이용해 Share extension 과 데이터 교환](https://www.atomicbird.com/blog/sharing-with-app-extensions/), [파일저장](https://stackoverflow.com/questions/54859942/save-image-to-documents-folder-using-share-extension)
+- [xcconfig 트리 구조 사용 예제](https://github.com/xcconfigs/xcconfigs/blob/master/Base/Configurations/Debug.xcconfig)
 
 - [swift 에서 a == false 가 !a 보다 빌드 속도가 느리다?](https://forums.swift.org/t/boolean-comparison-causes-extremely-slow-compilation/41609/38)
     - 대충 코멘트들 보니 == 연산자 오버라이드가 많은 타입에서(약 70개) 이용되고 있어서 타입체킹하는데 오래 걸리는것 같음
