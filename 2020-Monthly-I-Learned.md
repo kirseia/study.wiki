@@ -1,4 +1,5 @@
 ##### 2020.11
+- [인스타그램에 PHAsset.localIdentifier(path로도 되는거 같음?) 업로드 하기](https://stackoverflow.com/questions/51828751/how-to-open-image-in-instagrams-sharing-flow)
 - [UIFont가 어떤 언어를 지원하는지 체크하기](https://stackoverflow.com/questions/53359789/get-meta-info-from-uifont-or-cgfont-ios-swift)
 - App Share Extension [1](https://diamantidis.github.io/2020/01/11/share-extension-custom-ui), [2](https://www.appcoda.com/ios8-share-extension-swift/), [3](https://www.jellyfishtechnologies.com/blog/share-extension-ios-swift/), [4](https://www.atomicbird.com/blog/sharing-with-app-extensions/)
 - [App Share Extension Multi target 지원 스크립트](https://gist.github.com/damian-rzeszot/0b23ad87e5ab5d52aa15c095cbf43c59)
