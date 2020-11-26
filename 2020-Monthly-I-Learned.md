@@ -3,6 +3,14 @@
 ```
 UIFont.systemFont(...) 으로는 기본 폰트만 로드 가능
 for familyName in UIFont.familyNames {
+  for fontName in UIFont.fontNames(forFamilyName: fontFamilyName) {
+     // 이렇게 하면 로드가 안됨. 시스템 폰트만 로드됨
+     let font_x = UIFont.font(with: fontName, fontSize: 10) 
+
+     // 이렇게 해야 됨, 이유는 모름.;
+     let description = UIFontDescriptor(name: fontName, size: 10)
+     let font_o = UIFont(descriptor: description, size: 10)
+  }
 }
 ```
 - 각 플랫폼 공유 기능 정리
