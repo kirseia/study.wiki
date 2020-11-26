@@ -1,4 +1,10 @@
 ##### 2020.11
+- 시스템에 있는 폰트 불러오기
+```
+UIFont.systemFont(...) 으로는 기본 폰트만 로드 가능
+for familyName in UIFont.familyNames {
+}
+```
 - 각 플랫폼 공유 기능 정리
 ```
 - 인스타  - > 필수 - 최소 3초, 최대 10분, 최소 640x640 
