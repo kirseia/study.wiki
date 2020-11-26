@@ -1,4 +1,40 @@
 ##### 2020.11
+- 각 플랫폼 공유 기능 정리
+```
+- 인스타  - > 필수 - 최소 3초, 최대 10분, 최소 640x640 
+    - "instagram://library?LocalIdentifier=\(assetIdentifier)&InstagramCaption=\(tagString)")
+    - 위 스킴으로 피드/스토리 업로드 페이지로 바로 이동 가능 - 비공개 스팀
+    - https://developers.facebook.com/docs/instagram/sharing-to-feed
+ 
+- 인스타 스토리 - 필수 - 최대 20초, 옵션 - 1080p , 50메가 미만 
+    - "instagram-stories://share?source_application=\(bundleIdentifier)"
+    - scheme + pastebox 활용해서 공유 가능 
+    - https://developers.facebook.com/docs/instagram/sharing-to-stories/
+
+- 유튜브 - api 로 업로드 해야 함, 최대 128기가
+    - youtube://upload scheme (비공개 스팀) 으로 생성 페이지로 바로 접근 가능
+    - https://developers.google.com/youtube/v3/docs/videos/insert
+
+- 틱톡 - sdk 필요,
+    - 2초 ~ 60초 사이, 워터마크 있으면 삭제 될 수 있음. 500메가 제한, 1080p 여야 함. 
+    - https://boosted.lightricks.com/tiktok-video-length-video-formatting-guide/
+
+- 페북 - sdk 필요 (들어있음, 사용 가능)
+    - 동영상, 50메가 미만
+    - https://developers.facebook.com/docs/sharing/sharing-to-stories/ios-developers/
+
+- 라인	 sdk 필요 
+    - 300메가, 1.5분이 제한 
+
+- wechat sdk 필요
+    - 100메가 제한
+    - https://developers.facebook.com/docs/whatsapp/api/media/
+
+- qq 메신져  sdk 필요
+- 와츠앱 
+    - https://faq.whatsapp.com/iphone/how-to-link-to-whatsapp-from-a-different-app/?lang=kr
+```
+
 - [인스타그램에 PHAsset.localIdentifier(path로도 되는거 같음?) 업로드 하기](https://stackoverflow.com/questions/51828751/how-to-open-image-in-instagrams-sharing-flow)
 - [UIFont가 어떤 언어를 지원하는지 체크하기](https://stackoverflow.com/questions/53359789/get-meta-info-from-uifont-or-cgfont-ios-swift)
 - App Share Extension [1](https://diamantidis.github.io/2020/01/11/share-extension-custom-ui), [2](https://www.appcoda.com/ios8-share-extension-swift/), [3](https://www.jellyfishtechnologies.com/blog/share-extension-ios-swift/), [4](https://www.atomicbird.com/blog/sharing-with-app-extensions/)
