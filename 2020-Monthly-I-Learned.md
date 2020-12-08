@@ -1,3 +1,7 @@
+##### 2020.12
+- 로컬 푸시 등록 및 처리 [1](https://medium.com/@dkw5877/local-notifications-in-ios-156a03b81ceb), [2](https://www.hackingwithswift.com/read/21/2/scheduling-notifications-unusernotificationcenter-and-unnotificationrequest)
+    - 로컬 푸시에 이미지를 추가할때는 move 되기 때문에 사용할 이미지를 복사해서 url을 넘겨줘야 함, (but, main bundle 이미지는 복사됨)
+
 ##### 2020.11
 - 시스템에 있는 폰트 불러오기
 ```
