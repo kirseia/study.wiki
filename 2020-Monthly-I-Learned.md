@@ -4,6 +4,16 @@
     - (but, main bundle 이미지는 복사됨)
 - [UserNotifications](https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server/generating_a_remote_notification)
 
+- Share Extension 관련 정리
+```
+- 사진 에서 공유 시 phasset 이 아니라 image url이 들어옴
+- image orientation 이 살아있는 상태 -> 사용 방식에 따라 UIImage.Orientation.up 으로 보정 필요.
+- Extension 과 Host app 사이에 데이터 주고 받기가 안되기 때문에 image url 을 파일로 저장해도 Host app 에서 로드가 안됨, App groups를 활용해야 함
+- Host app 이 multi targets 이고, Share Extension 은 하나일때는 Host app에서 빌드할때 embed 이후에 re-signing 과정이 필요함
+```
+    - Ref. https://stackoverflow.com/questions/25398636/ios-extensions-with-multiple-targets
+    - Ref. https://gist.github.com/damian-rzeszot/0b23ad87e5ab5d52aa15c095cbf43c59
+
 ##### 2020.11
 - 시스템에 있는 폰트 불러오기
 ```
