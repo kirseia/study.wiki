@@ -4,7 +4,7 @@
     - (but, main bundle 이미지는 복사됨)
 - [UserNotifications](https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server/generating_a_remote_notification)
 
-- [Share Extension 관련 정리](https://medium.com/macoclock/ios-share-extension-swift-5-1-1606263746b) [2](https://diamantidis.github.io/2020/01/11/share-extension-custom-ui)
+- [Share Extension 관련 정리](https://medium.com/macoclock/ios-share-extension-swift-5-1-1606263746b), [[2]](https://diamantidis.github.io/2020/01/11/share-extension-custom-ui)
 ```
 - 사진 에서 공유 시 phasset 이 아니라 image url이 들어옴
 - image orientation 이 살아있는 상태 -> 사용 방식에 따라 UIImage.Orientation.up 으로 보정 필요.
