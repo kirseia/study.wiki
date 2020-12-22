@@ -1,4 +1,8 @@
 ##### 2020.12
+- [AVAudioEngine 을 활용한 녹음기 개발](https://arvindhsukumar.medium.com/using-avaudioengine-to-record-compress-and-stream-audio-on-ios-48dfee09fde4)
+    - 핵심은 mixer.volume = 0으로 입력단에서의 소음 제거(녹음기 소리만 뽑기), 
+    - engine.connect(mixerNode, to: engine.mainMixerNode, format: mixerFormat) 으로 mainMixerNode 로 연결하는 것 (engine.outputNode 가 아니라)
+    - outputNode로 연결하면 마이크 입력값이 스피커로 출력되어 다시 마이크로 입력되는 현상이 발생할 수 있음
 - 로컬 푸시 등록 및 처리 [1](https://medium.com/@dkw5877/local-notifications-in-ios-156a03b81ceb), [2](https://www.hackingwithswift.com/read/21/2/scheduling-notifications-unusernotificationcenter-and-unnotificationrequest)
     - 로컬 푸시에 이미지를 추가할때는 move 되기 때문에 사용할 이미지를 복사해서 url을 넘겨줘야 함
     - (but, main bundle 이미지는 복사됨)
