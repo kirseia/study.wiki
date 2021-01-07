@@ -1,4 +1,5 @@
 ##### 2021. 1
+- [iOS Code signing 설명](https://qiita.com/muijp/items/88567365dde2a3b3cc92)
 - [SwiftUI var body 내부에서 switch 사용하는 방법들](https://izziswift.com/alternative-to-switch-statement-in-swiftui-viewbuilder-block/)
 - [Multicast Delegate](https://www.vadimbulavin.com/multicast-delegate/)
     - 여러개의 delegate 를 등록하는데 array로 관리할 경우 각각의 object는 weak reference 처리하는 방법을 보여줌 (NSHashTable.weakObjects())
