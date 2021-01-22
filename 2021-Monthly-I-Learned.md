@@ -1,4 +1,5 @@
 ##### 2021. 1
+- [iOS 앱 용량 줄이기](https://medium.com/swift2go/how-to-reduce-and-optimise-the-ios-app-size-6e241f8817e4)
 - [iOS Code signing 설명](https://qiita.com/muijp/items/88567365dde2a3b3cc92)
 - [SwiftUI var body 내부에서 switch 사용하는 방법들](https://izziswift.com/alternative-to-switch-statement-in-swiftui-viewbuilder-block/)
 - [Multicast Delegate](https://www.vadimbulavin.com/multicast-delegate/)
