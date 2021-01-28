@@ -1,4 +1,5 @@
 ##### 2021. 1
+- [SwiftUI Property Wrapper 선택법 !](https://www.hackingwithswift.com/articles/227/which-swiftui-property-wrapper)
 - [Form 에서 키보드 올라왔을때 offset 작업 - SwiftUI List 가이드](https://programmingwithswift.com/swiftui-form-beginners-guide/)
 - [SwiftUI Segmented Progress bar 만들기](https://scottm.medium.com/creating-a-segmented-progress-bar-in-swiftui-with-swift-playgrounds-dd91df531216)
 - [iOS 앱 용량 줄이기](https://medium.com/swift2go/how-to-reduce-and-optimise-the-ios-app-size-6e241f8817e4)
