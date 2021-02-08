@@ -1,5 +1,19 @@
 ##### 2021. 2
 - [Navigation in SwiftUI](https://sarunw.com/posts/navigation-in-swiftui/)
+- AVMutableCompositionTrack.scaleTimeRange 오류
+```swift
+let sourceTimeRange = CMTimeRange(start: .zero, duration: CMTime(value: 30, timeScale: 30))
+let ratedCompositionDuraiton = CMTime(Value: 17, timeScale: 30)
+
+try videoCompositionTrack.insertTimeRange(sourceTimeRange, of: videoAssetTrack, at: startTime)
+videoCompositionTrack.scaleTimeRange(CMTimeRange(start: startTime, duration: sourceTimeRange.duration),
+                                                         toDuration: ratedCompositionDuration)
+
+이라고 했을 때 videoCompositionTrack.timeRange.duration != ratedCompositionDuration 이 나오는 경우가 간혹 있음.
+예를 들어, videoCompositionTrack.timeRange.duration이 CMTime(value: 5666666667, timeScale: 1000000000)
+이렇게 나오는 경우가 있는데, 크게 문제가 안되는것처럼 보이나, 이 다음 트랙을 insert 할 때 startTime 에 위 값을 반영해줘야 함
+또는, 음악 트랙이 비디오 기준으로 넣어줘야 하는데 이 값을 넘는 경우 추가적인 보정이 필요하다
+```
 
 ##### 2021. 1
 - [SwiftUI Property Wrapper 선택법 !](https://www.hackingwithswift.com/articles/227/which-swiftui-property-wrapper)
