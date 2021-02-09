@@ -1,4 +1,22 @@
 ##### 2021. 2
+- AVAsset 파일이 슬로우모션 영상인지 확인하기
+```swift
+var isSlowMotionVideo: Bool {
+    guard let segments = avasset.tracks(withMediaType: .video).last?.segments else {
+        return false
+    }
+
+    if segments.count <= 1 {
+        return false
+    }
+
+    return segments.contains { (segment) -> Bool in
+        let timeMapping = segment.timeMapping
+        // 0.5배속 이하의 값을 가진게 있다면
+        return (timeMapping.target.duration.seconds / timeMapping.source.duration.seconds) > 2.0
+    }
+}
+```
 - [Navigation in SwiftUI](https://sarunw.com/posts/navigation-in-swiftui/)
 - AVMutableCompositionTrack.scaleTimeRange 오류
 ```swift
