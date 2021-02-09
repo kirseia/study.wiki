@@ -1,4 +1,5 @@
 ##### 2021. 2
+- [CollectionViewLayout 화면 회전시에만 invalidateLayout() 적용하기](https://github.com/oleksandrlysenkov/uicollectionview-rotation/blob/develop/UICollectionViewRotation/UICollectionViewRotation/Helpers/CollectionViewLayout.swift)
 - AVAsset 파일이 슬로우모션 영상인지 확인하기 - Ref. https://medium.com/@xcadaverx/avfoundation-cmtimemapping-c3521d4da6b1
 ```swift
 var isSlowMotionVideo: Bool {
