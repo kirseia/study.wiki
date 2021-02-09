@@ -1,5 +1,5 @@
 ##### 2021. 2
-- AVAsset 파일이 슬로우모션 영상인지 확인하기
+- AVAsset 파일이 슬로우모션 영상인지 확인하기 - Ref. https://medium.com/@xcadaverx/avfoundation-cmtimemapping-c3521d4da6b1
 ```swift
 var isSlowMotionVideo: Bool {
     guard let segments = avasset.tracks(withMediaType: .video).last?.segments else {
