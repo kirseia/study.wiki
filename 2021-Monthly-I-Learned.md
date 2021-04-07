@@ -1,4 +1,5 @@
 ##### 2021. 4
+- [인앱 결제 라이센스 처리(검증)](https://swiftrocks.com/creating-a-license-system-for-paid-apps-in-swift)
 - [Color & Contrast](https://zeddios.tistory.com/1238)
 
 ##### 2021. 3
