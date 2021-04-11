@@ -1,5 +1,5 @@
 ##### 2021. 4
-- [info.plist privacy 설정 오류 - 테스트용이라고 해도 12글자 이하를 쓰면 에러남](https://stackoverflow.com/questions/58790420/nshealthupdateusagedescription-must-be-set-in-the-apps-info-plist)
+- [info.plist privacy 설정 오류 - 테스트용이라고 해도 12글자 이하를 쓰면 에러남](https://stackoverflow.com/questions/37863093/exception-nsinvalidargumentexception-nshealthupdateusagedescritption/42519744)
 - [Resources for learning SwiftUI](https://www.jessesquires.com/blog/2021/04/07/resources-for-learning-swiftui/)
 - [인앱 결제 라이센스 처리(검증)](https://swiftrocks.com/creating-a-license-system-for-paid-apps-in-swift)
 - [Color & Contrast](https://zeddios.tistory.com/1238)
