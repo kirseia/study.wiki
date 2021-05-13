@@ -1,4 +1,5 @@
 ##### 2021. 5
+- [thread safety in swift](https://swiftrocks.com/thread-safety-in-swift)
 - [iOS Search API](https://zeddios.tistory.com/1255) [2](https://zeddios.tistory.com/1257)
 
 ##### 2021. 4
