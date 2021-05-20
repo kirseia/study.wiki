@@ -1,4 +1,5 @@
 ##### 2021. 5
+- [Playground 에서 swiftUI 를 프리뷰 하는 법](https://www.swiftbysundell.com/tips/rendering-a-swiftui-view-in-a-playground/)
 - [Resource SPM](https://zeddios.tistory.com/1059) [2](https://useyourloaf.com/blog/add-resources-to-swift-packages/)
 - [thread safety in swift](https://swiftrocks.com/thread-safety-in-swift)
 - [iOS Search API](https://zeddios.tistory.com/1255) [2](https://zeddios.tistory.com/1257)
