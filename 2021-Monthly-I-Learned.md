@@ -1,5 +1,5 @@
 ##### 2021. 5
-- [접근성 - 다이나믹 타입 폰트](https://medium.com/flawless-app-stories/embracing-the-dynamic-type-d8df6701aa19)
+- [접근성 - 다이나믹 타입 폰트](https://medium.com/flawless-app-stories/embracing-the-dynamic-type-d8df6701aa19) - [more](https://eunjin3786.tistory.com/363)
 - [Playground 에서 swiftUI 를 프리뷰 하는 법](https://www.swiftbysundell.com/tips/rendering-a-swiftui-view-in-a-playground/)
 - [Resource SPM](https://zeddios.tistory.com/1059) [2](https://useyourloaf.com/blog/add-resources-to-swift-packages/)
 - [thread safety in swift](https://swiftrocks.com/thread-safety-in-swift)
