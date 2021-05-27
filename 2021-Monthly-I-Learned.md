@@ -1,4 +1,5 @@
 ##### 2021. 5
+- [CoreGraphics Pattern](https://www.raywenderlich.com/21462527-core-graphics-tutorial-patterns)
 - [Apple Watch Haptic feedback](https://zeddios.tistory.com/1263)
 - [접근성 - 다이나믹 타입 폰트](https://medium.com/flawless-app-stories/embracing-the-dynamic-type-d8df6701aa19) - [more](https://eunjin3786.tistory.com/363)
 - [Playground 에서 swiftUI 를 프리뷰 하는 법](https://www.swiftbysundell.com/tips/rendering-a-swiftui-view-in-a-playground/)
