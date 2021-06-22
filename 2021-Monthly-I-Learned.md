@@ -1,4 +1,6 @@
 ##### 2021. 6
+- [SwiftUI - SearchBar 추가하기](https://www.appcoda.com/swiftui-searchable/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
+  - .searchable(...) modifier 를 통해서 쉽게 구현 가능
 - [접근성 구현 - iOS15](https://blog.prototypr.io/how-ios-15-will-improve-accessibility-f136cde2cf6e)
   - xcode 프리뷰에서도 접근성 미리 보기 가능해졌고, 새로운 접근성 관련 기술 / 함수가 추가됨
 - [애플 건강링 3가지 데이터 접근](https://crunchybagel.com/accessing-activity-rings-data-from-healthkit/)
