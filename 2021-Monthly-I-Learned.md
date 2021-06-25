@@ -1,4 +1,6 @@
 ##### 2021. 6
+- [Custom Type Codable 만들기](https://www.swiftbysundell.com/articles/customizing-how-a-type-is-encoded-or-decoded/)
+  - CodableByTransform extension 으로 만들어서 좀 더 쉽게 처리
 - [SwiftUI - SearchBar 추가하기](https://www.appcoda.com/swiftui-searchable/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
   - .searchable(...) modifier 를 통해서 쉽게 구현 가능
 - [접근성 구현 - iOS15](https://blog.prototypr.io/how-ios-15-will-improve-accessibility-f136cde2cf6e)
