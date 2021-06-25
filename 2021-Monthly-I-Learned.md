@@ -1,4 +1,6 @@
 ##### 2021. 6
+- [CLLocationButton 공식문서](https://developer.apple.com/documentation/corelocationui/cllocationbutton), [활용](https://sarunw.com/posts/location-button/)
+  - 위치 정보 일회성 요청에 대한 새로운 버튼이 iOS15에 추가됨, 매번 위치 정보를 요청하기 좋음, 한번 거절해도 사용자가 다시 탭하면 다시 물어봐준다.
 - [Custom Type Codable 만들기](https://www.swiftbysundell.com/articles/customizing-how-a-type-is-encoded-or-decoded/)
   - CodableByTransform extension 으로 만들어서 좀 더 쉽게 처리
 - [SwiftUI - SearchBar 추가하기](https://www.appcoda.com/swiftui-searchable/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
