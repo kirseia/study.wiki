@@ -1,4 +1,7 @@
 ##### 2021. 6
+- [SwiftUI - .refreshable modifier 추가 (ios15)](https://www.swiftbysundell.com/articles/making-swiftui-views-refreshable/)
+  - async / await 구문을 활용해서 refreshable 이 추가됐음 
+  - 환경변수 - @Environment(\.refresh) private var action - 도 추가됨 
 - [CLLocationButton 공식문서](https://developer.apple.com/documentation/corelocationui/cllocationbutton), [활용](https://sarunw.com/posts/location-button/)
   - 위치 정보 일회성 요청에 대한 새로운 버튼이 iOS15에 추가됨, 매번 위치 정보를 요청하기 좋음, 한번 거절해도 사용자가 다시 탭하면 다시 물어봐준다.
 - [Custom Type Codable 만들기](https://www.swiftbysundell.com/articles/customizing-how-a-type-is-encoded-or-decoded/)
