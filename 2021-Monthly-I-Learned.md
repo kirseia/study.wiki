@@ -1,3 +1,6 @@
+##### 2021. 7
+- [SKStoreReviewController 사용](https://iiroalhonen.medium.com/asking-for-reviews-in-ios-14-apps-b0aaf3a34988)
+
 ##### 2021. 6
 - [SwiftUI - .refreshable modifier 추가 (ios15)](https://www.swiftbysundell.com/articles/making-swiftui-views-refreshable/)
   - async / await 구문을 활용해서 refreshable 이 추가됐음 
