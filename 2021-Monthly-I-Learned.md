@@ -1,4 +1,5 @@
 ##### 2021. 7
+- [SPM 만들기 / 공유하기 / 사용하기](https://www.appcoda.com/swift-packages-swiftui-views/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [SKStoreReviewController 사용](https://iiroalhonen.medium.com/asking-for-reviews-in-ios-14-apps-b0aaf3a34988)
   - 앱 리뷰는 사용자가 만족스러워 하는 시점을 체크해서 (앱 실행 횟수라던가, 특정 이벤트 n회 반복시 등) 리뷰 요청을 하도록 해야 함
 
