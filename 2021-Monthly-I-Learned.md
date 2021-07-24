@@ -1,5 +1,5 @@
 ##### 2021. 7
-- [TextKit2] (https://zeddios.tistory.com/1292)
+- [TextKit2](https://zeddios.tistory.com/1292)
   - 이건 나중에 꼭 다시 읽어봐야할 듯... 
 - [SPM 만들기 / 공유하기 / 사용하기](https://www.appcoda.com/swift-packages-swiftui-views/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+appcoda+%28AppCoda%3A+Your+iOS+Programming+Community%29)
 - [SKStoreReviewController 사용](https://iiroalhonen.medium.com/asking-for-reviews-in-ios-14-apps-b0aaf3a34988)
