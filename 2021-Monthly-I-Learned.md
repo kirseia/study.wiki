@@ -1,3 +1,6 @@
+##### 2021. 8
+- [SwiftGen tutorial](https://www.raywenderlich.com/23709326-swiftgen-tutorial-for-ios)
+
 ##### 2021. 7
 - [TextKit2](https://zeddios.tistory.com/1292)
   - 이건 나중에 꼭 다시 읽어봐야할 듯... 
