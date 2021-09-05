@@ -1,4 +1,6 @@
 ##### 2021. 9
+- [iOS 15에 추가된 SwiftUI 'task' 기능](https://zeddios.tistory.com/1306)
+  - 뷰가 나타날때 비동기 작업을 수행하는 블럭, 기존 onAppear 는 뷰 주기 때문에 까다로운 부분이 있음 
 - [iOS 13 에서 onChange(of: perform:) 사용하기](https://eunjin3786.tistory.com/412)
 - [Nested View Alert in same View - SwiftUI](https://sarunw.com/posts/how-to-show-multiple-alerts-on-the-same-view-in-swiftui/)
 - [SwiftUI - @ViewBuilder](https://eunjin3786.tistory.com/403) 
