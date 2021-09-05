@@ -1,4 +1,6 @@
 ##### 2021. 9
+- [SwiftUI Alert](https://sarunw.com/posts/how-to-present-alert-in-swiftui-ios13/)
+- [SwiftUI 에서 debug pring 사용하기](https://sarunw.com/posts/how-to-do-print-debugging-in-swiftui/)
 - [앱스토어에서 유료앱을 판매하기 - 통신판매업 신고, 사업자 등록번호 필요](https://eunjin3786.tistory.com/406)
 - [다크모드를 이해가기 위한 디자인 가이드 1](https://brunch.co.kr/@dnwhdrb98/7) , [2](https://tech.socarcorp.kr/design/2020/07/10/dark-mode-01.html)
 - [개발 더 잘하기, 중급자로 가기 위한 8가지 방법](https://software-creator.tistory.com/33)
