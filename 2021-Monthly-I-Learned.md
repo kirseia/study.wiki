@@ -1,4 +1,6 @@
 ##### 2021. 9
+- [SwiftUI - @ViewBuilder](https://eunjin3786.tistory.com/403) 
+  - Group / AnyView 대신에 @ViewBuilder 를 활용하자
 - [SwiftUI Alert](https://sarunw.com/posts/how-to-present-alert-in-swiftui-ios13/)
 - [SwiftUI 에서 debug pring 사용하기](https://sarunw.com/posts/how-to-do-print-debugging-in-swiftui/)
 - [앱스토어에서 유료앱을 판매하기 - 통신판매업 신고, 사업자 등록번호 필요](https://eunjin3786.tistory.com/406)
