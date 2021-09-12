@@ -1,4 +1,6 @@
 ##### 2021. 9
+- [Swift 에 추가된 Actor](https://zeddios.tistory.com/1290)
+  - race condition 을 막기 위한 것, class 대신 actor 를 쓰고, 사용시 async/await 와 함께 쓰게 된다.
 - [iOS 15에 추가된 SwiftUI 'task' 기능](https://zeddios.tistory.com/1306)
   - 뷰가 나타날때 비동기 작업을 수행하는 블럭, 기존 onAppear 는 뷰 주기 때문에 까다로운 부분이 있음 
 - [iOS 13 에서 onChange(of: perform:) 사용하기](https://eunjin3786.tistory.com/412)
