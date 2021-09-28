@@ -1,4 +1,5 @@
 ##### 2021. 9
+- [iOS CPU Exception 대응](https://swiftrocks.com/debug-cpu-exceptions-xcode-energy-reports)
 - [애플워치 Runtime Session 관련 정리](https://yukblog.net/extended-runtime-sessions-force-invalidated/)
 - [Swift 에 추가된 Actor](https://zeddios.tistory.com/1290)
   - race condition 을 막기 위한 것, class 대신 actor 를 쓰고, 사용시 async/await 와 함께 쓰게 된다.
