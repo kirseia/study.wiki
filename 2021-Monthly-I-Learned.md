@@ -1,4 +1,6 @@
 ##### 2021. 9
+- [SwiftUI Bottom Sheet](https://sarunw.com/posts/bottom-sheet-in-ios-15-with-uisheetpresentationcontroller/#basic-usage)
+  - iOS 15 부터 지원하는 기능 
 - [Swift Algorithm](https://github.com/apple/swift-algorithms), [Swift Collections](https://github.com/apple/swift-collections) - [활용](https://eunjin3786.tistory.com/424)
 - [iOS CPU Exception 대응](https://swiftrocks.com/debug-cpu-exceptions-xcode-energy-reports)
 - [애플워치 Runtime Session 관련 정리](https://yukblog.net/extended-runtime-sessions-force-invalidated/)
