@@ -1,4 +1,5 @@
 ##### 2021. 10
+- [앱 추적 허용하기 설정](https://qiita.com/nkekisasa222/items/d14dbc84e03e95d1ff5d)
 - [KeyPath](https://sarunw.com/posts/what-is-keypath-in-swift/)
 
 ##### 2021. 9
