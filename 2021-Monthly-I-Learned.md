@@ -1,4 +1,5 @@
 ##### 2021. 10
+- [Swift 핵심 정리](https://www.hackingwithswift.com/articles/242/learn-essential-swift-in-one-hour)
 - [SwiftUI - A/B 에서 A의 뷰 사이즈를 B 사이즈와 동일하게 맞추기](https://www.swiftbysundell.com/questions/syncing-the-width-or-height-of-two-swiftui-views/)
 - [앱 추적 허용하기 설정](https://qiita.com/nkekisasa222/items/d14dbc84e03e95d1ff5d)
 - [KeyPath](https://sarunw.com/posts/what-is-keypath-in-swift/)
