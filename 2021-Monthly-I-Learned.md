@@ -1,6 +1,7 @@
 ##### 2021. 11
 - [CoreData Performance Tips](https://www.avanderlee.com/swift/core-data-performance/)
   - [CoreData Setting up - Cloudkit](https://developer.apple.com/documentation/coredata/mirroring_a_core_data_store_with_cloudkit/setting_up_core_data_with_cloudkit)
+- [CoreData Database types - private / shared / public](https://medium.com/apple-developer-academy-federico-ii/icloud-share-data-between-different-users-ec5111bfbd4a)
 
 ##### 2021. 10
 - [Swift 핵심 정리](https://www.hackingwithswift.com/articles/242/learn-essential-swift-in-one-hour)
