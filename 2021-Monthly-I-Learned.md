@@ -1,3 +1,7 @@
+##### 2021. 11
+- [CoreData Performance Tips](https://www.avanderlee.com/swift/core-data-performance/)
+  - [CoreData Setting up - Cloudkit](https://developer.apple.com/documentation/coredata/mirroring_a_core_data_store_with_cloudkit/setting_up_core_data_with_cloudkit)
+
 ##### 2021. 10
 - [Swift 핵심 정리](https://www.hackingwithswift.com/articles/242/learn-essential-swift-in-one-hour)
 - [SwiftUI - A/B 에서 A의 뷰 사이즈를 B 사이즈와 동일하게 맞추기](https://www.swiftbysundell.com/questions/syncing-the-width-or-height-of-two-swiftui-views/)
