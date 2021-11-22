@@ -1,4 +1,7 @@
 ##### 2021. 11
+- Framework -> Swift Package Manager로 변환하기
+  - 변환은 좀 애매, spm init 해서 source 이동처리하는게 더 빠르게 변환 가능, project 로 만드는건 deprecated 됐음.
+  - [만들기1](https://eunjin3786.tistory.com/110) , [만들기2](https://jiseobkim.github.io/swift/2021/07/31/swift-SPM-%EB%A7%8C%EB%93%A4%EA%B8%B0.html)
 - [Dark mode best practices](https://blog.prototypr.io/dark-mode-ui-best-practices-8101782de93f)
 - [CoreData Performance Tips](https://www.avanderlee.com/swift/core-data-performance/)
   - [CoreData Setting up - Cloudkit](https://developer.apple.com/documentation/coredata/mirroring_a_core_data_store_with_cloudkit/setting_up_core_data_with_cloudkit)
