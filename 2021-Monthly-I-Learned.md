@@ -1,4 +1,5 @@
 ##### 2021. 11
+- [Apple Login - Firebase 연동하기](https://medium.com/hcleedev/swift-apple-%EB%A1%9C%EA%B7%B8%EC%9D%B8-firebase%EC%99%80-%EC%97%B0%EB%8F%99%ED%95%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-swiftui-9e0e3106d4c5)
 - [iOS 15에 추가된 기능들](https://medium.com/hcleedev/swift-swiftui%EC%9D%98-%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5-wwdc21-f978993830f1), [2](https://seons-dev.tistory.com/220)
    - TimelineView 때문에 찾아봄. [TimelineView 샘플](https://www.raywenderlich.com/27594491-using-timelineview-and-canvas-in-swiftui)
 - Framework -> Swift Package Manager로 변환하기
