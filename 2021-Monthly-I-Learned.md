@@ -1,5 +1,5 @@
 ##### 2021. 11
-- [iOS 15에 추가된 기능들](https://medium.com/hcleedev/swift-swiftui%EC%9D%98-%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5-wwdc21-f978993830f1)
+- [iOS 15에 추가된 기능들](https://medium.com/hcleedev/swift-swiftui%EC%9D%98-%EC%8B%A0%EA%B7%9C-%EA%B8%B0%EB%8A%A5-wwdc21-f978993830f1), [2](https://seons-dev.tistory.com/220)
    - TimelineView 때문에 찾아봄. [TimelineView 샘플](https://www.raywenderlich.com/27594491-using-timelineview-and-canvas-in-swiftui)
 - Framework -> Swift Package Manager로 변환하기
   - 변환은 좀 애매, spm init 해서 source 이동처리하는게 더 빠르게 변환 가능, project 로 만드는건 deprecated 됐음.
