@@ -1,4 +1,6 @@
 ##### 2021. 11
+- [Open Font License - OFL, SIL Open Font License](https://ko.wikipedia.org/wiki/SIL_%EC%98%A4%ED%94%88_%ED%8F%B0%ED%8A%B8_%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4)
+  - 폰트 수정 후 판매는 금지, 상업적 이용도 가능, 저작권자 명시 필요 (라이선스 텍스트 포함 처리)
 - [Disable dark mode for an entire app](https://sarunw.com/posts/how-to-disable-dark-mode-in-ios/)
 - [SwiftUI 애니메이션 구현](https://medium.com/hcleedev/swift-matchedgeometryeffect-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-150da275b277)
 - [Apple Login - Firebase 연동하기](https://medium.com/hcleedev/swift-apple-%EB%A1%9C%EA%B7%B8%EC%9D%B8-firebase%EC%99%80-%EC%97%B0%EB%8F%99%ED%95%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0-swiftui-9e0e3106d4c5)
