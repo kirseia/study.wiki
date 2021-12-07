@@ -1,3 +1,5 @@
+##### 2021. 12
+- [SF Symbols - symbolVariant(_:) methods (from iOS15)](https://sarunw.com/posts/what-is-variant-in-sf-symbols/)
 ##### 2021. 11
 - [Open Font License - OFL, SIL Open Font License](https://ko.wikipedia.org/wiki/SIL_%EC%98%A4%ED%94%88_%ED%8F%B0%ED%8A%B8_%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4)
   - 폰트 수정 후 판매는 금지, 상업적 이용도 가능, 저작권자 명시 필요 (라이선스 텍스트 포함 처리)
