@@ -1,4 +1,5 @@
 ##### 2022. 2
+- [Redacted view - swiftui](https://www.avanderlee.com/swiftui/redacted-view-modifier/)
 - [deep linking url scheme ios](https://benoitpasquier.com/deep-linking-url-scheme-ios/)
 - [Font fallback cascading](https://sarunw.com/posts/how-to-use-different-fonts-for-different-languages-in-ios-application/#using-font-with-unsupported-glyphs)
   - SwiftUI 에서 Font 는 Font(uiFont as CTFont) 이런식으로 캐스팅해서 생성하면 됨. 내부 디버깅은 안됨... uiFont의 내부를 확인해야 함
