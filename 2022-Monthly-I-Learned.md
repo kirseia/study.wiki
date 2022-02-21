@@ -1,4 +1,5 @@
 ##### 2022. 2
+- [async await 사용 시 특정 라인만 main thread에서 동작시키기 - MainActor.run](https://www.avanderlee.com/swift/mainactor-dispatch-main-thread/)
 - [Redacted view - swiftui](https://www.avanderlee.com/swiftui/redacted-view-modifier/)
 - [deep linking url scheme ios](https://benoitpasquier.com/deep-linking-url-scheme-ios/)
 - [Font fallback cascading](https://sarunw.com/posts/how-to-use-different-fonts-for-different-languages-in-ios-application/#using-font-with-unsupported-glyphs)
