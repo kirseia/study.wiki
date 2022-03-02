@@ -1,3 +1,8 @@
+##### 2022. 3
+- [UIActivityViewController sheet에 영어로만 나오는 경우](https://stackoverflow.com/questions/47323285/why-uiactivityviewcontroller-doesnt-display-localized-cancel-string)
+- UIActivityViewController 사용 시 image to save 가 뜨지 않는 경우, 앱의 privacy 설정 수정하기 - NSPhotoLibraryAddUsageDescription](https://stackoverflow.com/questions/39743492/ios-10-app-crashes-when-trying-to-save-image-to-photo-library)
+- 
+
 ##### 2022. 2
 - [What is the iOS version global market share](https://sarunw.com/posts/what-is-the-ios-version-market-share/)
 - [async await 사용 시 특정 라인만 main thread에서 동작시키기 - MainActor.run](https://www.avanderlee.com/swift/mainactor-dispatch-main-thread/)
