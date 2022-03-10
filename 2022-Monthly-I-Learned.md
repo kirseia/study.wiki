@@ -1,4 +1,6 @@
 ##### 2022. 3
+- [SwiftUI privacySensitive()](https://www.hackingwithswift.com/quick-start/swiftui/how-to-mark-content-as-private-using-privacysensitive)
+- [SwiftUI state 에 따른 처리 - redactionReasons](https://developer.apple.com/documentation/watchkit/designing_your_app_for_the_always_on_state)
 - [Swift 5.6](https://www.hackingwithswift.com/articles/247/whats-new-in-swift-5-6)
 - [UIActivityViewController sheet에 영어로만 나오는 경우](https://stackoverflow.com/questions/47323285/why-uiactivityviewcontroller-doesnt-display-localized-cancel-string)
 - UIActivityViewController 사용 시 image to save 가 뜨지 않는 경우, 앱의 privacy 설정 수정하기 - NSPhotoLibraryAddUsageDescription](https://stackoverflow.com/questions/39743492/ios-10-app-crashes-when-trying-to-save-image-to-photo-library)
