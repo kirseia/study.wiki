@@ -1,5 +1,5 @@
 ##### 2022. 3
-- iOS 캡쳐시 다른 이미지로 대체해서 뷰 변경해주기. 다른 앱에서는 되는데... 캡쳐시 응답 받는 방법은 didScreenshot 처럼 캡쳐 후에만 알 수 있음. willScreenshot 은 없어서 대체가 안됨. 추후에 알아보기.
+- iOS 캡쳐시 다른 이미지로 대체해서 뷰 변경해주기. 다른 앱에서는 되는데... 캡쳐시 응답 받는 방법은 didScreenshot 처럼 캡쳐 후에만 알 수 있음. willScreenshot 은 없어서 대체가 안됨. 추후에 알아보기. - 캡쳐 확인 후 사진 접근해서 마지막 사진 삭제하는 방법이 있지만 괜찮아보이지 않는다. 
 - [SwiftUI privacySensitive()](https://www.hackingwithswift.com/quick-start/swiftui/how-to-mark-content-as-private-using-privacysensitive)
 - [SwiftUI state 에 따른 처리 - redactionReasons](https://developer.apple.com/documentation/watchkit/designing_your_app_for_the_always_on_state)
 - [Swift 5.6](https://www.hackingwithswift.com/articles/247/whats-new-in-swift-5-6)
