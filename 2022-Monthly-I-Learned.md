@@ -1,4 +1,7 @@
 ##### 2022. 3
+- [ipad split 상태 체크하는 방법](https://stackoverflow.com/questions/31367387/detect-if-app-is-running-in-slide-over-or-split-view-mode-in-ios-9)
+- [ProcessInfo.isiOSAppOnMac - iOS앱이 mac 에서 실행되는지 체크하는 값](https://developer.apple.com/documentation/foundation/processinfo/3608556-isiosapponmac)
+
 - 애드몹 native 광고 관련 정리
   - [템플릿 사용하기](https://developers.google.com/admob/ios/native/templates)
   - [native 광고 디자인 가이드라인](https://admob.google.com/home/resources/native-ads-playbook/)
