@@ -1,4 +1,5 @@
 ##### 2022. 3
+- [fastlane to increment version numbers in xcconfig files](https://www.jessesquires.com/blog/2022/03/28/fastlane-version-with-xcconfig/)
 - [ipad split 상태 체크하는 방법](https://stackoverflow.com/questions/31367387/detect-if-app-is-running-in-slide-over-or-split-view-mode-in-ios-9)
 - [ProcessInfo.isiOSAppOnMac - iOS앱이 mac 에서 실행되는지 체크하는 값](https://developer.apple.com/documentation/foundation/processinfo/3608556-isiosapponmac)
 
