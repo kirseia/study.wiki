@@ -1,3 +1,7 @@
+##### 2022. 4
+- [SwiftUI preview 안될 때 처리](https://stackoverflow.com/questions/58490010/swiftui-automatic-preview-updating-paused-always)
+  - if [ $ENABLE_PREVIEWS == "NO" ] 를 활용해서 script run 을 막는다.
+
 ##### 2022. 3
 - [fastlane to increment version numbers in xcconfig files](https://www.jessesquires.com/blog/2022/03/28/fastlane-version-with-xcconfig/)
 - [ipad split 상태 체크하는 방법](https://stackoverflow.com/questions/31367387/detect-if-app-is-running-in-slide-over-or-split-view-mode-in-ios-9)
