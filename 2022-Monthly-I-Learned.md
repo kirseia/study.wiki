@@ -1,3 +1,6 @@
+##### 2022. 5
+- [SwiftUI pattern image 배경 처리](https://www.hackingwithswift.com/books/ios-swiftui/creative-borders-and-fills-using-imagepaint)
+
 ##### 2022. 4
 - [SwiftUI preview 안될 때 처리](https://stackoverflow.com/questions/58490010/swiftui-automatic-preview-updating-paused-always)
   - if [ $ENABLE_PREVIEWS == "NO" ] 를 활용해서 script run 을 막는다.
