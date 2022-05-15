@@ -4,6 +4,7 @@
   - Color 대신에 UIColor("lightColor") 를 사용할 경우 UIColor 는 colorScheme 에 따라 동작하지 않음.
   - UIColor는 UIColor(color)?.resolvedColor(with: .init(activeAppearance: ...)) 을 사용해야 color scheme 에 따라 동작함
   - 그냥 Color("lightColor")를 사용하면 colorScheme 에 따라 동작함.
+- 화면 캡쳐 시 dark mode / light mode 반영 안되는 것 -  캡쳐 할 window 에 window.overrideUserInterfaceStyle = userInterfaceStyle 설정해줘야 함
 
 ##### 2022. 4
 - [SwiftUI preview 안될 때 처리](https://stackoverflow.com/questions/58490010/swiftui-automatic-preview-updating-paused-always)
