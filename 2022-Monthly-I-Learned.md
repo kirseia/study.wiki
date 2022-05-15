@@ -1,5 +1,9 @@
 ##### 2022. 5
 - [SwiftUI pattern image 배경 처리](https://www.hackingwithswift.com/books/ios-swiftui/creative-borders-and-fills-using-imagepaint)
+- SwiftUI preferredColorScheme 동작이 안되는 것
+  - Color 대신에 UIColor("lightColor") 를 사용할 경우 UIColor 는 colorScheme 에 따라 동작하지 않음.
+  - UIColor는 UIColor(color)?.resolvedColor(with: .init(activeAppearance: ...)) 을 사용해야 color scheme 에 따라 동작함
+  - 그냥 Color("lightColor")를 사용하면 colorScheme 에 따라 동작함.
 
 ##### 2022. 4
 - [SwiftUI preview 안될 때 처리](https://stackoverflow.com/questions/58490010/swiftui-automatic-preview-updating-paused-always)
