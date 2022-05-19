@@ -1,5 +1,5 @@
 ##### 2022. 5
-- [Color Generator - Pigma plugin](https://blog.prototypr.io/thinking-colors-91da5c61e79b)
+- [Color Generator - Figma plugin](https://blog.prototypr.io/thinking-colors-91da5c61e79b)
 - [SwiftUI pattern image 배경 처리](https://www.hackingwithswift.com/books/ios-swiftui/creative-borders-and-fills-using-imagepaint)
 - SwiftUI preferredColorScheme 동작이 안되는 것
   - Color 대신에 UIColor("lightColor") 를 사용할 경우 UIColor 는 colorScheme 에 따라 동작하지 않음.
