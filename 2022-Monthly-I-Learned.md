@@ -1,4 +1,5 @@
 ##### 2022. 5
+- [Xcode shortcut](https://sarunw.com/posts/xcode-shortcuts-for-navigation/)
 - [Color Generator - Figma plugin](https://blog.prototypr.io/thinking-colors-91da5c61e79b)
 - [SwiftUI pattern image 배경 처리](https://www.hackingwithswift.com/books/ios-swiftui/creative-borders-and-fills-using-imagepaint)
 - SwiftUI preferredColorScheme 동작이 안되는 것
