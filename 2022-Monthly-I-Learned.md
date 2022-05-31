@@ -1,4 +1,5 @@
 ##### 2022. 5
+- SwiftUI alert -> View.alert(isPresented: ...).alert(isPresented: ...) 중첩하면 오동작함 (동작 안하거나...) -> View.alert(item: )을 활요하자.
 - [Xcode shortcut](https://sarunw.com/posts/xcode-shortcuts-for-navigation/)
 - [Color Generator - Figma plugin](https://blog.prototypr.io/thinking-colors-91da5c61e79b)
 - [SwiftUI pattern image 배경 처리](https://www.hackingwithswift.com/books/ios-swiftui/creative-borders-and-fills-using-imagepaint)
