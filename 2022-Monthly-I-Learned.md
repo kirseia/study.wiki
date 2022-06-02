@@ -1,3 +1,6 @@
+##### 2022. 6
+- Binding Value의 변화를 .onChange() 로 체크하기 -> 불가능 -> .onReceive(Just(BindingValue), perform: { value in }) 을 활용해야 함
+
 ##### 2022. 5
 - AdMob prepare 는 SwiftUI 기준 app 의 .task 가 아니라 .onAppear 또는 onChange(phase - scene)에서 active 됐을 때 처리해야 아이패드에서 크래시 나지 않음. 
 - SwiftUI alert -> View.alert(isPresented: ...).alert(isPresented: ...) 중첩하면 오동작함 (동작 안하거나...) -> View.alert(item: )을 활요하자.
