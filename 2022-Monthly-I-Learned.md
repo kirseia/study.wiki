@@ -1,4 +1,6 @@
 ##### 2022. 6
+- [Launch screen 이 검정색으로 나올 때](https://ios-development.tistory.com/384)
+  - 나의 경우는 vc 설정에 initial vc 체크와 launch screen vc 체크가 안되어있었음
 - [AdMob ipad multi scene 대응하기](https://developers.google.com/admob/ios/multiscene#handle_resizing)
    - viewDidAppear() 에서 로드해야하는게 핵심
 - Binding Value의 변화를 .onChange() 로 체크하기 -> 불가능 -> .onReceive(Just(BindingValue), perform: { value in }) 을 활용해야 함
