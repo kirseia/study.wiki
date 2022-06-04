@@ -1,4 +1,6 @@
 ##### 2022. 6
+- [AdMob ipad multi scene 대응하기](https://developers.google.com/admob/ios/multiscene#handle_resizing)
+   - viewDidAppear() 에서 로드해야하는게 핵심
 - Binding Value의 변화를 .onChange() 로 체크하기 -> 불가능 -> .onReceive(Just(BindingValue), perform: { value in }) 을 활용해야 함
 
 ##### 2022. 5
