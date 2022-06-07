@@ -1,4 +1,5 @@
 ##### 2022. 6
+- [Swift 5.7](https://www.hackingwithswift.com/articles/249/whats-new-in-swift-5-7)
 - [Debug / Release Phase에 따라 앱 아이콘 변경하기](https://levelup.gitconnected.com/how-to-leverage-xcodes-build-configurations-5516ac3743e4)
   - 첫 시도는 fastlane 을 사용해봤는데 일반 빌드 시점에서 적용하기 애매해서 (배포가 아닌) 패스
   - 두번째 시도는 https://www.raywenderlich.com/1716-how-to-change-your-app-icon-at-build-time 를 따라해봤는데, 시간이 지나서 빌드 구조가 바뀐것 때문인지 안됨
