@@ -1,4 +1,6 @@
 ##### 2022. 6
+- [SwiftUI 추가 변경되는 것들](https://sarunw.com/posts/first-impressions-swiftui-wwdc22/)
+  - Swift Charts 좋다. Bottom sheet 이걸 왜 이제야... 
 - [Xcode 14에서 변경된 점](https://sarunw.com/posts/little-big-improvements-xcode14/)
 - [Swift 5.7에서 짧아진 option-unwrapping](https://www.swiftbysundell.com/articles/swifts-new-shorthand-optional-unwrapping-syntax/)
   - if let value = value { ... } -> if let value { ... } 가 되었다. 어색-_-)
