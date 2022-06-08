@@ -1,6 +1,7 @@
 ##### 2022. 6
+- [Xcode 14에서 변경된 점](https://sarunw.com/posts/little-big-improvements-xcode14/)
 - [Swift 5.7에서 짧아진 option-unwrapping](https://www.swiftbysundell.com/articles/swifts-new-shorthand-optional-unwrapping-syntax/)
-  if let value = value { ... } -> if let value { ... } 가 되었다. 어색-_-)
+  - if let value = value { ... } -> if let value { ... } 가 되었다. 어색-_-)
 - [Swift 5.7](https://www.hackingwithswift.com/articles/249/whats-new-in-swift-5-7)
 - [Debug / Release Phase에 따라 앱 아이콘 변경하기](https://levelup.gitconnected.com/how-to-leverage-xcodes-build-configurations-5516ac3743e4)
   - 첫 시도는 fastlane 을 사용해봤는데 일반 빌드 시점에서 적용하기 애매해서 (배포가 아닌) 패스
