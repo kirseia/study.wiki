@@ -1,4 +1,5 @@
 ##### 2022. 6
+- [앱 간의 통신 - 설치 여부 확인하기](https://faith-developer.tistory.com/56)
 - [SwiftUI 추가 변경되는 것들](https://sarunw.com/posts/first-impressions-swiftui-wwdc22/)
   - Swift Charts 좋다. Bottom sheet 이걸 왜 이제야... 
 - [Xcode 14에서 변경된 점](https://sarunw.com/posts/little-big-improvements-xcode14/)
