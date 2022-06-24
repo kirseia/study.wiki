@@ -1,4 +1,6 @@
 ##### 2022. 6
+- [모션 센서를 활용해 버튼에 그림자 이펙트 주기](https://www.hackingwithswift.com/articles/253/how-to-use-inner-shadows-to-simulate-depth-with-swiftui-and-core-motion)
+  - 예전 애플 음악앱 같은데 버튼에 비슷한게 적용되어있었는데 예전 생각이...
 - [앱 간의 통신 - 설치 여부 확인하기](https://faith-developer.tistory.com/56)
 - [SwiftUI 추가 변경되는 것들](https://sarunw.com/posts/first-impressions-swiftui-wwdc22/)
   - Swift Charts 좋다. Bottom sheet 이걸 왜 이제야... 
