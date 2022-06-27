@@ -1,4 +1,5 @@
 ##### 2022. 6
+- [Apple apps schemes](https://medium.com/@contact.jmeyers/complete-list-of-ios-url-schemes-for-apple-apps-and-services-always-updated-800c64f450f)
 - [모션 센서를 활용해 버튼에 그림자 이펙트 주기](https://www.hackingwithswift.com/articles/253/how-to-use-inner-shadows-to-simulate-depth-with-swiftui-and-core-motion)
   - 예전 애플 음악앱 같은데 버튼에 비슷한게 적용되어있었는데 예전 생각이...
 - [앱 간의 통신 - 설치 여부 확인하기](https://faith-developer.tistory.com/56)
