@@ -1,3 +1,6 @@
+##### 2022. 7
+- [SPM debug / release configuration 적용하기](https://eunjin3786.tistory.com/549)
+
 ##### 2022. 6
 - [Apple apps schemes](https://medium.com/@contact.jmeyers/complete-list-of-ios-url-schemes-for-apple-apps-and-services-always-updated-800c64f450f)
 - [모션 센서를 활용해 버튼에 그림자 이펙트 주기](https://www.hackingwithswift.com/articles/253/how-to-use-inner-shadows-to-simulate-depth-with-swiftui-and-core-motion)
