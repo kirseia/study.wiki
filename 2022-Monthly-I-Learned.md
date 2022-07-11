@@ -1,5 +1,6 @@
 ##### 2022. 7
 - [SPM debug / release configuration 적용하기](https://eunjin3786.tistory.com/549)
+- [swift delegate -> async await](https://minsone.github.io/swift-concurrency-convert-delegate-to-asyncawait)
 
 ##### 2022. 6
 - [Apple apps schemes](https://medium.com/@contact.jmeyers/complete-list-of-ios-url-schemes-for-apple-apps-and-services-always-updated-800c64f450f)
