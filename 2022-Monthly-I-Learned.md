@@ -1,4 +1,5 @@
 ##### 2022. 7
+- [CloudKit 변경 사항 subscription 은 시뮬레이터에서는 동작 안함](https://cocoacasts.com/five-reasons-cloudkit-notifications-are-not-arriving)
 - [CloudKit best practice](https://mackuba.eu/notes/wwdc16/cloudkit-best-practices/)
 - [CloudKit 사용처에 대한 고려 - 가격/초당요청/용량 등등](https://qiita.com/n-funaki/items/da38b09e5f79a3e3cfce)
 - [CloudKit Public DB](https://qiita.com/MaShunzhe/items/9291c86a3d0442ddf759)
