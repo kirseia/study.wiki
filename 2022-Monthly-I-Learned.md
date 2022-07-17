@@ -1,5 +1,7 @@
 ##### 2022. 7
 - [CloudKit 사용처에 대한 고려 - 가격/초당요청/용량 등등](https://qiita.com/n-funaki/items/da38b09e5f79a3e3cfce)
+- [CloudKit Public DB](https://qiita.com/MaShunzhe/items/9291c86a3d0442ddf759)
+  - [2](https://www.raywenderlich.com/4878052-cloudkit-tutorial-getting-started)
 - [SPM debug / release configuration 적용하기](https://eunjin3786.tistory.com/549)
 - [swift delegate -> async await](https://minsone.github.io/swift-concurrency-convert-delegate-to-asyncawait)
 
