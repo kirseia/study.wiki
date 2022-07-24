@@ -1,4 +1,9 @@
 ##### 2022. 7
+- [CloudKit 활용해서 파일 저장하기](https://qiita.com/KakeruFukuda/items/5c79a6d4c4b4e1458487)
+  - files 아래에 파일 저장하기, cloudkit capabilities 활용, info.plist 수정, document app + container 설정
+  - 까지 해줘야 FileManager.default.url(forUbiquityContainerIdentifier: nil) 결과값이 nil 이 되지 않음
+  - 기타 참고 문서들 [1](https://medium.com/@RomainP_design/download-a-file-from-icloud-swift-4-ad074494b8c9), [2](https://www.codegrepper.com/code-examples/swift/ios+swift+local+storage+with+icloud), [3](https://seoddong.tistory.com/287), [4](https://nemecek.be/blog/6/saving-files-into-users-icloud-drive-using-filemanager)
+
 - [CloudKit 변경 사항 subscription 은 시뮬레이터에서는 동작 안함](https://cocoacasts.com/five-reasons-cloudkit-notifications-are-not-arriving)
 - [CloudKit best practice](https://mackuba.eu/notes/wwdc16/cloudkit-best-practices/)
 - [CloudKit 사용처에 대한 고려 - 가격/초당요청/용량 등등](https://qiita.com/n-funaki/items/da38b09e5f79a3e3cfce)
