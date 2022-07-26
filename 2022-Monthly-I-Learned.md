@@ -1,4 +1,5 @@
 ##### 2022. 7
+- [개발자의 일 매듭짓기](https://soojin.ro/blog/abc-of-devs) - 개발팁은 아니지만 개발자라면 읽어보자~
 - [CloudKit 활용해서 파일 저장하기](https://qiita.com/KakeruFukuda/items/5c79a6d4c4b4e1458487)
   - files 아래에 파일 저장하기, cloudkit capabilities 활용, info.plist 수정, document app + container 설정
   - 까지 해줘야 FileManager.default.url(forUbiquityContainerIdentifier: nil) 결과값이 nil 이 되지 않음
