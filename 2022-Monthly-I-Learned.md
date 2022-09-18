@@ -1,3 +1,9 @@
+##### 2022. 9
+- [Xcode 15의 single size icon](https://qiita.com/Hackenbacker/items/ff0499c00eac34d024bc
+) 
+  - 리사이즈 알고리즘 사용하므로 디테일 깨질 수 있음, 기존에도 icon generator 같은걸 이미 쓰고 있다면 single size icon 쓰는게 나음. 
+  - 디테일 신경 쓴다면 기존처럼 모든 아이콘 따로 만들어서 쓰는게 좋음. 
+
 ##### 2022. 7
 - [SwiftUI Grid from iOS16](https://swiftui-lab.com/eager-grids/?utm_source=rss&utm_medium=rss&utm_campaign=eager-grids)
 - [개발자의 일 매듭짓기](https://soojin.ro/blog/abc-of-devs) - 개발팁은 아니지만 개발자라면 읽어보자~
