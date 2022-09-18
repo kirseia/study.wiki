@@ -1,4 +1,6 @@
 ##### 2022. 9
+- [악기 튜너 만들기](https://qiita.com/BlueEventHorizon/items/ae0ca036c1408e20bf7a)
+  - 마이크로 입력받은 것을 fft 로 주파수 분석해서 코드를 찾는 방식. 마이크 -> 버퍼 -> 메모리로 읽어서 fft 처리까지 과정, 언젠가 써먹을지도
 - [iOS 16 위젯 대응법](https://qiita.com/narikei/items/bbcc8573e99da63c8e0e)
 - [Xcode 15의 single size icon](https://qiita.com/Hackenbacker/items/ff0499c00eac34d024bc
 ) 
