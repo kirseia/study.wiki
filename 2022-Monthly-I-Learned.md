@@ -1,4 +1,6 @@
 ##### 2022. 9
+- [addObserver 이후에 Remove 해야 할까](https://rhammer.tistory.com/409)
+  - block 기반 등록했으면 remove필요, 그렇지 않으면 안해도 됨.
 - [SwiftUI 그림자 관련](https://qiita.com/SNQ-2001/items/88004070128ec69537b8)
   - .background(Color.yellow.shadow...) 이렇게 해도 됐던걸로 기억
 - [악기 튜너 만들기](https://qiita.com/BlueEventHorizon/items/ae0ca036c1408e20bf7a)
