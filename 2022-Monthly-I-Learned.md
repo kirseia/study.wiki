@@ -1,4 +1,5 @@
 ##### 2022. 9
+- [iOS 16 위젯 대응법](https://qiita.com/narikei/items/bbcc8573e99da63c8e0e)
 - [Xcode 15의 single size icon](https://qiita.com/Hackenbacker/items/ff0499c00eac34d024bc
 ) 
   - 리사이즈 알고리즘 사용하므로 디테일 깨질 수 있음, 기존에도 icon generator 같은걸 이미 쓰고 있다면 single size icon 쓰는게 나음. 
