@@ -1,4 +1,7 @@
 ##### 2022. 9
+- [SwiftUI Markdown 처리하기](https://phillip5094.tistory.com/22)
+  - swiftui markdown 은 아직까지 문단이나, 중간에 color 를 바꾼다거나 하는건 불가능, 기존의 attributed string 을 활용해야 가능.
+  - github 일부 라이브러리는 문단 정도는 지원하기도 하나 컬러 변경 등은 여전히 attributed string 을 활용해야 가능...
 - [원주율은 소수점 몇 째자리까지 필요할까](https://www.jpl.nasa.gov/edu/news/2016/3/16/how-many-decimals-of-pi-do-we-really-need/?platform=hootsuite)
   - 나사에서는 행성간 여행 할 때 소수점 15자리까지, 우주 크기 계산시 소수점 40번째자리 까지 사용하면 수소 원자 하나의 지름보다 작은 오차가 된다고 함.
   - 개발 이야기는 아닌데 재밌어서 남김.
