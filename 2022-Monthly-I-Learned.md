@@ -1,4 +1,7 @@
 ##### 2022. 9
+- [원주율은 소수점 몇 째자리까지 필요할까](https://www.jpl.nasa.gov/edu/news/2016/3/16/how-many-decimals-of-pi-do-we-really-need/?platform=hootsuite)
+  - 나사에서는 행성간 여행 할 때 소수점 15자리까지, 우주 크기 계산시 소수점 40번째자리 까지 사용하면 수소 원자 하나의 지름보다 작은 오차가 된다고 함.
+  - 개발 이야기는 아닌데 재밌어서 남김.
 - [addObserver 이후에 Remove 해야 할까](https://rhammer.tistory.com/409)
   - block 기반 등록했으면 remove필요, 그렇지 않으면 안해도 됨.
 - [SwiftUI 그림자 관련](https://qiita.com/SNQ-2001/items/88004070128ec69537b8)
