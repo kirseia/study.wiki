@@ -1,4 +1,6 @@
 ##### 2022. 9
+- [CloudKit Product로 로드 설정](https://stackoverflow.com/questions/30182521/use-production-cloudkit-during-development#comment79588816_40414108)
+- Xcode 에서 svg 파일의 gradient 처리를 하지 못함. 벡터 대신 png 같은 이미지로 변경해서 사용해야 함
 - [SwiftUI Markdown 처리하기](https://phillip5094.tistory.com/22)
   - swiftui markdown 은 아직까지 문단이나, 중간에 color 를 바꾼다거나 하는건 불가능, 기존의 attributed string 을 활용해야 가능.
   - github 일부 라이브러리는 문단 정도는 지원하기도 하나 컬러 변경 등은 여전히 attributed string 을 활용해야 가능...
