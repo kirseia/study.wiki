@@ -1,3 +1,6 @@
+##### 2022. 10
+- [Toss의 가입 화면 UX 개선](https://toss.tech/article/toss-signup-process), [Toss의 좋은 에러 메시지 만들기 6원칙](https://toss.tech/article/how-to-write-error-message)
+
 ##### 2022. 9
 - [CloudKit Product로 로드 설정](https://stackoverflow.com/questions/30182521/use-production-cloudkit-during-development#comment79588816_40414108)
 - Xcode 에서 svg 파일의 gradient 처리를 하지 못함. 벡터 대신 png 같은 이미지로 변경해서 사용해야 함
