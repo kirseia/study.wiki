@@ -1,4 +1,6 @@
 ##### 2022. 10
+- [돈의 죽음](https://blog.naver.com/iyooha/222885514144)
+  - 개발과 관련 없는 철학적인 이야기, 니체의 '신은 죽었다.'로부터 자본주의까지 이어지는 상균님의 글. 재밌게 읽었음.
 - [Toss의 가입 화면 UX 개선](https://toss.tech/article/toss-signup-process), [Toss의 좋은 에러 메시지 만들기 6원칙](https://toss.tech/article/how-to-write-error-message)
 
 ##### 2022. 9
