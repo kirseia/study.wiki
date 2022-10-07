@@ -1,4 +1,5 @@
 ##### 2022. 10
+- [SwiftUI + Keyboard shortcuts](https://sarunw.com/posts/swiftui-keyboard-shortcuts/)
 - [Xcodes: Xcode](https://github.com/RobotsAndPencils/XcodesApp)
   - xcode 업데이트로 고통받는 시간 안녕. 병렬 다운로드 + 빠른 압축 해제 알고리즘으로 업데이트 고통에서 벗어나자!
 - [돈의 죽음](https://blog.naver.com/iyooha/222885514144)
