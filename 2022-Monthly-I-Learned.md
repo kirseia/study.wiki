@@ -1,4 +1,6 @@
 ##### 2022. 10
+- [Public APIs](https://github.com/public-apis/public-apis#weather) 
+  - api 사이트들 정리. 다 무료인것도 아니고 유료/무료 상업사용 불가 무료 등등 섞여 있음, 사용전에 체크 필요
 - [SwiftUI + Keyboard shortcuts](https://sarunw.com/posts/swiftui-keyboard-shortcuts/)
 - [Xcodes: Xcode](https://github.com/RobotsAndPencils/XcodesApp)
   - xcode 업데이트로 고통받는 시간 안녕. 병렬 다운로드 + 빠른 압축 해제 알고리즘으로 업데이트 고통에서 벗어나자!
