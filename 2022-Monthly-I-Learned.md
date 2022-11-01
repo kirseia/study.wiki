@@ -1,6 +1,7 @@
 ##### 2022. 10
 - [SwiftUI List - badge](https://sarunw.com/posts/swiftui-list-row-badge/)
   - [Style](https://sarunw.com/posts/swiftui-list-style/)
+  - [Separator](https://sarunw.com/posts/swiftui-list-row-separator-color/)
 - [SwiftUI TabView - color change](https://sarunw.com/posts/swiftui-tabview-color/)
 - [Public APIs](https://github.com/public-apis/public-apis#weather) 
   - api 사이트들 정리. 다 무료인것도 아니고 유료/무료 상업사용 불가 무료 등등 섞여 있음, 사용전에 체크 필요
