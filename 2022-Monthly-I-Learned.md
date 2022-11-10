@@ -1,3 +1,7 @@
+##### 2022. 11
+- SwiftUI - NavigationLink in .sheet 또는 .sheet in NavigationLink 에서 탈출하기 
+  - [예제](https://stackoverflow.com/questions/68424918/how-to-dismiss-sheet-from-within-navigationlink)와 같은 코드에서 탈출처리 할 때 최종적으로 탈출 후 다른 뷰로 이동처리하거나 하면, 이동되지 않는 경우 있음, 단계별로 disappear 중에 다른 뷰로 이동시켜버리면 disappear 중간에 루트가 사라져버려서 뷰가 남는 경우가 생김. animation 을 끄고 view를 사라지게 하거나 또는 dismiss 애니메이션이 끝날 때까지 대기 후 view 이동 처리를 해줘야 함. 
+
 ##### 2022. 10
 - [SwiftUI List - badge](https://sarunw.com/posts/swiftui-list-row-badge/)
   - [Style](https://sarunw.com/posts/swiftui-list-style/)
