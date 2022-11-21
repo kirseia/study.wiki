@@ -1,4 +1,6 @@
 ##### 2022. 11
+- [TestFlight에서 매번 표시되는 '수출 규정 준수 없음' 설정을 생략하는 방법](https://qiita.com/ike_ryo/items/9cc87ee028edbc76b35d)
+  - 매번 수동으로 하다가 최근에 애플 사이트에 해당 내용에 대한 경고가 있어서 추가했는데, 정리된 글이 있어서 남김.
 - [SwiftUI Redraw 분석](https://eunjin3786.tistory.com/559), [2](https://eunjin3786.tistory.com/560)
   - 코드만 따로 빼놓은 경우는 identity가 변경되어 다시 그려짐, struct 를 아예 분리해서 view를 별도로 만들면 identity 가 별도로 부여되어 관련 없는 경우 redraw 되지 않음
   - 코드는 가능하면 별도 struct view로 extract 하자, 연결되는 값을 통으로 넘기지 말고 가능하면 개별값을 넘겨서 업데이트를 최소화 시키자.
