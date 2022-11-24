@@ -1,4 +1,5 @@
 ##### 2022. 11
+- [SwiftUI Charts Tutorial](https://www.kodeco.com/36025169-swift-charts-tutorial-getting-started)
 - [TestFlight에서 매번 표시되는 '수출 규정 준수 없음' 설정을 생략하는 방법](https://qiita.com/ike_ryo/items/9cc87ee028edbc76b35d)
   - 매번 수동으로 하다가 최근에 애플 사이트에 해당 내용에 대한 경고가 있어서 추가했는데, 정리된 글이 있어서 남김.
 - [SwiftUI Redraw 분석](https://eunjin3786.tistory.com/559), [2](https://eunjin3786.tistory.com/560)
