@@ -1,3 +1,6 @@
+##### 2022. 12
+- [How to use GeometryReader without breaking SwiftUI layout](https://swiftwithmajid.com/2020/11/04/how-to-use-geometryreader-without-breaking-swiftui-layout/)
+
 ##### 2022. 11
 - [SwiftUI Charts Tutorial](https://www.kodeco.com/36025169-swift-charts-tutorial-getting-started)
 - [TestFlight에서 매번 표시되는 '수출 규정 준수 없음' 설정을 생략하는 방법](https://qiita.com/ike_ryo/items/9cc87ee028edbc76b35d)
