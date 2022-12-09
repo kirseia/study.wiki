@@ -1,5 +1,6 @@
 ##### 2022. 12
 - [How to use GeometryReader without breaking SwiftUI layout](https://swiftwithmajid.com/2020/11/04/how-to-use-geometryreader-without-breaking-swiftui-layout/)
+- [JSON 결과물을 swift struct로 변경해주는 툴](https://app.quicktype.io/)
 
 ##### 2022. 11
 - [SwiftUI Charts Tutorial](https://www.kodeco.com/36025169-swift-charts-tutorial-getting-started)
