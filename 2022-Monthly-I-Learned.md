@@ -1,4 +1,6 @@
 ##### 2022. 12
+- [AnyCodable Value](https://medium.com/@sajjadsarkoobi/support-multiple-types-in-codable-swift-de461689e21b)
+  - 재밌는 (?) 아이디어 같아서 기록
 - [How to use GeometryReader without breaking SwiftUI layout](https://swiftwithmajid.com/2020/11/04/how-to-use-geometryreader-without-breaking-swiftui-layout/)
 - [JSON 결과물을 swift struct로 변경해주는 툴](https://app.quicktype.io/)
 
