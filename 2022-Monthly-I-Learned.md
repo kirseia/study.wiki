@@ -1,4 +1,5 @@
 ##### 2022. 12
+- [Metal Shading Language Spec.](https://developer.apple.com/metal/Metal-Shading-Language-Specification.pdf)
 - [AnyCodable Value](https://medium.com/@sajjadsarkoobi/support-multiple-types-in-codable-swift-de461689e21b)
   - 재밌는 (?) 아이디어 같아서 기록
 - [How to use GeometryReader without breaking SwiftUI layout](https://swiftwithmajid.com/2020/11/04/how-to-use-geometryreader-without-breaking-swiftui-layout/)
