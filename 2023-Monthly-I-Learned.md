@@ -1,4 +1,6 @@
 ##### 2023. 1
+- [SceneKit + FaceRecognition](https://betterprogramming.pub/control-your-swiftui-app-with-face-recognition-using-scenekit-767f5d3fcaa5)
+  - 기술은 별건 아닌데 영감 받은게 있어서 기록을 위해 남김.
 - [iOS Launch Screen](https://sarunw.com/posts/splash-screen-vs-launch-screen/)
   - 애플이 의도한 iOS의 런치 스크린은 앱의 로고를 보여주거나 화려면 애니메이션을 넣는게 아니라 사용자가 앱을 최대한 빨리 실행 할 수 있게 도와주는 것.
   - 링크의 사파리 화면처럼 런치 스크린에 미리 탭 위치와 검색 창을 보여준다면 로딩이 완료된 즉시 사용자는 탭을 눌러서 앱을 최대한 빨리 사용할 수 있게 해준다.
