@@ -1,4 +1,5 @@
 ##### 2023. 1
+- [Apple service status](https://www.apple.com/support/systemstatus/), [Apple service for developer status](https://developer.apple.com/system-status/)
 - [SwiftUI - NavigationStack + .navigationDestination 사용](https://swiftwithmajid.com/2022/06/21/mastering-navigationstack-in-swiftui-deep-linking/)
 - [SceneKit + FaceRecognition](https://betterprogramming.pub/control-your-swiftui-app-with-face-recognition-using-scenekit-767f5d3fcaa5)
   - 기술은 별건 아닌데 영감 받은게 있어서 기록을 위해 남김.
