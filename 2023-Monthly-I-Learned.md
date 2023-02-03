@@ -1,3 +1,6 @@
+##### 2023. 2
+- [SVG 파일을 이용해 복잡한 swiftui로 shape 그리기](https://betterprogramming.pub/an-easy-way-to-create-complex-shapes-for-using-with-swiftui-2a374685ba84)
+
 ##### 2023. 1
 - [Apple service status](https://www.apple.com/support/systemstatus/), [Apple service for developer status](https://developer.apple.com/system-status/)
 - [SwiftUI - NavigationStack + .navigationDestination 사용](https://swiftwithmajid.com/2022/06/21/mastering-navigationstack-in-swiftui-deep-linking/)
