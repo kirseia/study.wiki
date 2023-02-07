@@ -1,4 +1,5 @@
 ##### 2023. 2
+- [SKAdNetworks list 뽑아주는 곳](https://dash.applovin.com/documentation/mediation/ios/getting-started/skadnetwork-info?network=TAPJOY_NETWORK)
 - [SwiftUI - Text 에 Date / DateInterval 표현하기](https://sarunw.com/posts/swiftui-text-date-format/)
 - [SVG 파일을 이용해 복잡한 swiftui로 shape 그리기](https://betterprogramming.pub/an-easy-way-to-create-complex-shapes-for-using-with-swiftui-2a374685ba84)
 
