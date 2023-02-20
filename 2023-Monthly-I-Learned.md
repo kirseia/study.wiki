@@ -1,4 +1,5 @@
 ##### 2023. 2
+- [Live Activity 기능 정리](https://zeddios.tistory.com/1382)
 - [SwiftUI Picker Style](https://sarunw.com/posts/swiftui-form-picker-styles/)
 - [Swift Cookbook](https://www.kodeco.com/books/swift-cookbook/v1.0/chapters/1-declare-variables-in-swift)
 - [SKAdNetworks list 뽑아주는 곳](https://dash.applovin.com/documentation/mediation/ios/getting-started/skadnetwork-info?network=TAPJOY_NETWORK)
