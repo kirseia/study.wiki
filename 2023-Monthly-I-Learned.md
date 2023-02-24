@@ -1,4 +1,5 @@
 ##### 2023. 2
+- [구독 관리 sheet](https://sarunw.com/posts/manage-in-app-subscription-in-swiftui/)
 - [Live Activity 기능 정리](https://zeddios.tistory.com/1382)
 - [SwiftUI Picker Style](https://sarunw.com/posts/swiftui-form-picker-styles/)
 - [Swift Cookbook](https://www.kodeco.com/books/swift-cookbook/v1.0/chapters/1-declare-variables-in-swift)
