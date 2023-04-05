@@ -1,4 +1,7 @@
 ##### 2023. 3
+- [Async Await 정리](https://sujinnaljin.medium.com/swift-async-await-concurrency-bd7bcf34e26f)
+- [Actor 정리](https://sujinnaljin.medium.com/swift-actor-%EB%BF%8C%EC%8B%9C%EA%B8%B0-249aee2b732d)
+
 - [Swift 5.8](https://green1229.tistory.com/345)
 - [Firebase password reset - more secure](https://betterprogramming.pub/firebases-password-reset-is-insecure-here-s-how-to-fix-it-882629e3b779)
 - [Link Framework Automatically - CLANG_MODULES_AUTOLINK](https://minsone.github.io/xcode-link-framework-automatically-clang_modules_autolink)
