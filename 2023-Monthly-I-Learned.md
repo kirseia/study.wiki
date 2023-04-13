@@ -1,4 +1,5 @@
 ##### 2023. 3
+- [진입 URL에 따라 launch screen 변경하기](https://sarunw.com/posts/launch-screen-url-scheme/)
 - [Async Await 정리](https://sujinnaljin.medium.com/swift-async-await-concurrency-bd7bcf34e26f)
 - [Actor 정리](https://sujinnaljin.medium.com/swift-actor-%EB%BF%8C%EC%8B%9C%EA%B8%B0-249aee2b732d)
 
