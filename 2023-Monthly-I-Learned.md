@@ -1,9 +1,11 @@
-##### 2023. 3
+##### 2023. 4
 - [코드로 앱 아이콘 교체하기](https://medium.com/@suhagiya.nidhi99/change-app-icon-dynamically-2905a97fda93) [2](https://nemecek.be/blog/114/implementing-alternate-icons-in-ios) [3](https://velog.io/@sso0022/iOS-%EC%95%B1-%EC%95%84%EC%9D%B4%EC%BD%98-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 - [진입 URL에 따라 launch screen 변경하기](https://sarunw.com/posts/launch-screen-url-scheme/)
 - [Async Await 정리](https://sujinnaljin.medium.com/swift-async-await-concurrency-bd7bcf34e26f)
+  - [Async Await Mainactor 전략](https://betterprogramming.pub/async-await-and-mainactor-strategies-cc35b6c58b52)
 - [Actor 정리](https://sujinnaljin.medium.com/swift-actor-%EB%BF%8C%EC%8B%9C%EA%B8%B0-249aee2b732d)
 
+##### 2023. 3
 - [Swift 5.8](https://green1229.tistory.com/345)
 - [Firebase password reset - more secure](https://betterprogramming.pub/firebases-password-reset-is-insecure-here-s-how-to-fix-it-882629e3b779)
 - [Link Framework Automatically - CLANG_MODULES_AUTOLINK](https://minsone.github.io/xcode-link-framework-automatically-clang_modules_autolink)
