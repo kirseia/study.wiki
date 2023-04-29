@@ -1,4 +1,16 @@
 ##### 2023. 4
+- [DynamicLinks 처리](https://firebase.google.com/docs/dynamic-links/ios/receive?hl=ko&authuser=0)
+  - dynamcLinks 에서 handle 처리하고 나면, 딥 링크 UR을 가져올 수 있음, 이걸 처리하면 됨.
+  - swiftui 는 view 에 .onOpenURL() { } 에서 처리해주면 됨. 
+  - universal links 처리를 위한 apple-app-site-association 세팅이 필요함. (firebase dynamic links 에 커스텀 도메인을 쓸 경우, 커스텀 도멘인데 설정 필요)
+
+- apple-app-site-association validator
+  - [https://yurl.chayev.com/](https://yurl.chayev.com/) - apple cdn 에 캐시된 정보도 같이 보여줌
+  - [https://branch.io/resources/aasa-validator/](https://branch.io/resources/aasa-validator/)
+  - firebase hosting 을 이용할 경우 redirections 되지 않게 처리 및 header contents type 설정 필요 (application/json; charset=utf-8)
+  - header 에는 charset=utf-8 이것도 꼭 들어가야 하는 것으로 보임 (확실치 않음.) 
+
+
 - [코드로 앱 아이콘 교체하기](https://medium.com/@suhagiya.nidhi99/change-app-icon-dynamically-2905a97fda93) [2](https://nemecek.be/blog/114/implementing-alternate-icons-in-ios) [3](https://velog.io/@sso0022/iOS-%EC%95%B1-%EC%95%84%EC%9D%B4%EC%BD%98-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 - [진입 URL에 따라 launch screen 변경하기](https://sarunw.com/posts/launch-screen-url-scheme/)
 - [Async Await 정리](https://sujinnaljin.medium.com/swift-async-await-concurrency-bd7bcf34e26f)
