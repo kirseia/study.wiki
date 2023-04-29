@@ -1,4 +1,6 @@
 ##### 2023. 4
+- [맥 실리콘에 설치한 ios 앱 삭제하기](https://setapp.com/how-to/how-to-delete-ios-apps-from-mac-with-m1)
+
 - [DynamicLinks 처리](https://firebase.google.com/docs/dynamic-links/ios/receive?hl=ko&authuser=0)
   - dynamcLinks 에서 handle 처리하고 나면, 딥 링크 UR을 가져올 수 있음, 이걸 처리하면 됨.
   - swiftui 는 view 에 .onOpenURL() { } 에서 처리해주면 됨. 
