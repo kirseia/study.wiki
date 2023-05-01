@@ -1,3 +1,7 @@
+##### 2023. 5
+- [투명 영역이 포함된 UIImage를 카메라롤에 저장 시 투명 영역이 사라지는 문제](https://stackoverflow.com/questions/65477364/how-to-save-an-image-with-transparent-background-to-photo-library-swift)
+  - 기본적으로 jpg 로 저장하기 때문, image data 를 png data로 가지고 있으면 png로 저장 함.
+
 ##### 2023. 4
 - [맥 실리콘에 설치한 ios 앱 삭제하기](https://setapp.com/how-to/how-to-delete-ios-apps-from-mac-with-m1)
 
