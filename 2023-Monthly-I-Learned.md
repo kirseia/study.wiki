@@ -1,4 +1,14 @@
 ##### 2023. 5
+- [unicode 문자 한글 판별하기](https://sujinnaljin.medium.com/swift-unicode-property-%EB%A1%9C-%ED%95%9C%EA%B8%80-%ED%8C%90%EB%B3%84%ED%95%98%EA%B8%B0-78bfe9f0b185)
+`extension String {
+    var isHangul: Bool {
+        return "\(self)".range(of: "\\p{Hangul}", options: .regularExpression) != nil
+    }
+    
+    var isLatin: Bool {
+        return "\(self)".range(of: "\\p{Latin}", options: .regularExpression) != nil
+    }
+}`
 - [투명 영역이 포함된 UIImage를 카메라롤에 저장 시 투명 영역이 사라지는 문제](https://stackoverflow.com/questions/65477364/how-to-save-an-image-with-transparent-background-to-photo-library-swift)
   - 기본적으로 jpg 로 저장하기 때문, image data 를 png data로 가지고 있으면 png로 저장 함.
 
