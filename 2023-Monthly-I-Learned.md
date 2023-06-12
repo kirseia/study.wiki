@@ -14,6 +14,7 @@
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
 
   - [Swift Macros](https://green1229.tistory.com/377)
+  - [iOS 17 SwiftUI ScrollView Transition](https://qiita.com/SNQ-2001/items/55ca01f85e0761808f63)
 
 ##### 2023. 5
 - [SwiftUI: Animating Color Changes](https://trailingclosure.com/swiftui-animating-color-changes/)
@@ -29,6 +30,7 @@
   - dynamcLinks 에서 handle 처리하고 나면, 딥 링크 UR을 가져올 수 있음, 이걸 처리하면 됨.
   - swiftui 는 view 에 .onOpenURL() { } 에서 처리해주면 됨. 
   - universal links 처리를 위한 apple-app-site-association 세팅이 필요함. (firebase dynamic links 에 커스텀 도메인을 쓸 경우, 커스텀 도멘인데 설정 필요)
+  - [정리](https://qiita.com/Soccerboy_Hamada/items/5cf42c2fcd9ec2477e12)
 
 - apple-app-site-association validator
   - [https://yurl.chayev.com/](https://yurl.chayev.com/) - apple cdn 에 캐시된 정보도 같이 보여줌
