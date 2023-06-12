@@ -2,11 +2,16 @@
 - WWDC 2023
   - [xcode 15 변화](https://sarunw.com/posts/little-big-improvements-xcode15/) 
     - 프리뷰 강화, 자동완성 강화
+    - [2](https://zeddios.tistory.com/1387)
+      - 용량 줄어듬, 북마크 기능, 리소스 처리 강화 (R.swift 비슷), 비트코드 제거, 프리뷰 - 디바이스 추적함, 매크로 
   - [SwiftData](https://www.kodeco.com/40504096-swiftdata-simplifying-persistence-in-ios-apps)
   - [SwiftUI Animation](https://green1229.tistory.com/374)
   - [Swift 5.9](https://green1229.tistory.com/376)
   - [Observation](https://green1229.tistory.com/373)
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
+
+  - [Swift Macros](https://green1229.tistory.com/377)
+  - [추천 세션 정리](https://sujinnaljin.medium.com/wwdc-wwdc23-%EC%B6%94%EC%B2%9C-%EC%84%B8%EC%85%98%EB%93%A4-1%ED%83%84-451a64b4fc6a)
 
 ##### 2023. 5
 - [SwiftUI: Animating Color Changes](https://trailingclosure.com/swiftui-animating-color-changes/)
