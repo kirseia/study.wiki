@@ -1,5 +1,8 @@
 ##### 2023. 6
 - WWDC 2023
+  - [요약](https://qiita.com/mogmet/items/c9d7a9c4c83c99d028b6)
+  - [추천 세션 정리](https://sujinnaljin.medium.com/wwdc-wwdc23-%EC%B6%94%EC%B2%9C-%EC%84%B8%EC%85%98%EB%93%A4-1%ED%83%84-451a64b4fc6a)
+
   - [xcode 15 변화](https://sarunw.com/posts/little-big-improvements-xcode15/) 
     - 프리뷰 강화, 자동완성 강화
     - [2](https://zeddios.tistory.com/1387)
@@ -11,7 +14,6 @@
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
 
   - [Swift Macros](https://green1229.tistory.com/377)
-  - [추천 세션 정리](https://sujinnaljin.medium.com/wwdc-wwdc23-%EC%B6%94%EC%B2%9C-%EC%84%B8%EC%85%98%EB%93%A4-1%ED%83%84-451a64b4fc6a)
 
 ##### 2023. 5
 - [SwiftUI: Animating Color Changes](https://trailingclosure.com/swiftui-animating-color-changes/)
