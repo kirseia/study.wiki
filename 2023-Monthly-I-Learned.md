@@ -13,7 +13,7 @@
   - [Observation](https://green1229.tistory.com/373)
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
 
-  - [Swift Macros](https://green1229.tistory.com/377)
+  - [Swift Macros](https://green1229.tistory.com/377) / [Other 1](https://www.avanderlee.com/swift/macros/)
   - [iOS 17 SwiftUI ScrollView Transition](https://qiita.com/SNQ-2001/items/55ca01f85e0761808f63)
 
 ##### 2023. 5
