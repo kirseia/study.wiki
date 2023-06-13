@@ -7,7 +7,7 @@
     - 프리뷰 강화, 자동완성 강화
     - [2](https://zeddios.tistory.com/1387)
       - 용량 줄어듬, 북마크 기능, 리소스 처리 강화 (R.swift 비슷), 비트코드 제거, 프리뷰 - 디바이스 추적함, 매크로 
-  - [SwiftData](https://www.kodeco.com/40504096-swiftdata-simplifying-persistence-in-ios-apps)
+  - [SwiftData](https://www.kodeco.com/40504096-swiftdata-simplifying-persistence-in-ios-apps) / [Other 1](https://green1229.tistory.com/379) / [Other 2](https://green1229.tistory.com/378)
   - [SwiftUI Animation](https://green1229.tistory.com/374)
   - [Swift 5.9](https://green1229.tistory.com/376)
   - [Observation](https://green1229.tistory.com/373)
