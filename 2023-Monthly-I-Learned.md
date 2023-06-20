@@ -14,7 +14,7 @@
   - [Observation](https://green1229.tistory.com/373)
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
 
-  - [Swift Macros](https://green1229.tistory.com/377) / [Other 1](https://www.avanderlee.com/swift/macros/)
+  - [Swift Macros](https://green1229.tistory.com/377) / [Other 1](https://www.avanderlee.com/swift/macros/) / [디버깅하기](https://minsone.github.io/swift-macros-debug-tip)
   - [iOS 17 ScrollView](https://qiita.com/SNQ-2001/items/55ca01f85e0761808f63) / [Other 1](https://green1229.tistory.com/380)
 
 ##### 2023. 5
