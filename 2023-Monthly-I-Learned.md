@@ -11,7 +11,7 @@
   - [SwiftData](https://www.kodeco.com/40504096-swiftdata-simplifying-persistence-in-ios-apps) / [Other 1](https://green1229.tistory.com/379) / [Other 2](https://green1229.tistory.com/378)
   - [SwiftUI Animation](https://green1229.tistory.com/374)
   - [Swift 5.9](https://green1229.tistory.com/376)
-  - [Observation](https://green1229.tistory.com/373)
+  - [Observation](https://green1229.tistory.com/373) / [Other 1](https://betterprogramming.pub/a-deep-dive-into-observation-a-new-way-to-boost-swiftui-performance-f299831c664b)
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
 
   - [Swift Macros](https://green1229.tistory.com/377) / [Other 1](https://www.avanderlee.com/swift/macros/) / [디버깅하기](https://minsone.github.io/swift-macros-debug-tip)
