@@ -1,8 +1,8 @@
 ##### 2023. 6
 - WWDC 2023
   - [전체 리스트](https://developer.apple.com/videos/all-videos/)
-  - [요약](https://qiita.com/mogmet/items/c9d7a9c4c83c99d028b6)
-  - [추천 세션 정리](https://sujinnaljin.medium.com/wwdc-wwdc23-%EC%B6%94%EC%B2%9C-%EC%84%B8%EC%85%98%EB%93%A4-1%ED%83%84-451a64b4fc6a)
+  - [요약](https://qiita.com/mogmet/items/c9d7a9c4c83c99d028b6) 
+  - [추천 세션 정리](https://sujinnaljin.medium.com/wwdc-wwdc23-%EC%B6%94%EC%B2%9C-%EC%84%B8%EC%85%98%EB%93%A4-1%ED%83%84-451a64b4fc6a) / [2](https://sujinnaljin.medium.com/wwdc-wwdc23-%EC%B6%94%EC%B2%9C-%EC%84%B8%EC%85%98%EB%93%A4-2%ED%83%84-a5bad088aa00)
 
   - [xcode 15 변화](https://sarunw.com/posts/little-big-improvements-xcode15/) 
     - 프리뷰 강화, 자동완성 강화
@@ -13,6 +13,7 @@
   - [Swift 5.9](https://green1229.tistory.com/376)
   - [Observation](https://green1229.tistory.com/373) / [Other 1](https://betterprogramming.pub/a-deep-dive-into-observation-a-new-way-to-boost-swiftui-performance-f299831c664b)
   - [VisionOS intro](https://eunjin3786.tistory.com/578)
+  - [SF symbols animation](https://sarunw.com/posts/animate-sf-symbols-with-symboleffect/)
 
   - [Swift Macros](https://green1229.tistory.com/377) / [Other 1](https://www.avanderlee.com/swift/macros/) / [디버깅하기](https://minsone.github.io/swift-macros-debug-tip)
   - [iOS 17 ScrollView](https://qiita.com/SNQ-2001/items/55ca01f85e0761808f63) / [Other 1](https://green1229.tistory.com/380)
