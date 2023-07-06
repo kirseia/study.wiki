@@ -1,3 +1,6 @@
+##### 2023. 7
+- [SwiftUI 뷰 크기 차이로 인해 이상하게 뷰가 그려지는 경우 처리](https://green1229.tistory.com/386)
+
 ##### 2023. 6
 - [Creating a Joystick Control in SwiftUI](https://betterprogramming.pub/creating-a-joystick-control-in-swiftui-6c63d713ab9)
 
