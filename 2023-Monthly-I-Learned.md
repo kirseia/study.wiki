@@ -1,5 +1,6 @@
 ##### 2023. 7
 - [SwiftUI 뷰 크기 차이로 인해 이상하게 뷰가 그려지는 경우 처리](https://green1229.tistory.com/386)
+- [SwiftUI 텍스트 부드럽게 변경하는 애니메이션처리 - transition](https://qiita.com/Shota-Abe/items/c03a66e79f68180f4cae)
 
 ##### 2023. 6
 - [Creating a Joystick Control in SwiftUI](https://betterprogramming.pub/creating-a-joystick-control-in-swiftui-6c63d713ab9)
