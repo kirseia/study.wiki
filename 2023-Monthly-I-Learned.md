@@ -1,4 +1,5 @@
 ##### 2023. 7
+- [SwiftUI - Observation](https://talk.objc.io/episodes/S01E362-swift-observation-access-tracking)
 - [SwiftPM - Dynamic Framework만들기](https://minsone.github.io/creating-a-dynamic-macho-for-a-library-built-with-swift-package)
 - [SwiftUI 뷰 크기 차이로 인해 이상하게 뷰가 그려지는 경우 처리](https://green1229.tistory.com/386)
 - [SwiftUI 텍스트 부드럽게 변경하는 애니메이션처리 - transition](https://qiita.com/Shota-Abe/items/c03a66e79f68180f4cae)
