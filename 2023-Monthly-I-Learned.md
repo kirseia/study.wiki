@@ -1,4 +1,5 @@
 ##### 2023. 7
+- [SwiftUI - New Navigation System](https://betterprogramming.pub/the-new-navigation-system-in-swiftui-4-0-13f39dbef102)
 - [iOS 17 SwiftUI 새로운 기능 19가지](https://qiita.com/mashunzhe/items/3c2ee9d6b8a6065fd117)
 - [SwiftUI - Observation](https://talk.objc.io/episodes/S01E362-swift-observation-access-tracking)
 - [SwiftPM - Dynamic Framework만들기](https://minsone.github.io/creating-a-dynamic-macho-for-a-library-built-with-swift-package)
