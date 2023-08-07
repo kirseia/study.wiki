@@ -4,7 +4,8 @@
     - matchedGeometryEffect 는 여러 공간에 나뉘어 있는 뷰들을 하나의 공간에 있는 것처럼 애니메이션 처리할 수 있게 해줌.
   - [SwiftUI Hero animation](https://velog.io/@j_aion/SwiftUI-AppStore-Hero-Animation)
     - matchedGeometryEffect 활용. 
-  - [다른 예제](https://seons-dev.tistory.com/entry/SwiftUI-matchedGeometryEffect-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EB%8F%99%EA%B8%B0%ED%99%94)
+  - [다른 예제 1](https://seons-dev.tistory.com/entry/SwiftUI-matchedGeometryEffect-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EB%8F%99%EA%B8%B0%ED%99%94)
+  - [다른 예제 2](https://www.hackingwithswift.com/quick-start/swiftui/how-to-synchronize-animations-from-one-view-to-another-with-matchedgeometryeffect)
  
 
 ##### 2023. 7
