@@ -1,4 +1,7 @@
 ##### 2023. 8
+- [StoreKit Locale change](https://eunjin3786.tistory.com/584)
+  - [Storekit configuration](https://developer.apple.com/documentation/xcode/setting-up-storekit-testing-in-xcode)
+
 - matchedGeometryEffect
   - [matched geometry effect](https://medium.com/hcleedev/swift-matchedgeometryeffect-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-150da275b277)
     - matchedGeometryEffect 는 여러 공간에 나뉘어 있는 뷰들을 하나의 공간에 있는 것처럼 애니메이션 처리할 수 있게 해줌.
