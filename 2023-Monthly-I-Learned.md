@@ -1,5 +1,5 @@
 ##### 2023. 8
-- [Observable Macros 1](https://eunjin3786.tistory.com/580) [2](https://eunjin3786.tistory.com/582)
+- [Observable Macros 1](https://eunjin3786.tistory.com/580), [2](https://eunjin3786.tistory.com/582)
 
 - [StoreKit Locale change](https://eunjin3786.tistory.com/584)
   - [Storekit configuration](https://developer.apple.com/documentation/xcode/setting-up-storekit-testing-in-xcode)
