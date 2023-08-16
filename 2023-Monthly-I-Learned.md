@@ -1,4 +1,5 @@
 ##### 2023. 8
+- [홀로그램 카드 이펙트 만들기](https://qiita.com/fuziki/items/33ddbd8b3e1361e0fb48)
 - 한글 초성 검색을 위한 참고 링크들
    - [1](https://zeddios.tistory.com/493), [2](http://hanggoo.tistory.com/10), [3](https://www.zehye.kr/ios/2022/04/15/iOS_chosung/), [4](https://hongssup.tistory.com/130), [5](https://eeyatho.tistory.com/165), [6](https://cfdf.tistory.com/45)
 - [Observable Macros 1](https://eunjin3786.tistory.com/580), [2](https://eunjin3786.tistory.com/582)
