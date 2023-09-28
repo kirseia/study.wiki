@@ -2,7 +2,8 @@
 - [ContinuousClock](https://getbingsoo.tistory.com/69), [2](https://www.hackingwithswift.com/swift/5.7/clock)
 - [Get root view controller](https://sarunw.com/posts/how-to-get-root-view-controller/)
 - [UISheetPresentationController](https://gyuios.tistory.com/294)
-
+- [how-async-await-works-internally-in-swift](https://swiftrocks.com/how-async-await-works-internally-in-swift)
+<br>
 - [미로 만들기](https://betterprogramming.pub/crafting-mazes-4686cccee99f)
 
 ##### 2023. 8
