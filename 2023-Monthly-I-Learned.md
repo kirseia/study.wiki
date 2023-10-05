@@ -1,5 +1,7 @@
 ##### 2023. 10
 - [Break multiple nested loops - Swift](https://sarunw.com/posts/how-to-break-multiple-nested-loops-in-swift/)
+- xcode 15에서는 swiftui view 갯수 제한 10개가 사라졌음. (group 으로 묶어서 분리 안해도 됨)
+- [Flutter 를 이용해 맥 없이 iOS앱 빌드하기 - 리눅스 사용](https://qiita.com/liina/items/714becc535cb22bc59f6)
 
 ##### 2023. 9
 - [ContinuousClock](https://getbingsoo.tistory.com/69), [2](https://www.hackingwithswift.com/swift/5.7/clock)
