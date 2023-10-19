@@ -8,6 +8,7 @@
   - https://green1229.tistory.com/378
   - https://ios-development.tistory.com/1403
   - https://qiita.com/Ri__/items/0c46c432b2e873ceeb04
+- [iPhone에 있는 모든 센서 예제 코드](https://qiita.com/tsuboyan/items/ff6988ea3fed5bfadcb3)
 
 ##### 2023. 9
 - [ContinuousClock](https://getbingsoo.tistory.com/69), [2](https://www.hackingwithswift.com/swift/5.7/clock)
