@@ -10,6 +10,8 @@
   - https://qiita.com/Ri__/items/0c46c432b2e873ceeb04
 - [iPhone에 있는 모든 센서 예제 코드](https://qiita.com/tsuboyan/items/ff6988ea3fed5bfadcb3)
 
+- [Carthage 빌드 오류 - 구버전 지원 라이브러리](https://qiita.com/zrn-ns/items/973b019c5156cd0215e4)
+
 ##### 2023. 9
 - [ContinuousClock](https://getbingsoo.tistory.com/69), [2](https://www.hackingwithswift.com/swift/5.7/clock)
 - [Get root view controller](https://sarunw.com/posts/how-to-get-root-view-controller/)
