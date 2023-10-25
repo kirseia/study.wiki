@@ -1,4 +1,5 @@
 ##### 2023. 10
+- [iOS Widget / Live activities 관련 정리](https://gyuios.tistory.com/302)
 - [Break multiple nested loops - Swift](https://sarunw.com/posts/how-to-break-multiple-nested-loops-in-swift/)
 - xcode 15에서는 swiftui view 갯수 제한 10개가 사라졌음. (group 으로 묶어서 분리 안해도 됨)
 - [Flutter 를 이용해 맥 없이 iOS앱 빌드하기 - 리눅스 사용](https://qiita.com/liina/items/714becc535cb22bc59f6)
