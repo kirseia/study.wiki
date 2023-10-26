@@ -1,4 +1,6 @@
 ##### 2023. 10
+- [Push Notification Console 써보기](https://zeddios.tistory.com/1399)
+  - 애플이 이런걸 만들어 주다니...
 - [iOS Widget / Live activities 관련 정리](https://gyuios.tistory.com/302)
 - [Break multiple nested loops - Swift](https://sarunw.com/posts/how-to-break-multiple-nested-loops-in-swift/)
 - xcode 15에서는 swiftui view 갯수 제한 10개가 사라졌음. (group 으로 묶어서 분리 안해도 됨)
