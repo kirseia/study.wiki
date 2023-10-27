@@ -1,4 +1,9 @@
 ##### 2023. 10
+- 앱 UX/UI 확인용 사이트
+  - 국내: https://wwit.design/
+  - 영어: https://mobbin.com/browse/ios/apps
+  - 일본: https://ui-pocket.com/apps/ 
+
 - [Push Notification Console 써보기](https://zeddios.tistory.com/1399)
   - 애플이 이런걸 만들어 주다니...
 - [iOS Widget / Live activities 관련 정리](https://gyuios.tistory.com/302)
