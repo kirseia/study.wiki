@@ -1,3 +1,6 @@
+##### 2023. 11
+- [iOS) iOS 17 Widget error - Please adopt containerBackground API 해결하기(remove iOS 17 widet extra padding)](https://gyuios.tistory.com/306)
+
 ##### 2023. 10
 - [SwiftUI Key frame animator](https://swiftui-lab.com/swiftui-animations-part7/?utm_source=rss&utm_medium=rss&utm_campaign=swiftui-animations-part7)
 - 앱 UX/UI 확인용 사이트
