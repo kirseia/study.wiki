@@ -1,4 +1,5 @@
 ##### 2023. 11
+- [iOS 기기 남은용량 가져오기](https://zeddios.tistory.com/1400)
 - [Info.plist 정리](https://medium.com/@ganeshrajugalla/xcode-getting-to-know-info-plist-ed793fe6f70b)
 - [swiftui-font-and-texts](https://www.swiftyplace.com/blog/swiftui-font-and-texts)
 - [iOS) iOS 17 Widget error - Please adopt containerBackground API 해결하기(remove iOS 17 widet extra padding)](https://gyuios.tistory.com/306)
