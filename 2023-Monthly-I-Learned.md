@@ -1,4 +1,5 @@
 ##### 2023. 11
+- [ATS (App Transport Security) 톺아보기](https://green1229.tistory.com/421)
 - [iOS 기기 남은용량 가져오기](https://zeddios.tistory.com/1400)
 - [Info.plist 정리](https://medium.com/@ganeshrajugalla/xcode-getting-to-know-info-plist-ed793fe6f70b)
 - [swiftui-font-and-texts](https://www.swiftyplace.com/blog/swiftui-font-and-texts)
