@@ -1,4 +1,5 @@
 ##### 2023. 11
+- [CoreLocation - When InUse / Always 비교 + info.plist Location관련한 key들 정리](https://zeddios.tistory.com/1351)
 - [Figma 에서 custom sf symbol 만들기](https://qiita.com/SNQ-2001/items/91029e28054de223d20c)
 - [Observable Object - @Observable](https://qiita.com/imchino/items/324b80c0ca2490093d90)
   - [Memory Leak ?](https://qiita.com/musicline_developer/items/522f2b3308c8eacc7e9f)
