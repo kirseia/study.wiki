@@ -1,4 +1,5 @@
 ##### 2023. 11
+- [Figma 에서 custom sf symbol 만들기](https://qiita.com/SNQ-2001/items/91029e28054de223d20c)
 - [Observable Object - @Observable](https://qiita.com/imchino/items/324b80c0ca2490093d90)
   - [Memory Leak ?](https://qiita.com/musicline_developer/items/522f2b3308c8eacc7e9f)
 - [@ScaledMetric](https://qiita.com/SNQ-2001/items/866674cb3a7a0f9368dd), [2](https://www.hackingwithswift.com/quick-start/swiftui/what-is-the-scaledmetric-property-wrapper), [3](https://medium.com/@ios_guru/swiftui-and-scaledmetric-c51e50a4c809), [4](https://useyourloaf.com/blog/the-@scaledmetric-property-wrapper/)(https://sarunw.com/posts/swiftui-scaledmetric/)
