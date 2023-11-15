@@ -1,4 +1,6 @@
 ##### 2023. 11
+- [@ScaledMetric](https://qiita.com/SNQ-2001/items/866674cb3a7a0f9368dd), [2](https://www.hackingwithswift.com/quick-start/swiftui/what-is-the-scaledmetric-property-wrapper), [3](https://medium.com/@ios_guru/swiftui-and-scaledmetric-c51e50a4c809), [4](https://useyourloaf.com/blog/the-@scaledmetric-property-wrapper/)(https://sarunw.com/posts/swiftui-scaledmetric/)
+  - system font size 를 지정하더라도 @ScaledMetric 을 같이 사용하면, body / caption 등을 사용하지 않아도 dynamic type size 대응이 가능해진다.
 - [ATS (App Transport Security) 톺아보기](https://green1229.tistory.com/421)
 - [iOS 기기 남은용량 가져오기](https://zeddios.tistory.com/1400)
 - [Info.plist 정리](https://medium.com/@ganeshrajugalla/xcode-getting-to-know-info-plist-ed793fe6f70b)
