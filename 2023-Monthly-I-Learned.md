@@ -1,4 +1,6 @@
 ##### 2023. 11
+- [.contentTransition(.numericText())](https://sarunw.com/posts/animating-number-changes-in-swiftui/)
+  - [content-transition-in-swiftui](https://swiftwithmajid.com/2022/08/02/content-transition-in-swiftui/)
 - [CoreLocation - When InUse / Always 비교 + info.plist Location관련한 key들 정리](https://zeddios.tistory.com/1351)
 - [Figma 에서 custom sf symbol 만들기](https://qiita.com/SNQ-2001/items/91029e28054de223d20c)
 - [Observable Object - @Observable](https://qiita.com/imchino/items/324b80c0ca2490093d90)
