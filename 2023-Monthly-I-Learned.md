@@ -1,4 +1,6 @@
 ##### 2023. 11
+- [Inferno is an open-source collection of fragment shaders designed for use in SwiftUI apps](https://github.com/twostraws/Inferno)
+  - shader 코드를 swift로 간단하게 쓸 수 있다니!!
 - [.contentTransition(.numericText())](https://sarunw.com/posts/animating-number-changes-in-swiftui/)
   - [content-transition-in-swiftui](https://swiftwithmajid.com/2022/08/02/content-transition-in-swiftui/)
 - [CoreLocation - When InUse / Always 비교 + info.plist Location관련한 key들 정리](https://zeddios.tistory.com/1351)
