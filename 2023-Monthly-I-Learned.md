@@ -1,5 +1,6 @@
 ##### 2023. 11
 - [Voice Over Gesture 정리](https://sujinnaljin.medium.com/ios-voiceover-%EC%A0%9C%EC%8A%A4%EC%B2%98-569644c38776)
+  - [SwiftUI 에서 Voice Over](https://green1229.tistory.com/424)
 - [Inferno is an open-source collection of fragment shaders designed for use in SwiftUI apps](https://github.com/twostraws/Inferno)
   - shader 코드를 swift로 간단하게 쓸 수 있다니!!
 - [.contentTransition(.numericText())](https://sarunw.com/posts/animating-number-changes-in-swiftui/)
