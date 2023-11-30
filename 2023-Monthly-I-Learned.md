@@ -1,4 +1,5 @@
 ##### 2023. 11
+- [문자 자동결합 막기](https://green1229.tistory.com/426)
 - [SceneStorage - SwiftUI](https://velog.io/@juneyj1/SwiftUI%EC%9D%98-SceneStorage)
 - [AdMob Banner SwiftUI 에 구현하기](https://qiita.com/hyuga_amazia/items/f09eba473b55a1ed68e1)
 - [Voice Over Gesture 정리](https://sujinnaljin.medium.com/ios-voiceover-%EC%A0%9C%EC%8A%A4%EC%B2%98-569644c38776)
