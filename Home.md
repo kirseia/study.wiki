@@ -1,6 +1,7 @@
 Welcome to the study wiki!
 
 - MIL (Monthly-I-Learned)
+    - [2024](https://github.com/kirseia/study/wiki/2024-Monthly-I-Learned)
     - [2023](https://github.com/kirseia/study/wiki/2023-Monthly-I-Learned)
     - [2022](https://github.com/kirseia/study/wiki/2022-Monthly-I-Learned)
     - [2021](https://github.com/kirseia/study/wiki/2021-Monthly-I-Learned)
