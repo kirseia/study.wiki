@@ -1,3 +1,5 @@
 ##### 2024. 1
+- [Stoke image border](https://stackoverflow.com/questions/74181654/stroke-image-border-in-swiftui)
+  - vision library 를 활용해 외곽선 (contour)를 따와서 stoke 를 처리하는 방식이 꽤 재밌음.
 - [SensoryFeedback](https://developer.apple.com/documentation/swiftui/sensoryfeedback), [2](https://velog.io/@miiiro/SwiftUI-sensoryFeedback)
 - [SwiftUI에서 Shake 동작 인지처리하기](https://www.hackingwithswift.com/quick-start/swiftui/how-to-detect-shake-gestures)
