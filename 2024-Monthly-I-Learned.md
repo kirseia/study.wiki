@@ -1,4 +1,6 @@
 ##### 2024. 1
+- [SwiftUI로 동적 뷰 레이아웃 구성하기](https://green1229.tistory.com/440)
+  - alignmentGuide 를 이용한 동적 레이아웃 구성, lazy vgrid 나 uikit 의 scrollview 구성과 비교하면 모든 뷰가 한번에 로드되어 갯수가 많을 때 문제 있을 수 있음. 
 - [A simple fastlane setup for solo indie developers](https://www.jessesquires.com/blog/2024/01/22/fastlane-for-indies/)
 - [Interactive Widgets With SwiftUI](https://www.kodeco.com/43771410-interactive-widgets-with-swiftui)
 - [SwiftUI - .redacted()](https://www.avanderlee.com/swiftui/redacted-view-modifier/), [2](https://green1229.tistory.com/279)
