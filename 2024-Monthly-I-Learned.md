@@ -1,4 +1,6 @@
 ##### 2024. 1
+- [withAnimation(_:completionCriteria:_:completion:)](https://developer.apple.com/documentation/swiftui/withanimation(_:completioncriteria:_:completion:)) [2](https://qiita.com/SNQ-2001/items/1caf406b3eff5039eeca)
+  - 드디어 swiftui 에서도 애니메이션 끝나는 타이밍을 알 수 있게 되었다.
 - [SwiftUI로 동적 뷰 레이아웃 구성하기](https://green1229.tistory.com/440)
   - alignmentGuide 를 이용한 동적 레이아웃 구성, lazy vgrid 나 uikit 의 scrollview 구성과 비교하면 모든 뷰가 한번에 로드되어 갯수가 많을 때 문제 있을 수 있음. 
 - [A simple fastlane setup for solo indie developers](https://www.jessesquires.com/blog/2024/01/22/fastlane-for-indies/)
