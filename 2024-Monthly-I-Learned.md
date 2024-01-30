@@ -1,4 +1,5 @@
 ##### 2024. 1
+- [Cinematic Framework를 활용해서 Depth 처리하기](https://qiita.com/fuziki/items/24c8b08d7ffc63d76d2a)
 - [iOS 16의 새로운 SwiftUI 기능 정리](https://qiita.com/mashunzhe/items/0ed36d8a6de7c56b1d34)
   - iOS 17이 나왔지만 까먹어서 다시 정리할 겸 올림. 
 - [withAnimation(_:completionCriteria:_:completion:)](https://developer.apple.com/documentation/swiftui/withanimation(_:completioncriteria:_:completion:)), [2](https://qiita.com/SNQ-2001/items/1caf406b3eff5039eeca)
