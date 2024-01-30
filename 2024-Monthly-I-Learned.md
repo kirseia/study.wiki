@@ -1,4 +1,6 @@
 ##### 2024. 1
+- [iOS 16의 새로운 SwiftUI 기능 정리](https://qiita.com/mashunzhe/items/0ed36d8a6de7c56b1d34)
+  - iOS 17이 나왔지만 까먹어서 다시 정리할 겸 올림. 
 - [withAnimation(_:completionCriteria:_:completion:)](https://developer.apple.com/documentation/swiftui/withanimation(_:completioncriteria:_:completion:)), [2](https://qiita.com/SNQ-2001/items/1caf406b3eff5039eeca)
   - 드디어 swiftui 에서도 애니메이션 끝나는 타이밍을 알 수 있게 되었다.
 - [SwiftUI로 동적 뷰 레이아웃 구성하기](https://green1229.tistory.com/440)
