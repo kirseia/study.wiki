@@ -1,3 +1,6 @@
+##### 2024. 2
+- [SwiftUI - ScrollView 컨텐츠가 작을 때는 스크롤을 제한하기](https://qiita.com/SNQ-2001/items/ccb80e0b9433a5907cbd)
+
 ##### 2024. 1
 - [Cinematic Framework를 활용해서 Depth 처리하기](https://qiita.com/fuziki/items/24c8b08d7ffc63d76d2a)
 - [iOS 16의 새로운 SwiftUI 기능 정리](https://qiita.com/mashunzhe/items/0ed36d8a6de7c56b1d34)
