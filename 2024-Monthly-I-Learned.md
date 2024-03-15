@@ -1,4 +1,9 @@
 ##### 2024. 3
+- ITMS-91053: Missing API declaration
+  - [1](https://medium.com/@kyuchul2/app-store-%EC%9D%B4%EC%8A%88-itms-91053-missing-api-declaration-391c748c6072), [2](https://dev.classmethod.jp/articles/received-email-warning-privacy-manifest/)
+  - 3월 13일부터 개발자에게 안내, 5월 1일부터는 대응하지 않으면 심사 통과 안됨. 이라고 함. 
+  - 다음 패치 부터는 대응 준비해야함.
+
 - [SwiftUI View 숨기는 방법들](https://qiita.com/uhooi/items/2f980e7a10167fae2aa6)
   - if 로 분기하면 아예 사라지고, hidden 하면 공간은 차지하고 보이기만 안보임. opacity 0.0 과 동일. 
   - opacity 값에 따라 탭 판정이 다른게 재미있음. (opacity 가 점점 낮아짐에 따라 버튼 영역이 작아지는게 신기)
