@@ -1,4 +1,5 @@
 ##### 2024. 3
+- [Xcode 15 통합 로깅 시스템(Unified Logging System)과 Macro](https://minsone.github.io/swift-unified-logging-system-and-macro)
 - [Meet the Screen Time API (WWDC21)](https://green1229.tistory.com/456)
 
 ##### 2024. 2
