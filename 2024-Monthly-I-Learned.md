@@ -1,4 +1,7 @@
 ##### 2024. 3
+- [SwiftUI View 숨기는 방법들](https://qiita.com/uhooi/items/2f980e7a10167fae2aa6)
+  - if 로 분기하면 아예 사라지고, hidden 하면 공간은 차지하고 보이기만 안보임. opacity 0.0 과 동일. 
+  - opacity 값에 따라 탭 판정이 다른게 재미있음. (opacity 가 점점 낮아짐에 따라 버튼 영역이 작아지는게 신기)
 - [Xcode 15 통합 로깅 시스템(Unified Logging System)과 Macro](https://minsone.github.io/swift-unified-logging-system-and-macro)
 - [Meet the Screen Time API (WWDC21)](https://green1229.tistory.com/456)
 
