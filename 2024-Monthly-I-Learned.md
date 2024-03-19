@@ -1,4 +1,5 @@
 ##### 2024. 3
+- [UniversalLinks 설정 및 오류 대응](https://qiita.com/KaitoKudou/items/5cc3849b46e73f3a33f8)
 - [ITMS-91053: Missing API declaration](https://developer.apple.com/videos/play/wwdc2023/10060)
   - [1](https://medium.com/@kyuchul2/app-store-%EC%9D%B4%EC%8A%88-itms-91053-missing-api-declaration-391c748c6072), [2](https://dev.classmethod.jp/articles/received-email-warning-privacy-manifest/)
   - 3월 13일부터 개발자에게 안내, 5월 1일부터는 대응하지 않으면 심사 통과 안됨. 이라고 함. 
