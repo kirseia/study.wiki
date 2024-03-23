@@ -1,4 +1,14 @@
 ##### 2024. 3
+- Flutter 스터디 순서 (이렇게 진행 중)
+  - (1) [공식 자료 - Flutter First](https://codelabs.developers.google.com/codelabs/flutter-codelab-first?hl=ko#0)
+  - (2) [Dart 언어 스터디 기초 - 무료](https://www.inflearn.com/course/dart-%EC%96%B8%EC%96%B4-%EC%9E%85%EB%AC%B8)
+  - (3) [SwiftUI 개발자를 위한 Flutter](https://docs.flutter.dev/get-started/flutter-for/swiftui-devs)
+    - 아직 잘 모르겠지만 뷰가 어떤식으로 그려지는지 빠르게 스케치
+  - (4) [노마드코더 Dart 스터디 - 무료](https://nomadcoders.co/dart-for-beginners/lobby)
+  - (5) [노마드코더 Flutter 스터디 - 무료](https://nomadcoders.co/flutter-for-beginners/lobby)
+
+  - 여기까지 하고 나서 바로 앱 개발하면서 배울 생각.
+
 - [Swift 5.10 정리](https://green1229.tistory.com/458)
 - [Flutter; iPhone 실 기기에서 돌려보기](https://qiita.com/kanatatsu64/items/bd33c85fbf890743cfc5)
 - [UniversalLinks 설정 및 오류 대응](https://qiita.com/KaitoKudou/items/5cc3849b46e73f3a33f8)
