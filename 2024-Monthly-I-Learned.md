@@ -1,4 +1,5 @@
 ##### 2024. 3
+- [iOS - MainActor](https://fatbobman.com/en/posts/swiftui-views-and-mainactor/)
 - [Flutter - AppIcon iOS/안드로이드 동시 대응하기](https://qiita.com/Hackenbacker/items/eeb644abfe2c41bf2121)
 - [Flutter - 화면 캡쳐 막기](https://qiita.com/Harx02663971/items/959e8c176625e8e27edb)
 - Flutter 스터디 순서 (이렇게 진행 중)
