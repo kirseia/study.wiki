@@ -1,4 +1,8 @@
 ##### 2024. 3
+- [DuckDB](https://duckdb.org/)
+  - 머신러닝 데이터 처리를 위해서 주로 사용되는 json 기반의 db 인거 같은데 복잡하지 않은 db로 쓸 모 있을 듯 싶다.
+  - [swift로 만들어진것도 있음](https://github.com/duckdb/duckdb-swift)
+  - [참고1](https://www.ciokorea.com/news/291571), [참고2](https://teamblog.joonggonara.co.kr/%EB%B6%84%EC%84%9D-%EC%B9%9C%ED%99%94%EC%A0%81%EC%9D%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A0%88%EC%9D%B4%ED%81%AC%EB%A1%9C-%EC%A7%84%ED%99%94%ED%95%98%EA%B8%B0-a5e538782d8a)
 - [iOS - MainActor](https://fatbobman.com/en/posts/swiftui-views-and-mainactor/)
 - [Flutter - AppIcon iOS/안드로이드 동시 대응하기](https://qiita.com/Hackenbacker/items/eeb644abfe2c41bf2121)
 - [Flutter - 화면 캡쳐 막기](https://qiita.com/Harx02663971/items/959e8c176625e8e27edb)
