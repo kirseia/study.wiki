@@ -1,4 +1,6 @@
 ##### 2024. 3
+- [자동화된 안드로이드 앱 스모크 테스트](https://firebase.blog/posts/2024/02/automated-smoke-testing-app-distribution)
+  - flutter앱을 만들면 이걸 돌려볼 수 있을거 같다. 
 - [DuckDB](https://duckdb.org/)
   - 머신러닝 데이터 처리를 위해서 주로 사용되는 json 기반의 db 인거 같은데 복잡하지 않은 db로 쓸 모 있을 듯 싶다.
   - [swift로 만들어진것도 있음](https://github.com/duckdb/duckdb-swift)
