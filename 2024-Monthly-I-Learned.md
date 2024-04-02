@@ -1,3 +1,6 @@
+##### 2024. 4
+- [Flutter로 만든 앱인지 확인하기 - only android](https://qiita.com/tks_00/items/266ddfcd5dcb0d010812)
+
 ##### 2024. 3
 - [자동화된 안드로이드 앱 스모크 테스트](https://firebase.blog/posts/2024/02/automated-smoke-testing-app-distribution)
   - flutter앱을 만들면 이걸 돌려볼 수 있을거 같다. 
