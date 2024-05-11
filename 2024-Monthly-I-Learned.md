@@ -1,5 +1,8 @@
 ##### 2024. 5
 - [SwiftUI - transformEnvironment](https://green1229.tistory.com/471)
+- [SwiftUI - Data-flow](https://www.hohyeonmoon.com/blog/swiftui-data-flow)
+  - ios17 기반으로 앱을 만들 수 있게 되어 @Observable 에 대해 다시 찾아봤음.
+- [Flutter - MobX Cheat Sheet](https://mobx.netlify.app/guides/cheat-sheet/)
 
 ##### 2024. 4
 - [Flutter로 만든 앱인지 확인하기 - only android](https://qiita.com/tks_00/items/266ddfcd5dcb0d010812)
