@@ -1,4 +1,5 @@
 ##### 2024. 5
+- [SwiftUI - Search / searchSuggestions  / SearchScope](https://green1229.tistory.com/473)
 - [SwiftUI - transformEnvironment](https://green1229.tistory.com/471)
 - [SwiftUI - Data-flow](https://www.hohyeonmoon.com/blog/swiftui-data-flow)
   - ios17 기반으로 앱을 만들 수 있게 되어 @Observable 에 대해 다시 찾아봤음.
