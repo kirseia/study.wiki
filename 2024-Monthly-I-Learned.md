@@ -1,3 +1,7 @@
+##### 2024. 6
+- [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
+- [What's new? Swift 6.0](https://www.hackingwithswift.com/articles/269/whats-new-in-swift-6)
+
 ##### 2024. 5
 - [UX - 로그인/회원가입 flow](https://blog.prototypr.io/5-best-practices-for-the-sign-up-flow-with-examples-f55832edc8a3)
 - [SwiftUI - Search / searchSuggestions  / SearchScope](https://green1229.tistory.com/473)
