@@ -1,4 +1,17 @@
 ##### 2024. 6
+- [WWDC24 - 세션 모음](https://developer.apple.com/wwdc24/sessions/)
+  - [Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210/)
+    - App Intents framework 설명 - intents, entities, queries... 
+    - AppIntent 를 (단축어) 받아들 일 수 있게 코드를 작성하는 법. 어떤 Paramter 를 받고, 앱을 실행할지 여부를 정하고, 어떤 동작을 하고, 어떤 결과를 return 하고...
+    - 제어센터에 추가하는 방법, 검색에 노출하는 방법 등등.
+
+  - [Bring your app to Siri](https://developer.apple.com/videos/play/wwdc2024/10133/)
+    - 개인화된 화면 인식, 더 자연스러운 목소리, 더 풍부한 언어 이해. 
+    - 앱 간의 액션을 위해 app intents 를 더 만들었다. 12개 도메인으로 일단 시작. (사진, 메일 등등)
+    - 어제 누구랑 찍은 사진을 어떤 앱으로 필터를 적용해줘. 같은 명령이 가능해짐. 
+    - assistant schemas -> @AssistantEntity(schema: ...) 로 시작해서 작성 가능. 
+    - 개인화된 context 처리 가능. (내 사진에 있는 뭔가를 검색해서 앱을 연다거나...)
+
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
 - [What's new? Swift 6.0](https://www.hackingwithswift.com/articles/269/whats-new-in-swift-6)
