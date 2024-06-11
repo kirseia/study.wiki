@@ -22,8 +22,17 @@
     - 조건 줄 수 있음. @Test("제목", .enabled() , .disabled(), .timeLimit(.minute(3)) 등등
     - @Suite 로 그룹화 가능 
     - @Test(arguments: []) 로 여러 번 반복한 Input을 테스트 가능 함. - 반복이 아니라 동시에 돌아감 = 테스트 시간 단축 (!!!)
-    - 
- 
+  - [Migrate your app to Swift 6](https://developer.apple.com/videos/play/wwdc2024/10169/) 
+    - 기존 앱을 Swift6 으로 리팩토링 하는 과정을 보여줌. 
+    - concurrency check 는 complete 로 해서 발생하는 워닝들을 정리, 
+    - global shared 변수 같은거는 read-only 로 바꾸거나, global actor (예- @MainActor) 로 바꿔준다. 또는 nonisolated(unsafe) 로 한다.
+    - best 는 read-only 로 처리. (가능하면)
+    - 다른 thread 로 데이터를 넘기려면 sendable 로 만들필요가 있음. 
+      - 내부 변수가 접근 불가하거나 하면 nonisolate(unsafe) 체크를 붙여줄 수도 있음. 그게 아니면 내부 변수도 sendable 로 만들기. 
+
+  - [SwiftUI essentials](https://developer.apple.com/videos/play/wwdc2024/10150/)
+    - SwiftUI 간단히 소개. 기존에 알던 사람은 굳이 안봐도 될 듯. 
+    - Text().contentTransition(.numericText(value: ...)) 
 
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
