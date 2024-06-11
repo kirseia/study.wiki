@@ -1,5 +1,6 @@
 ##### 2024. 6
 - [WWDC24 - 세션 모음](https://developer.apple.com/wwdc24/sessions/)
+  - #1일차
   - [Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210/)
     - App Intents framework 설명 - intents, entities, queries... 
     - AppIntent 를 (단축어) 받아들 일 수 있게 코드를 작성하는 법. 어떤 Paramter 를 받고, 앱을 실행할지 여부를 정하고, 어떤 동작을 하고, 어떤 결과를 return 하고...
@@ -11,6 +12,18 @@
     - 어제 누구랑 찍은 사진을 어떤 앱으로 필터를 적용해줘. 같은 명령이 가능해짐. 
     - assistant schemas -> @AssistantEntity(schema: ...) 로 시작해서 작성 가능. 
     - 개인화된 context 처리 가능. (내 사진에 있는 뭔가를 검색해서 앱을 연다거나...)
+
+  - [Meet Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10179/) ☆
+    - Building Blocks - 테스트 생성시 XCTest 대신에 SwiftTesting 을 선택해서 만들어야 함. 
+    - import Testing, 그리고 @Test 로 테스트를 만들기. async / throws 지원. 결과 체크는 #expect() 로 한다.
+    - 정리 -> 테스트 함수는 @Test , 결과 체크는 #expect() 로
+    - 결과를 상세히 보여준다... ! 굳!
+    - #require() 로 not nil 체크, 
+    - 조건 줄 수 있음. @Test("제목", .enabled() , .disabled(), .timeLimit(.minute(3)) 등등
+    - @Suite 로 그룹화 가능 
+    - @Test(arguments: []) 로 여러 번 반복한 Input을 테스트 가능 함. - 반복이 아니라 동시에 돌아감 = 테스트 시간 단축 (!!!)
+    - 
+ 
 
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
