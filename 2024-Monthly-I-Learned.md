@@ -1,4 +1,5 @@
 ##### 2024. 6
+- Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
 - [What's new? Swift 6.0](https://www.hackingwithswift.com/articles/269/whats-new-in-swift-6)
 
