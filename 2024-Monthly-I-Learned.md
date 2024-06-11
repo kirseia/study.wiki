@@ -34,6 +34,31 @@
     - SwiftUI 간단히 소개. 기존에 알던 사람은 굳이 안봐도 될 듯. 
     - Text().contentTransition(.numericText(value: ...)) 
 
+  - [What’s new in StoreKit and In-App Purchase](https://developer.apple.com/videos/play/wwdc2024/10061/) ☆
+    - SubscriptionStoreView() / group / marketingCOntent - feture 등등을 추가해줄 수 있음. 
+    - 어떻게 디자인 할 수 있는지 옵션들 보여주고 있음. 
+    - win-back offer (이전 구입자/구독자에게 연장을 위한 프로모션 같은거) 제공 처리 가능 
+    - storekit2 - ios 15 부터 가능!
+
+  - [What’s new in SwiftUI](https://developer.apple.com/videos/play/wwdc2024/10144/) ☆
+    - 아래에 새로운 view 들이 추가되었음
+    - TabView() 
+    - ControlWidget() - 제어센터에 추가될 수 있는 위젯 
+    - TableView()
+    - MeshGradient()
+    - ...
+    - @Previewable @State 가 추가되어 preview 에서 @state 를 바로 사용가능해졌다.
+    - 스크롤 관련해서도 추가된게 많음. (scroll position 으로 동작 처리 같은거) 
+    - TextRenderer - 텍스트에 metal / shader 등의 처리 가능 
+    
+
+  - [What’s new in watchOS 11](https://developer.apple.com/videos/play/wwdc2024/10205/)
+    - Live Activities 를 워치OS 에서 보여줄 수 있게 됐음.
+    - interactive widget 도 사용가능해졌음. 
+    - double tap 액션이 추가됨. 화면에서 누르면 main 기능을 (지정한) 실행할 수 있음. (워치 os 에서 사용하는 quick button 같이 사용 될 듯)
+   
+
+
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
 - [What's new? Swift 6.0](https://www.hackingwithswift.com/articles/269/whats-new-in-swift-6)
