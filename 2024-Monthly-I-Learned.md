@@ -57,7 +57,38 @@
     - interactive widget 도 사용가능해졌음. 
     - double tap 액션이 추가됨. 화면에서 누르면 main 기능을 (지정한) 실행할 수 있음. (워치 os 에서 사용하는 quick button 같이 사용 될 듯)
    
+  - #2일차
+  - [Bring expression to your app with Genmoji](https://developer.apple.com/videos/play/wwdc2024/10220/)
+    - Personalized content 가 이모지 키보드에 추가됨. (스티커, genemoji ...)
+    - Genmoji 이미지 기반임 (NSAdaptiveImageGlyph)
+    - Square aspect ratio, multiple resolutions
+    - 앱에 적용하기
+      - rich text view 랑 같이 동작함. supportsAdaptiveImageGlyph 를 활성화 화면 됨 (UITextView, TextView ...)
+      - NSAttributedString.DocumentType.rtfd 
+      - not Unicode ! 하위호환성 고려해야함. 
 
+    - Genemoji 는 이모지 키보드로 생성되어 입력될 수 있고 (별도 api 는 없는듯) 그 값은 rtfData 로 읽고 쓰여짐. 
+    - 이미지로 변환 가능하니까 생성 이미지를 따로 쓸 수는 있을 듯. 
+
+  - [Enhance your UI animations and transitions](https://developer.apple.com/videos/play/wwdc2024/10145/)
+    - View Navigation 할 때 hero 처럼 애니메이션 처리 가능해짐. 
+      - SwiftUI - .navigationTransitionStyle() 그리고 .matchedTransitionSource(id: ,in: )으로 가능.
+    - view appear / disappear 순서 정리 잘 되어있음. (Appearance callbacks 내용) 
+    - uikit 에 swiftui 처럼 애니메이션 적용이 가능해짐. (레이어 적용 구조가 바뀐 듯...) 
+
+  - [Extend your app’s controls across the system](https://developer.apple.com/videos/play/wwdc2024/10157/)
+    - 제어센터에 WidgetKit 을 사용할 수 있게 되었음. 
+    - 토글 / 버튼 2가지 타입으로 제어 가능해짐. (슬라이더는...? -_-?)
+    - symbol / title / value 3가지 정보를 제공 가능
+    - StaticControlConfiguration ... 
+    - 미리 정의된 형식으로 만들면 제어센터, 위젯, 상단 라이브 액티비티 다 적용...?  할 수 있음. (별도 구현 필요)
+    - 기존 위젯처럼 configuration 제공 가능, 액션 버튼으로 특정 동작을 On / off 할 수 있음. (controlWidgetActionHint)
+
+  - [Get started with Writing Tools](https://developer.apple.com/videos/play/wwdc2024/10168/)
+    - 텍스트뷰의 기능 (복사, 삭제 등의 툴팁 기능)에 writing tools 가 추가 됨.
+    - 교정, 요약 등 가능.
+    - TextKit2 에 delegate 같은걸로 사용 가능 여부나, writingTools enter / exit 체크 할 수 있고, 기능 제한을 할 수 있음. 
+    - 교정 / 요약 기능이 별도 API로 오픈되어있지는 않은 듯 
 
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
