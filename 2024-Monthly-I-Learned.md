@@ -90,6 +90,14 @@
     - TextKit2 에 delegate 같은걸로 사용 가능 여부나, writingTools enter / exit 체크 할 수 있고, 기능 제한을 할 수 있음. 
     - 교정 / 요약 기능이 별도 API로 오픈되어있지는 않은 듯 
 
+  - [Go further with Swift Testing](https://developer.apple.com/videos/play/wwdc2024/10195/)
+    - Meet Swift Testing 세션에 이어진 내용.
+    - error cache -> #expect(throws: AAAError.specificError) ...이런식으로 처리 가능. 
+    - known issues -> withKnownIssue { }
+    - parameter 넘기는 것, multiple types 을 넘길 수 있음. zip(2개 타입) 넘기면 -> 2개 조합을 (combination) 다 테스트 함. 
+    - @Suite 는 다른 @Suite 를 포함할 수 있음. 
+    - @Tag 로 결과 구분 도와줌
+    - @Suite('', .serialized) 로 한번에 패러럴 막을 수 있음, await confirmation() 으로 async 함수 테스트 가능 
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
 - [What's new? Swift 6.0](https://www.hackingwithswift.com/articles/269/whats-new-in-swift-6)
