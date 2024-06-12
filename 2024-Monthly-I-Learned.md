@@ -98,6 +98,19 @@
     - @Suite 는 다른 @Suite 를 포함할 수 있음. 
     - @Tag 로 결과 구분 도와줌
     - @Suite('', .serialized) 로 한번에 패러럴 막을 수 있음, await confirmation() 으로 async 함수 테스트 가능 
+
+  - [What’s new in App Intents](https://developer.apple.com/videos/play/wwdc2024/10134/)
+    - Sportlight integration
+      - CSSerchableItem - indexedEntity 추가. 스팟라이트에 검색 결과가 노출되고, siri가 이해하고 찾을 수 있게 도와줌 
+      - TrailEntity ... 
+    - Entities and files
+       - Transferable 을 통해서 다른 앱에 데이터 전달이 가능해짐. (예시는 운동앱에서 운동 통계/요약 등등을 png / txt 등으로 전달해서 메모장에 쓰는 형태)
+       - WWDC22 에서 Transferable 을 찾아볼 수 있음. 
+       - AppIntent 구현으로 다른 앱에서 보낸 데이터를 어떤 타입을 받을지 정해서 받는 동작을 구현할 수 있음. 
+    - Universal links
+       - URLRepresentableEntity/Enum/Intent 3가지가 추가. 
+
+ 
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
 - [What's new? Swift 6.0](https://www.hackingwithswift.com/articles/269/whats-new-in-swift-6)
