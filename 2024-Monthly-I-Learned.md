@@ -115,6 +115,25 @@
       - 기기 잠금 상태에서 촬영을 할 수 있는 (기존 기본 카메라처럼) capture extension 이 추가됨.
       - 잠금 상태에서 촬영은 보안이 잘 이뤄진 상태에서 진행된다 (사진 영역 분리, 네트웍 안됨, shared preferences 접근 안됨 등)
       - (뭘 할 수 있을지 아이디어가 떠오르진 않네...;)
+
+    - [Build multilingual-ready apps](https://developer.apple.com/videos/play/wwdc2024/10185/)
+      - text.localizedStandardRange(of: search) 이런식으로 언어별로 다른걸 처리
+      - typesettingLanguage
+      - formatted
+```
+let nameComponents = PersonNameComponents
+  (givenName: "瑗珺", familyName: "汪", nickname: "珺珺")
+
+// Short Name (respects settings like “Prefer Nicknames”)
+let shortName =   nameComponents.formatted(.name(style: .short)) // 珺珺
+
+// Abbreviated Name (can be used for monograms)
+let monogram =   nameComponents.formatted(.name(style: .abbreviated)) // 汪
+```
+
+  - [Discover Swift enhancements in the Vision framework](https://developer.apple.com/videos/play/wwdc2024/10163/)  
+    - 기존 visionkit 그냥 소개. (api 문서에는 ios18에서 새로 만들어졌다고 하는데 겉은 비슷, 내부적으로 개선이 된 것으로 보임)
+
  
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
