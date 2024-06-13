@@ -134,6 +134,15 @@ let monogram =   nameComponents.formatted(.name(style: .abbreviated)) // 汪
   - [Discover Swift enhancements in the Vision framework](https://developer.apple.com/videos/play/wwdc2024/10163/)  
     - 기존 visionkit 그냥 소개. (api 문서에는 ios18에서 새로 만들어졌다고 하는데 겉은 비슷, 내부적으로 개선이 된 것으로 보임)
 
+  - [Meet the Translation API](https://developer.apple.com/videos/play/wwdc2024/10117/)
+    - [Translation.framework 추가](https://developer.apple.com/documentation/Translation) - 17.4에 추가됐고, 기능 추가 됨. 
+    - 17.4에 swiftui 에 .translationPresentation(isPresented: $show, text: inputText) 이런게 추가됐었음. 
+    - TranslationSession 은 on-device model 임. 
+    - [번역할 때 configuration 세팅으로 번역하기](https://developer.apple.com/documentation/swiftui/view/translationtask(_:action:))
+    - [view appears 할 때 번역하기](https://developer.apple.com/documentation/swiftui/view/translationtask(source:target:action:)) 
+    - 위 2가지로 매우 빠르게 번역 처리를 할 수 있을 듯
+    - simulator 말고 기기를 써서 개발해라. 이게 best practice
+
  
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
