@@ -109,7 +109,12 @@
        - AppIntent 구현으로 다른 앱에서 보낸 데이터를 어떤 타입을 받을지 정해서 받는 동작을 구현할 수 있음. 
     - Universal links
        - URLRepresentableEntity/Enum/Intent 3가지가 추가. 
-
+  
+  - #3일차
+    - [Build a great Lock Screen camera capture experience](https://developer.apple.com/videos/play/wwdc2024/10204/)
+      - 기기 잠금 상태에서 촬영을 할 수 있는 (기존 기본 카메라처럼) capture extension 이 추가됨.
+      - 잠금 상태에서 촬영은 보안이 잘 이뤄진 상태에서 진행된다 (사진 영역 분리, 네트웍 안됨, shared preferences 접근 안됨 등)
+      - (뭘 할 수 있을지 아이디어가 떠오르진 않네...;)
  
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
 - [What's new? Swift 5.10](https://www.hackingwithswift.com/articles/267/whats-new-in-swift-5-10)
