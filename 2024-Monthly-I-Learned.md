@@ -160,9 +160,9 @@ let monogram =   nameComponents.formatted(.name(style: .abbreviated)) // 汪
     - CLServiceSession ! 임시로 권한을 획득하기 위해서...? 
 
   - [Support semantic search with Core Spotlight](https://developer.apple.com/videos/play/wwdc2024/10131/)
-   - 자연어로 검색했을 때 의미에 따른 (비슷한 의미까지) 검색이 가능하게 만들려면 어떻게 할 것인가..를 설명해줌. 
-   - Searchable content donation - (텍스트, 미디어에 의미 검색이 잘 동작함.)
-     - CoreSpotlightDelegate extension 을 추가해서 만들 수 있음. 
+    - 자연어로 검색했을 때 의미에 따른 (비슷한 의미까지) 검색이 가능하게 만들려면 어떻게 할 것인가..를 설명해줌. 
+    - Searchable content donation - (텍스트, 미디어에 의미 검색이 잘 동작함.)
+      - CoreSpotlightDelegate extension 을 추가해서 만들 수 있음. 
 
   - [Design App Intents for system experiences](https://developer.apple.com/videos/play/wwdc2024/10176/)
     - Anything your app does should be an App Intent
