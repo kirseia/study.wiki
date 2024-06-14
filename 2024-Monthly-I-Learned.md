@@ -1,4 +1,5 @@
 ##### 2024. 6
+- [iOS18 에 추가되는 SwiftUI 기능들](https://www.appcoda.com/swiftui-ios-18/)
 - [WWDC24 - 세션 모음](https://developer.apple.com/wwdc24/sessions/)
   - #1일차
   - [Bring your app’s core features to users with App Intents](https://developer.apple.com/videos/play/wwdc2024/10210/)
