@@ -111,15 +111,16 @@
        - URLRepresentableEntity/Enum/Intent 3가지가 추가. 
   
   - #3일차
-    - [Build a great Lock Screen camera capture experience](https://developer.apple.com/videos/play/wwdc2024/10204/)
-      - 기기 잠금 상태에서 촬영을 할 수 있는 (기존 기본 카메라처럼) capture extension 이 추가됨.
-      - 잠금 상태에서 촬영은 보안이 잘 이뤄진 상태에서 진행된다 (사진 영역 분리, 네트웍 안됨, shared preferences 접근 안됨 등)
-      - (뭘 할 수 있을지 아이디어가 떠오르진 않네...;)
+  - [Build a great Lock Screen camera capture experience](https://developer.apple.com/videos/play/wwdc2024/10204/)
+    - 기기 잠금 상태에서 촬영을 할 수 있는 (기존 기본 카메라처럼) capture extension 이 추가됨.
+    - 잠금 상태에서 촬영은 보안이 잘 이뤄진 상태에서 진행된다 (사진 영역 분리, 네트웍 안됨, shared preferences 접근 안됨 등)
+    - (뭘 할 수 있을지 아이디어가 떠오르진 않네...;)
 
-    - [Build multilingual-ready apps](https://developer.apple.com/videos/play/wwdc2024/10185/)
-      - text.localizedStandardRange(of: search) 이런식으로 언어별로 다른걸 처리
-      - typesettingLanguage
-      - formatted
+  - [Build multilingual-ready apps](https://developer.apple.com/videos/play/wwdc2024/10185/)
+    - text.localizedStandardRange(of: search) 이런식으로 언어별로 다른걸 처리
+    - typesettingLanguage
+    - formatted
+
 ```
 let nameComponents = PersonNameComponents
   (givenName: "瑗珺", familyName: "汪", nickname: "珺珺")
@@ -154,6 +155,21 @@ let monogram =   nameComponents.formatted(.name(style: .abbreviated)) // 汪
     - color variables 
     - 새로운 feature는 sf symbols 6 앱에서 확인가능. + 새로운 symbols 추가 
  
+ 
+  - [What’s new in location authorization](https://developer.apple.com/videos/play/wwdc2024/10212/)
+    - CLServiceSession ! 임시로 권한을 획득하기 위해서...? 
+
+  - [Support semantic search with Core Spotlight](https://developer.apple.com/videos/play/wwdc2024/10131/)
+   - 자연어로 검색했을 때 의미에 따른 (비슷한 의미까지) 검색이 가능하게 만들려면 어떻게 할 것인가..를 설명해줌. 
+   - Searchable content donation - (텍스트, 미디어에 의미 검색이 잘 동작함.)
+     - CoreSpotlightDelegate extension 을 추가해서 만들 수 있음. 
+
+  - [Design App Intents for system experiences](https://developer.apple.com/videos/play/wwdc2024/10176/)
+    - Anything your app does should be an App Intent
+    - Get / Edit / Create / Delete / Open . 이렇게가 주요 기능 속성 
+      - 하나의 기능을 여러 intent 로 만들지 말 것, 동작을 intent로 만들지 말 것 (swipe down something, cancel something...)
+    - App Intents 구조 만들기 : Parameter Types / Options/Required parameters / Toggles / Open Intents  
+
 ---
 
  
