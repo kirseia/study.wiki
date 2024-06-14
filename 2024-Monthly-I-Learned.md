@@ -142,6 +142,19 @@ let monogram =   nameComponents.formatted(.name(style: .abbreviated)) // 汪
     - [view appears 할 때 번역하기](https://developer.apple.com/documentation/swiftui/view/translationtask(source:target:action:)) 
     - 위 2가지로 매우 빠르게 번역 처리를 할 수 있을 듯
     - simulator 말고 기기를 써서 개발해라. 이게 best practice
+  
+  - [Demystify SwiftUI containers](https://developer.apple.com/videos/play/wwdc2024/10146/)
+    - Custom layout 관련, ForEach(subviewOf: ), ForEach(sectionOf ), Group(subviewOf: ) <- 새로 추가 됨. 
+    - Environment values (flow down), preference values (flow up) (여긴 기존)
+    - Ccontainer values (stay contained) <- 새로 추가 됨.
+
+ 
+  - [What’s new in SF Symbols 6](https://developer.apple.com/videos/play/wwdc2024/10188/)
+    - animation presets 추가, wiggle, rotate, ... 
+    - color variables 
+    - 새로운 feature는 sf symbols 6 앱에서 확인가능. + 새로운 symbols 추가 
+ 
+---
 
  
 - Flutter [로그 기록하기 정리 + Firebase Crashlytics/Analytics](https://qiita.com/DiegoHonda/items/253e275c395bb068912e)
