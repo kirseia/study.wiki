@@ -170,6 +170,14 @@ let monogram =   nameComponents.formatted(.name(style: .abbreviated)) // 汪
       - 하나의 기능을 여러 intent 로 만들지 말 것, 동작을 intent로 만들지 말 것 (swipe down something, cancel something...)
     - App Intents 구조 만들기 : Parameter Types / Options/Required parameters / Toggles / Open Intents  
 
+
+
+  - #4일차
+  - [Get started with Dynamic Type](https://developer.apple.com/videos/play/wwdc2024/10074/)
+    - Accessibility audit tools 이 있음. 폰트 커졌을 때 잘리는거나, 음성 안내를 위한 text label 이 빠졌을 때 알려줌. 
+    - dynamic layout 도 고려할 필요 있음. (크기 커졌을 때 공간이 부족하면 다른 레이아웃을 쓴다거나)
+    
+
 ---
 
  
