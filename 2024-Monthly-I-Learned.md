@@ -1,4 +1,5 @@
 ##### 2024. 6
+- [iOS18 Translation API](https://www.appcoda.com/translation-api/)
 - [WWDC24 Recap](https://www.kodeco.com/45338637-wwdc-2024-recap)
 - [iOS18 에 추가되는 SwiftUI 기능들](https://www.appcoda.com/swiftui-ios-18/)
 - [WWDC24 - 세션 모음](https://developer.apple.com/wwdc24/sessions/)
