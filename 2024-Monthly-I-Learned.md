@@ -1,3 +1,7 @@
+##### 2024. 7
+- [What's new in SwiftUI (feat. WWDC 2024)](https://green1229.tistory.com/488)
+  - wwdc24 보다가 놓쳤던게 보여서 링크, shader 를 미리 컴파일 해서 쓸 수 있게 되다니 좋다!
+
 ##### 2024. 6
 - [Flutter - UI 관련 지식](https://qiita.com/suga_slj/items/b87b64f901c3a892a3ee)
 - [iOS18 Translation API](https://www.appcoda.com/translation-api/)
