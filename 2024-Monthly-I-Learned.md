@@ -1,4 +1,7 @@
 ##### 2024. 7
+- [Pytoch(.pt) 파일 CoreML로 변환하기](https://qiita.com/irohaniohedo/items/11ac0364fb7e46be4c6a)
+- [Flutter - 앱 세팅하기 정리](https://qiita.com/ka2goro/items/7eb79c9fe75ce86d801d)
+- [Flutter - Future.wait 대신 Future<T1,T2> wait 을 사용하기](https://qiita.com/ShioSyakeYakiNi/items/bc428e1bd1207d0e5bb4)
 - [What's new in SwiftUI (feat. WWDC 2024)](https://green1229.tistory.com/488)
   - wwdc24 보다가 놓쳤던게 보여서 링크, shader 를 미리 컴파일 해서 쓸 수 있게 되다니 좋다!
 
