@@ -1,4 +1,5 @@
 ##### 2024. 7
+- [Infinite Four-Direction Scrollable Pager with SwiftUI](https://fatbobman.com/en/posts/developing-an-infinite-four-direction-scrollable-pager-with-swiftui/)
 - [Demystify SwiftUI containers (feat. WWDC 2024) 한글](https://green1229.tistory.com/489)
 - [Pytoch(.pt) 파일 CoreML로 변환하기](https://qiita.com/irohaniohedo/items/11ac0364fb7e46be4c6a)
 - [Flutter - 앱 세팅하기 정리](https://qiita.com/ka2goro/items/7eb79c9fe75ce86d801d)
