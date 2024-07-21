@@ -1,4 +1,5 @@
 ##### 2024. 7
+- [[Swift] Typed throws](https://zeddios.tistory.com/1414)
 - [SwiftUI - ViewThatFits](https://green1229.tistory.com/490)
 - [Infinite Four-Direction Scrollable Pager with SwiftUI](https://fatbobman.com/en/posts/developing-an-infinite-four-direction-scrollable-pager-with-swiftui/)
 - [Demystify SwiftUI containers (feat. WWDC 2024) 한글](https://green1229.tistory.com/489)
