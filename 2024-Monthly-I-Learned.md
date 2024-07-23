@@ -1,4 +1,5 @@
 ##### 2024. 7
+- [SwiftUI - Create custom visual effects (feat. WWDC 2024)](https://green1229.tistory.com/492)
 - [[Swift] Typed throws](https://zeddios.tistory.com/1414)
 - [SwiftUI - ViewThatFits](https://green1229.tistory.com/490)
 - [Infinite Four-Direction Scrollable Pager with SwiftUI](https://fatbobman.com/en/posts/developing-an-infinite-four-direction-scrollable-pager-with-swiftui/)
