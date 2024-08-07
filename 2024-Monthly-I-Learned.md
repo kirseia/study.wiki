@@ -1,3 +1,10 @@
+##### 2024. 8
+- PyTorch -> CoreML 변환 시 참고한 문서들
+  - https://rockyshikoku.medium.com/convert-rmbg1-4-to-core-ml-model-2e226f053c2b
+  - https://github.com/Picsart-AI-Research/MI-GAN - 여기에 있는 변환 script 들 참고해서 작업했음. 
+  - https://apple.github.io/coremltools/docs-guides/source/image-inputs.html
+  - https://apple.github.io/coremltools/source/coremltools.converters.mil.input_types.html 
+
 ##### 2024. 7
 - [SwiftUI - Create custom visual effects (feat. WWDC 2024)](https://green1229.tistory.com/492)
 - [[Swift] Typed throws](https://zeddios.tistory.com/1414)
