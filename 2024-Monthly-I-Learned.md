@@ -5,6 +5,11 @@
   - https://apple.github.io/coremltools/docs-guides/source/image-inputs.html
   - https://apple.github.io/coremltools/source/coremltools.converters.mil.input_types.html 
 
+  - 까먹을까봐 쓰는 것
+    - conda 써서 환경관리하기. pytorch-to-coreml 같은 이름으로 만들어서 같이 관리해도 될 듯. coremltools, torch, torchvision 등등 버전 관리에서 벗어나자;
+    - 입력, 출력 관리가 핵심.
+    - 결과물을 빠르게 비교할 수 있는 방법 및 성능 비교할 방법을 잘 만들어둬야 함.
+
 ##### 2024. 7
 - [SwiftUI - Create custom visual effects (feat. WWDC 2024)](https://green1229.tistory.com/492)
 - [[Swift] Typed throws](https://zeddios.tistory.com/1414)
