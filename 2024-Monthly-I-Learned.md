@@ -1,4 +1,8 @@
 ##### 2024. 8
+- [SwiftUI - Preferences](https://eunjin3786.tistory.com/630)
+   - [참고](https://talk.objc.io/episodes/S01E409-environment-preference-updates)
+- [SwiftUI - ScenePhase / AppDelegate](https://www.jessesquires.com/blog/2024/06/29/swiftui-scene-phase/)
+
 - PyTorch -> CoreML 변환 시 참고한 문서들
   - https://rockyshikoku.medium.com/convert-rmbg1-4-to-core-ml-model-2e226f053c2b
   - https://github.com/Picsart-AI-Research/MI-GAN - 여기에 있는 변환 script 들 참고해서 작업했음. 
@@ -11,7 +15,7 @@
     - 결과물을 빠르게 비교할 수 있는 방법 및 성능 비교할 방법을 잘 만들어둬야 함.
 
 ##### 2024. 7
-- [SwiftUI - Create custom visual effects (feat. WWDC 2024)](https://green1229.tistory.com/492)
+- [SwiftUI - Create custom visual effects (feat. WWDC 2024) - ripple shader effects](https://green1229.tistory.com/492)
 - [[Swift] Typed throws](https://zeddios.tistory.com/1414)
 - [SwiftUI - ViewThatFits](https://green1229.tistory.com/490)
 - [Infinite Four-Direction Scrollable Pager with SwiftUI](https://fatbobman.com/en/posts/developing-an-infinite-four-direction-scrollable-pager-with-swiftui/)
