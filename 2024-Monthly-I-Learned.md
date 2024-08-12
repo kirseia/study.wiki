@@ -1,4 +1,11 @@
 ##### 2024. 8
+- SwiftUI - ObservableObject -> @Observable 로 migration 하기 (아래는 참고 문서)
+  - https://www.avanderlee.com/swiftui/observable-macro-performance-increase-observableobject/
+  - https://eunjin3786.tistory.com/search/observable
+  - https://useyourloaf.com/blog/migrating-to-observable/
+  - https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro
+  - https://xerathcoder.tistory.com/274
+
 - [SwiftUI - Preferences](https://eunjin3786.tistory.com/630)
    - [참고](https://talk.objc.io/episodes/S01E409-environment-preference-updates)
 - [SwiftUI - ScenePhase / AppDelegate](https://www.jessesquires.com/blog/2024/06/29/swiftui-scene-phase/)
