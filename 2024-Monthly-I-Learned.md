@@ -1,4 +1,6 @@
 ##### 2024. 8
+- [Swift - 주석 종류](https://qiita.com/npooh/items/b118eb36c9432d591b15)
+  - // ???: (잘 모르는 함수, 취지 기록 용... , // !!!: (주의가 필요한 코드)
 - [Swift - TaskLocal](https://eunjin3786.tistory.com/652)
 - [SwiftUI - AnyLayout](https://green1229.tistory.com/503)
 
