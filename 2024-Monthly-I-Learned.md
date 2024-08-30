@@ -1,4 +1,6 @@
 ##### 2024. 8
+- [SwiftUI - AnyLayout](https://green1229.tistory.com/503)
+
 - SwiftUI - ObservableObject -> @Observable 로 migration 하기 (아래는 참고 문서)
   - https://www.avanderlee.com/swiftui/observable-macro-performance-increase-observableobject/
   - https://eunjin3786.tistory.com/search/observable
