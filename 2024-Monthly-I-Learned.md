@@ -1,4 +1,5 @@
 ##### 2024. 8
+- [Swift - TaskLocal](https://eunjin3786.tistory.com/652)
 - [SwiftUI - AnyLayout](https://green1229.tistory.com/503)
 
 - SwiftUI - ObservableObject -> @Observable 로 migration 하기 (아래는 참고 문서)
