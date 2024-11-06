@@ -1,3 +1,6 @@
+##### 2024. 11
+- [@unchecked, @preconcurrency, @retroactive](https://eunjin3786.tistory.com/670)
+
 ##### 2024. 9
 - iOS - MeshGradient
   - [1](https://developer.apple.com/documentation/SwiftUI/MeshGradient)
