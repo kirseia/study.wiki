@@ -4,6 +4,8 @@
   - 핫리로드까지 연결하면... xcode 대신에도 개발이 가능은 하겠는데 아직 모르겠음. 
 - [외부 url 이미지를 개발 단계에서는 대체해보기](https://qiita.com/zrn-ns/items/6d6006802048c507bd19)
 
+- [오랜만에 다시 정복해보기 - 좋은 코드 작성하기](https://qiita.com/alt_yamamoto/items/25eda376e6b947208996)
+
 ##### 2024. 11
 - [@unchecked, @preconcurrency, @retroactive](https://eunjin3786.tistory.com/670)
 
