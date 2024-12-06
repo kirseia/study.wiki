@@ -1,4 +1,5 @@
 ##### 2024. 12
+- [화면 절전 모드 처리 SwiftUI modifier](https://qiita.com/dlxsmd/items/d535d56f74199a41cf34)
 - [onAppear와 task의 차이와 구분 - SwiftUI](https://qiita.com/uhooi/items/54c4bbdf80f1551cd319)
 - [Cursor로 iOS 앱 개발해보기](https://qiita.com/dokozon0/items/9dc10f90269d83e729e7)
   - 핫리로드까지 연결하면... xcode 대신에도 개발이 가능은 하겠는데 아직 모르겠음. 
