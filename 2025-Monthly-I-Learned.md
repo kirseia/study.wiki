@@ -1,4 +1,9 @@
 ##### 2025. 4
+- [Swift 6.2 동시성에 대한 미리보기](https://www.avanderlee.com/concurrency/swift-6-2-concurrency-changes/)
+
+- [iOS 위치 정보에 대한 액세스 권한의 새로운 기능](https://qiita.com/t_matsuno_hm/items/ceefa9bae63f4a6affcb)
+- [iOS widget으로 할 수 있는 일/없는 일](https://qiita.com/p__kiba/items/a30e851757116ba41b2b)
+
 - try! Swift Tokyo 2025 정리
   - 1일차 https://qiita.com/stotic-dev/items/38afaac8cb2e0d866e9a
   - 2일차 https://qiita.com/stotic-dev/items/4a63b4deb814266b6a87
