@@ -1,3 +1,8 @@
+##### 2025. 5
+- [geohash](https://en.wikipedia.org/wiki/Geohash)
+  - 127.33, 35.21 이런식으로 gps좌표가 들어올 경우 좌표를 cache key로 사용하면 단조로운 key가 되기 때문에 이를 극복하기 위한 방법을 고민하던 중 발견
+  - 단조롭긴 한데 역으로 변환도 가능하기 때문에 장점이 좀 있음. (역으로 변환 필요없으면 그냥 md5 처리하는 것도 방법... 충돌 위험은 테스트 필요)
+
 ##### 2025. 4
 - [Swift 6.2 동시성에 대한 미리보기](https://www.avanderlee.com/concurrency/swift-6-2-concurrency-changes/)
 
