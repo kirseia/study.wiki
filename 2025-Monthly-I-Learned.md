@@ -1,3 +1,6 @@
+##### 2025. 6
+- [SwiftUI - crossDissolve 애니메이션이 있는 fullScreenCover구현](https://qiita.com/natmark/items/f53f0a085efd83ee33a2)
+
 ##### 2025. 5
 - [geohash](https://en.wikipedia.org/wiki/Geohash)
   - 127.33, 35.21 이런식으로 gps좌표가 들어올 경우 좌표를 cache key로 사용하면 단조로운 key가 되기 때문에 이를 극복하기 위한 방법을 고민하던 중 발견
