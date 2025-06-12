@@ -1,4 +1,5 @@
 ##### 2025. 6
+- [애플의 Frameworks OS별 지원 버전 확인하기](https://marcoeidinger.github.io/appleframeworks/)
 - [SwiftUI - crossDissolve 애니메이션이 있는 fullScreenCover구현](https://qiita.com/natmark/items/f53f0a085efd83ee33a2)
 - [@Concurrency - Swift 6.2]([@concurrent explained with code examples](https://www.avanderlee.com/concurrency/concurrent-explained-with-code-examples/))
 - [WWDC25 정리](https://velog.io/@likoapps/WWDC25)
