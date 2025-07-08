@@ -1,3 +1,7 @@
+##### 2025. 7
+- [WWDC25에 추가/변경된 Swift](https://qiita.com/TsukasaHasegawa/items/10351adc3a16b8fd64e9)
+  - Subprocess가 인상적
+
 ##### 2025. 6
 - [iOS SpriteKit Particle 사용하기](https://qiita.com/xiii111/items/cdeefb3c76eb015918ce)
 - [Apple - Foundtion Models Frameworks 예제 / 설명](https://alexanderlogan.co.uk/blog/wwdc25/01-apple-intelligence)
