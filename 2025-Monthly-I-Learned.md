@@ -1,4 +1,5 @@
 ##### 2025. 8
+- [App battery 소모 줄이기 기법들](https://green1229.tistory.com/582)
 - [Diet for iOS app size](https://green1229.tistory.com/581)
 
 ##### 2025. 7
