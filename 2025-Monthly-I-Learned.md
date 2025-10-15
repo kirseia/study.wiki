@@ -1,5 +1,10 @@
+##### 2025.10
+- [Swift 6.2 의 nonisolated(nonsending) 과 @concurrent](https://sujinnaljin.medium.com/swift-swift-6-2-%EC%9D%98-nonisolated-nonsending-%EA%B3%BC-concurrent-1154a445e45a)
+- [Why Swift Migration Tooling Matters](https://www.avanderlee.com/concurrency/swift-migration-tooling-upcoming-swift-features/)
+
 ##### 2025. 9
 - [SwiftUI view diffing](https://green1229.tistory.com/589)
+- [Swift Cuncurrency -> MainActor deinit 정리](https://eunjin3786.tistory.com/685)
 
 ##### 2025. 8
 - [App battery 소모 줄이기 기법들](https://green1229.tistory.com/582)
