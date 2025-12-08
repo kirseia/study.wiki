@@ -1,3 +1,6 @@
+##### 2025.12
+- [iOS 26 - Liquid Glass Insights](https://medium.com/@bhupesh.pruthi/ios-26-liquid-glass-insights-7397ada6e2d6)
+
 ##### 2025.10
 - [Swift 6.2 의 nonisolated(nonsending) 과 @concurrent](https://sujinnaljin.medium.com/swift-swift-6-2-%EC%9D%98-nonisolated-nonsending-%EA%B3%BC-concurrent-1154a445e45a)
 - [Why Swift Migration Tooling Matters](https://www.avanderlee.com/concurrency/swift-migration-tooling-upcoming-swift-features/)
