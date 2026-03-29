@@ -9,3 +9,4 @@
 - [Claude.md 의 이해](https://qiita.com/uno_ha07/items/5820d195510861b5be71)
 - [Claude Skill 작성법](https://x.com/trq212/status/2033949937936085378?s=12&t=1bi3eg1xL3Pa2E0i0jg18g)
 - [Claude Code Cheat Sheet](https://cc.storyfox.cz/)
+- [Claude.md 작성 요령](https://qiita.com/kotaro_ai_lab/items/5aa42b9c8d80c43eee8b)
