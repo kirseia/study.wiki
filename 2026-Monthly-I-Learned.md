@@ -1,5 +1,5 @@
 ##### 2026. 4
-- ai 모델 비교 사이트 
+- ai 모델 비교 사이트 (local) 
   - https://openrouter.ai/compare
   - https://artificialanalysis.ai/models/open-source/small
 
