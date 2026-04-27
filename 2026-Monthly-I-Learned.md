@@ -1,3 +1,20 @@
+##### 2026. 4
+- Ollama 관련 삽질 정리
+  - 맥북 프로 m5 64gb램 기준
+  - qwen3.6:35b-a3b 가 제일 성능/속도 균형 좋고, 
+ 그중에서 nvfp4가 제일 좋았음 (mxfp8 이나 mlx-bf16이 더 느림, 퀄리티도 큰 차이 없었음. 오히려 mxfp8 보다 좋기도 했음)
+ (q4_K_M 같은 조합도 nvfp4보다 느렸음) 
+  - qwen3.6:27b 는 성능 좋지만 느려서 못쓰겠음 (35b-a3b의 1/3 정도 속도)
+
+  - gemma4는 26b-nvfp4가 그나마 좋았음.
+  - cloud 모델은 minimax-m2.7:cloud / qwen3.5:cloud / gemma4:31b-cloud 이렇게 무료 사용자도 쓸 수 있음.
+   
+  - 도구는 cline > opencode > roo > continue 순으로 좋았음. opencode는 좋지만, 코드 변경 사항 확인하면서 개발하기에는 cline이 제일 좋았음
+  - 최종적으로 vs-code + cline 조합
+    - plan 모드는 qwen3.6:35b-a3b-nvfp4
+    - build 모드는 qwen3.6:35b-a3b-coding-nvfp4 
+  
+
 ##### 2026. 3
 - [Xcode 26.3 Agentic Coding 설정하기](https://jeffreybakker.medium.com/agentic-coding-in-xcode-26-3-e0230779abec)
   - Ollama 설정도 들어있음. 
