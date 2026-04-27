@@ -7,7 +7,7 @@
   - qwen3.6:27b 는 성능 좋지만 느려서 못쓰겠음 (35b-a3b의 1/3 정도 속도)
 
   - gemma4는 26b-nvfp4가 그나마 좋았음.
-  - cloud 모델은 minimax-m2.7:cloud / qwen3.5:cloud / gemma4:31b-cloud 이렇게 무료 사용자도 쓸 수 있음.
+  - cloud 모델은 gemini-3-flash-preview:cloud / minimax-m2.7:cloud / qwen3.5:cloud / gemma4:31b-cloud 이렇게 무료 사용자도 쓸 수 있음.
    
   - 도구는 cline > opencode > roo > continue 순으로 좋았음. opencode는 좋지만, 코드 변경 사항 확인하면서 개발하기에는 cline이 제일 좋았음
   - 최종적으로 vs-code + cline 조합
