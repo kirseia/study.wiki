@@ -1,4 +1,8 @@
 ##### 2026. 4
+- ai 모델 비교 사이트 
+  - https://openrouter.ai/compare
+  - https://artificialanalysis.ai/models/open-source/small
+
 - Ollama 관련 삽질 정리
   - 맥북 프로 m5 64gb램 기준
   - qwen3.6:35b-a3b 가 제일 성능/속도 균형 좋고, 
