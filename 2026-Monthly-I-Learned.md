@@ -1,7 +1,16 @@
+##### 2026. 5
+- ai 모델 비교 사이트 (all)
+  - https://livebench.ai/#/?Reasoning=a&Coding=a&Agentic+Coding=a&Data+Analysis=a&sort=Coding+Average&highunseenbias=true
+  - https://llm-stats.com/benchmarks/swe-bench-pro
+  - https://artificialanalysis.ai/leaderboards/models?size=small%2Cmedium
+
+
 ##### 2026. 4
 - ai 모델 비교 사이트 (local) 
   - https://openrouter.ai/compare
   - https://artificialanalysis.ai/models/open-source/small
+
+  
 
 - Ollama 관련 삽질 정리
   - 맥북 프로 m5 64gb램 기준
