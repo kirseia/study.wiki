@@ -1,5 +1,7 @@
 ##### 2026. 5
 - [아마존에서 약 1,000건의 인터뷰를 진행하면서 얻은 교훈](https://newsletter.pragmaticengineer.com/p/learnings-from-conducting-1000-interviews)
+- [Use HDR for dynamic image experiences in your app](https://developer.apple.com/videos/play/wwdc2024/10177/)
+- [앱에서 HDR 이미지 지원하기](https://developer.apple.com/kr/videos/play/wwdc2023/10181/)
 
 - ai 모델 비교 사이트 (all)
   - https://livebench.ai/#/?Reasoning=a&Coding=a&Agentic+Coding=a&Data+Analysis=a&sort=Coding+Average&highunseenbias=true
