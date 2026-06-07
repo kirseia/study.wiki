@@ -1,3 +1,8 @@
+##### 2026. 6
+- [https://github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+  - Open Code Review는 AI 기반 코드 검토 CLI 도구
+  - 아직써보지 않았음. llm 세팅해서 쓸 수 있음. 로컬 llm으로 테스트 해볼 예정. 
+
 ##### 2026. 5
 - [아마존에서 약 1,000건의 인터뷰를 진행하면서 얻은 교훈](https://newsletter.pragmaticengineer.com/p/learnings-from-conducting-1000-interviews)
 - [Use HDR for dynamic image experiences in your app](https://developer.apple.com/videos/play/wwdc2024/10177/)
