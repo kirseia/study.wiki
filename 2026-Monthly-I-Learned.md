@@ -1,3 +1,7 @@
+##### 2026. 7
+- [사람을 어떻게 모을 것인가에 대한 이야기](https://kaguura.substack.com/p/90-days-20585-new-subscribers-heres)
+- [송재경 인터뷰 AI와 게임](https://www.inven.co.kr/webzine/news/?news=318963)
+
 ##### 2026. 6
 - [https://github.com/alibaba/open-code-review](https://github.com/alibaba/open-code-review)
   - Open Code Review는 AI 기반 코드 검토 CLI 도구
